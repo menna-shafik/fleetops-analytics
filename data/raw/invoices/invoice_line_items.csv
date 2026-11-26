@@ -1,0 +1,2155 @@
+invoice_no,unit_no,invoice_date,line_type,description,qty,unit_price,amount
+RTT-002471,4013,2025-12-01,Labor,Drive tyres - labor 0.9hr,0.9,150.48,135.43
+RTT-002471,4013,2025-12-01,Parts,Drive tyres - part,1.0,286.01,286.01
+RTT-002471,4013,2025-12-01,Shop supplies,Shop supplies,1.0,8.41,8.41
+RTT-002471,4013,2025-12-01,Tax,Sales tax (IL),1.0,23.6,23.6
+MTW-005191,533496,2025-12-01,Labor,Trailer tyres - labor 0.7hr,0.7,120.12,84.08
+MTW-005191,533496,2025-12-01,Parts,Trailer tyres - part,1.0,223.35,223.35
+MTW-005191,533496,2025-12-01,Shop supplies,Shop supplies,1.0,10.3,10.3
+MTW-005191,533496,2025-12-01,Tax,Sales tax (IL),1.0,18.43,18.43
+RTT-002487,4014,2025-12-03,Labor,Engine oil & filters - labor 1.4hr,1.4,150.48,210.67
+RTT-002487,4014,2025-12-03,Parts,Engine oil & filters - part,1.0,27.08,27.08
+RTT-002487,4014,2025-12-03,Parts,Engine oil & filters - part,1.0,27.36,27.36
+RTT-002487,4014,2025-12-03,Parts,Engine oil & filters - part,1.0,36.46,36.46
+RTT-002487,4014,2025-12-03,Shop supplies,Shop supplies,1.0,2.48,2.48
+RTT-002487,4014,2025-12-03,Tax,Sales tax (IL),1.0,7.5,7.5
+RTT-002501,4005,2025-12-04,Labor,PM B service - labor 1.2hr,1.2,150.48,180.58
+RTT-002501,4005,2025-12-04,Parts,PM B service - part,1.0,32.17,32.17
+RTT-002501,4005,2025-12-04,Parts,PM B service - part,1.0,41.47,41.47
+RTT-002501,4005,2025-12-04,Shop supplies,Shop supplies,1.0,1.86,1.86
+RTT-002501,4005,2025-12-04,Tax,Sales tax (IL),1.0,6.08,6.08
+VTC-002244,1150,2025-12-05,Labor,Air system - labor 1.3hr,1.3,129.36,168.17
+VTC-002244,1150,2025-12-05,Parts,Air system - part,1.0,24.25,24.25
+VTC-002244,1150,2025-12-05,Shop supplies,Shop supplies,1.0,1.14,1.14
+VTC-002244,1150,2025-12-05,Tax,Sales tax (TN),1.0,2.3,2.3
+RTT-002532,4004,2025-12-06,Labor,Suspension - labor 1.2hr,1.2,150.48,180.58
+RTT-002532,4004,2025-12-06,Parts,Suspension - part,1.0,64.08,64.08
+RTT-002532,4004,2025-12-06,Shop supplies,Shop supplies,1.0,2.47,2.47
+RTT-002532,4004,2025-12-06,Tax,Sales tax (IL),1.0,5.29,5.29
+RTT-002561,4007,2025-12-08,Labor,Lighting - labor 0.7hr,0.7,150.48,105.34
+RTT-002561,4007,2025-12-08,Parts,Lighting - part,1.0,46.12,46.12
+RTT-002561,4007,2025-12-08,Parts,Lighting - part,1.0,44.86,44.86
+RTT-002561,4007,2025-12-08,Parts,Lighting - part,1.0,29.59,29.59
+RTT-002561,4007,2025-12-08,Shop supplies,Shop supplies,1.0,4.45,4.45
+RTT-002561,4007,2025-12-08,Tax,Sales tax (IL),1.0,9.95,9.95
+GLF-002598,4016,2025-12-09,Labor,Cooling system - labor 1.0hr,1.0,128.04,128.04
+GLF-002598,4016,2025-12-09,Parts,Cooling system - part,1.0,34.22,34.22
+GLF-002598,4016,2025-12-09,Parts,Cooling system - part,1.0,30.53,30.53
+GLF-002598,4016,2025-12-09,Shop supplies,Shop supplies,1.0,3.43,3.43
+GLF-002598,4016,2025-12-09,Tax,Sales tax (OH),1.0,4.69,4.69
+RTT-002568,3028,2025-12-11,Labor,Fifth wheel - labor 0.8hr,0.8,150.48,120.38
+RTT-002568,3028,2025-12-11,Parts,Fifth wheel - part,1.0,56.5,56.5
+RTT-002568,3028,2025-12-11,Shop supplies,Shop supplies,1.0,1.99,1.99
+RTT-002568,3028,2025-12-11,Tax,Sales tax (IL),1.0,4.66,4.66
+SFO-002051,3068,2025-12-11,Labor,Chassis lube & PM A - labor 1.2hr,1.2,172.92,207.5
+SFO-002051,3068,2025-12-11,Parts,Chassis lube & PM A - part,1.0,39.91,39.91
+SFO-002051,3068,2025-12-11,Parts,Chassis lube & PM A - part,1.0,32.4,32.4
+SFO-002051,3068,2025-12-11,Parts,Chassis lube & PM A - part,1.0,37.46,37.46
+SFO-002051,3068,2025-12-11,Shop supplies,Shop supplies,1.0,4.11,4.11
+SFO-002051,3068,2025-12-11,Tax,Sales tax (IN),1.0,7.68,7.68
+RTT-002605,4001,2025-12-11,Labor,Starter / alternator - labor 0.9hr,0.9,150.48,135.43
+RTT-002605,4001,2025-12-11,Parts,Starter / alternator - part,1.0,61.51,61.51
+RTT-002605,4001,2025-12-11,Parts,Starter / alternator - part,1.0,93.22,93.22
+RTT-002605,4001,2025-12-11,Shop supplies,Shop supplies,1.0,4.79,4.79
+RTT-002605,4001,2025-12-11,Tax,Sales tax (IL),1.0,12.77,12.77
+RTT-002618,4004,2025-12-11,Labor,Air system - labor 0.9hr,0.9,150.48,135.43
+RTT-002618,4004,2025-12-11,Parts,Air system - part,1.0,33.98,33.98
+RTT-002618,4004,2025-12-11,Parts,Air system - part,1.0,66.72,66.72
+RTT-002618,4004,2025-12-11,Parts,Air system - part,1.0,69.78,69.78
+RTT-002618,4004,2025-12-11,Shop supplies,Shop supplies,1.0,5.24,5.24
+RTT-002618,4004,2025-12-11,Tax,Sales tax (IL),1.0,14.06,14.06
+SFO-002070,4005,2025-12-11,Labor,Steer tyres - labor 0.9hr,0.9,172.92,155.63
+SFO-002070,4005,2025-12-11,Parts,Steer tyres - part,1.0,362.32,362.32
+SFO-002070,4005,2025-12-11,Shop supplies,Shop supplies,1.0,14.98,14.98
+SFO-002070,4005,2025-12-11,Tax,Sales tax (IN),1.0,25.36,25.36
+IRA-001721,4015,2025-12-12,Labor,Tow & recovery - labor 4.2hr,4.2,187.44,787.25
+IRA-001721,4015,2025-12-12,Parts,Tow & recovery - part,1.0,518.35,518.35
+IRA-001721,4015,2025-12-12,Parts,Tow & recovery - part,1.0,353.35,353.35
+IRA-001721,4015,2025-12-12,Parts,Tow & recovery - part,1.0,521.6,521.6
+IRA-001721,4015,2025-12-12,Shop supplies,Shop supplies,1.0,49.12,49.12
+IRA-001721,4015,2025-12-12,Tax,Sales tax (IA),1.0,97.53,97.53
+SFO-002101,4017,2025-12-12,Labor,Chassis lube & PM A - labor 1.6hr,1.6,172.92,276.67
+SFO-002101,4017,2025-12-12,Parts,Chassis lube & PM A - part,1.0,36.77,36.77
+SFO-002101,4017,2025-12-12,Parts,Chassis lube & PM A - part,1.0,30.59,30.59
+SFO-002101,4017,2025-12-12,Shop supplies,Shop supplies,1.0,2.5,2.5
+SFO-002101,4017,2025-12-12,Tax,Sales tax (IN),1.0,4.72,4.72
+RTT-002630,3028,2025-12-13,Labor,Air brake valves - labor 3.3hr,3.3,150.48,496.58
+RTT-002630,3028,2025-12-13,Parts,Air brake valves - part,1.0,204.09,204.09
+RTT-002630,3028,2025-12-13,Parts,Air brake valves - part,1.0,107.95,107.95
+RTT-002630,3028,2025-12-13,Parts,Air brake valves - part,1.0,93.41,93.41
+RTT-002630,3028,2025-12-13,Shop supplies,Shop supplies,1.0,11.18,11.18
+RTT-002630,3028,2025-12-13,Tax,Sales tax (IL),1.0,33.45,33.45
+RTT-002637,1155,2025-12-14,Labor,FHWA periodic inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-002637,1155,2025-12-14,Parts,FHWA periodic inspection - part,1.0,17.3,17.3
+RTT-002637,1155,2025-12-14,Shop supplies,Shop supplies,1.0,0.92,0.92
+RTT-002637,1155,2025-12-14,Tax,Sales tax (IL),1.0,1.43,1.43
+RTT-002673,530084,2025-12-15,Labor,Annual DOT inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-002707,4004,2025-12-17,Labor,Air system - labor 0.7hr,0.7,150.48,105.34
+RTT-002707,4004,2025-12-17,Parts,Air system - part,1.0,78.39,78.39
+RTT-002707,4004,2025-12-17,Parts,Air system - part,1.0,56.45,56.45
+RTT-002707,4004,2025-12-17,Parts,Air system - part,1.0,76.52,76.52
+RTT-002707,4004,2025-12-17,Shop supplies,Shop supplies,1.0,7.29,7.29
+RTT-002707,4004,2025-12-17,Tax,Sales tax (IL),1.0,17.44,17.44
+GLF-002626,4007,2025-12-17,Labor,Cooling system - labor 1.4hr,1.4,128.04,179.26
+GLF-002626,4007,2025-12-17,Parts,Cooling system - part,1.0,31.55,31.55
+GLF-002626,4007,2025-12-17,Parts,Cooling system - part,1.0,37.78,37.78
+GLF-002626,4007,2025-12-17,Shop supplies,Shop supplies,1.0,2.76,2.76
+GLF-002626,4007,2025-12-17,Tax,Sales tax (OH),1.0,5.03,5.03
+CDR-002049,1155,2025-12-18,Labor,Steer tyres - labor 0.4hr,0.4,122.76,49.1
+CDR-002049,1155,2025-12-18,Parts,Steer tyres - part,1.0,254.72,254.72
+CDR-002049,1155,2025-12-18,Parts,Steer tyres - part,1.0,278.01,278.01
+CDR-002049,1155,2025-12-18,Shop supplies,Shop supplies,1.0,21.14,21.14
+CDR-002049,1155,2025-12-18,Tax,Sales tax (IL),1.0,43.95,43.95
+GCT-002774,4005,2025-12-18,Labor,Lighting - labor 0.8hr,0.8,117.48,93.98
+GCT-002774,4005,2025-12-18,Parts,Lighting - part,1.0,56.27,56.27
+GCT-002774,4005,2025-12-18,Shop supplies,Shop supplies,1.0,1.47,1.47
+GCT-002774,4005,2025-12-18,Tax,Sales tax (MO),1.0,4.28,4.28
+SFO-002129,530080,2025-12-19,Labor,Trailer tyres - labor 0.6hr,0.6,172.92,103.75
+SFO-002129,530080,2025-12-19,Parts,Trailer tyres - part,1.0,302.45,302.45
+SFO-002129,530080,2025-12-19,Shop supplies,Shop supplies,1.0,10.5,10.5
+SFO-002129,530080,2025-12-19,Tax,Sales tax (IN),1.0,21.17,21.17
+RTT-002710,1150,2025-12-20,Labor,Engine oil & filters - labor 1.2hr,1.2,150.48,180.58
+RTT-002710,1150,2025-12-20,Parts,Engine oil & filters - part,1.0,35.6,35.6
+RTT-002710,1150,2025-12-20,Parts,Engine oil & filters - part,1.0,42.03,42.03
+RTT-002710,1150,2025-12-20,Shop supplies,Shop supplies,1.0,3.35,3.35
+RTT-002710,1150,2025-12-20,Tax,Sales tax (IL),1.0,6.4,6.4
+RTT-002729,3068,2025-12-20,Labor,Brake shoes & drums - labor 3.5hr,3.5,150.48,526.68
+RTT-002729,3068,2025-12-20,Parts,Brake shoes & drums - part,1.0,175.98,175.98
+RTT-002729,3068,2025-12-20,Parts,Brake shoes & drums - part,1.0,198.28,198.28
+RTT-002729,3068,2025-12-20,Shop supplies,Shop supplies,1.0,11.23,11.23
+RTT-002729,3068,2025-12-20,Tax,Sales tax (IL),1.0,30.88,30.88
+GLF-002667,4001,2025-12-20,Labor,Air system - labor 4.1hr,4.1,128.04,524.96
+GLF-002667,4001,2025-12-20,Parts,Air system - part,1.0,272.31,272.31
+GLF-002667,4001,2025-12-20,Parts,Air system - part,1.0,195.59,195.59
+GLF-002667,4001,2025-12-20,Parts,Air system - part,1.0,129.04,129.04
+GLF-002667,4001,2025-12-20,Shop supplies,Shop supplies,1.0,25.23,25.23
+GLF-002667,4001,2025-12-20,Tax,Sales tax (OH),1.0,43.28,43.28
+SFO-002152,1155,2025-12-22,Labor,Drive tyres - labor 0.7hr,0.7,172.92,121.04
+SFO-002152,1155,2025-12-22,Parts,Drive tyres - part,1.0,336.68,336.68
+SFO-002152,1155,2025-12-22,Shop supplies,Shop supplies,1.0,16.32,16.32
+SFO-002152,1155,2025-12-22,Tax,Sales tax (IN),1.0,23.57,23.57
+GCT-002797,531062,2025-12-23,Labor,Air system - labor 1.4hr,1.4,117.48,164.47
+GCT-002797,531062,2025-12-23,Parts,Air system - part,1.0,39.87,39.87
+GCT-002797,531062,2025-12-23,Parts,Air system - part,1.0,104.35,104.35
+GCT-002797,531062,2025-12-23,Shop supplies,Shop supplies,1.0,7.57,7.57
+GCT-002797,531062,2025-12-23,Tax,Sales tax (MO),1.0,10.96,10.96
+RTT-002734,4006,2025-12-24,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-002755,531054,2025-12-24,Labor,Cooling system - labor 1.0hr,1.0,150.48,150.48
+RTT-002755,531054,2025-12-24,Parts,Cooling system - part,1.0,63.32,63.32
+RTT-002755,531054,2025-12-24,Parts,Cooling system - part,1.0,77.78,77.78
+RTT-002755,531054,2025-12-24,Shop supplies,Shop supplies,1.0,4.15,4.15
+RTT-002755,531054,2025-12-24,Tax,Sales tax (IL),1.0,11.64,11.64
+RTT-002778,1150,2025-12-25,Labor,Starter / alternator - labor 1.0hr,1.0,150.48,150.48
+RTT-002778,1150,2025-12-25,Parts,Starter / alternator - part,1.0,71.57,71.57
+RTT-002778,1150,2025-12-25,Shop supplies,Shop supplies,1.0,3.4,3.4
+RTT-002778,1150,2025-12-25,Tax,Sales tax (IL),1.0,5.9,5.9
+VTC-002269,1155,2025-12-25,Labor,Steer tyres - labor 0.8hr,0.8,129.36,103.49
+VTC-002269,1155,2025-12-25,Parts,Steer tyres - part,1.0,248.92,248.92
+VTC-002269,1155,2025-12-25,Shop supplies,Shop supplies,1.0,9.62,9.62
+VTC-002269,1155,2025-12-25,Tax,Sales tax (TN),1.0,23.65,23.65
+PSF-003610,3059,2025-12-25,Labor,Electrical - labor 4.8hr,4.8,134.64,646.27
+PSF-003610,3059,2025-12-25,Parts,Electrical - part,1.0,238.53,238.53
+PSF-003610,3059,2025-12-25,Parts,Electrical - part,1.0,115.61,115.61
+PSF-003610,3059,2025-12-25,Shop supplies,Shop supplies,1.0,18.64,18.64
+PSF-003610,3059,2025-12-25,Tax,Sales tax (GA),1.0,28.33,28.33
+GLF-002698,3068,2025-12-25,Labor,Aftertreatment / DPF - labor 1.5hr,1.5,128.04,192.06
+GLF-002698,3068,2025-12-25,Parts,Aftertreatment / DPF - part,1.0,45.81,45.81
+GLF-002698,3068,2025-12-25,Parts,Aftertreatment / DPF - part,1.0,47.72,47.72
+GLF-002698,3068,2025-12-25,Shop supplies,Shop supplies,1.0,5.07,5.07
+GLF-002698,3068,2025-12-25,Tax,Sales tax (OH),1.0,6.78,6.78
+RTT-002807,533409,2025-12-26,Labor,Aftertreatment / DPF - labor 1.7hr,1.7,150.48,255.82
+RTT-002807,533409,2025-12-26,Parts,Aftertreatment / DPF - part,1.0,167.78,167.78
+RTT-002807,533409,2025-12-26,Parts,Aftertreatment / DPF - part,1.0,83.95,83.95
+RTT-002807,533409,2025-12-26,Shop supplies,Shop supplies,1.0,11.87,11.87
+RTT-002807,533409,2025-12-26,Tax,Sales tax (IL),1.0,20.77,20.77
+RTT-002843,1152,2025-12-27,Labor,FHWA periodic inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-002843,1152,2025-12-27,Parts,FHWA periodic inspection - part,1.0,26.45,26.45
+RTT-002843,1152,2025-12-27,Shop supplies,Shop supplies,1.0,0.74,0.74
+RTT-002843,1152,2025-12-27,Tax,Sales tax (IL),1.0,2.18,2.18
+RTT-002868,3069,2025-12-27,Labor,Engine oil & filters - labor 1.1hr,1.1,150.48,165.53
+RTT-002868,3069,2025-12-27,Parts,Engine oil & filters - part,1.0,48.49,48.49
+RTT-002868,3069,2025-12-27,Parts,Engine oil & filters - part,1.0,45.39,45.39
+RTT-002868,3069,2025-12-27,Shop supplies,Shop supplies,1.0,3.8,3.8
+RTT-002868,3069,2025-12-27,Tax,Sales tax (IL),1.0,7.75,7.75
+RTT-002909,533292,2025-12-29,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-002909,533292,2025-12-29,Parts,FHWA periodic inspection - part,1.0,18.68,18.68
+RTT-002909,533292,2025-12-29,Shop supplies,Shop supplies,1.0,0.71,0.71
+RTT-002909,533292,2025-12-29,Tax,Sales tax (IL),1.0,1.54,1.54
+VTC-002301,4007,2025-12-30,Labor,Suspension - labor 1.6hr,1.6,129.36,206.98
+VTC-002301,4007,2025-12-30,Parts,Suspension - part,1.0,27.08,27.08
+VTC-002301,4007,2025-12-30,Shop supplies,Shop supplies,1.0,1.31,1.31
+VTC-002301,4007,2025-12-30,Tax,Sales tax (TN),1.0,2.57,2.57
+RTT-002916,1140,2025-12-31,Labor,Air system - labor 1.4hr,1.4,150.48,210.67
+RTT-002916,1140,2025-12-31,Parts,Air system - part,1.0,74.18,74.18
+RTT-002916,1140,2025-12-31,Shop supplies,Shop supplies,1.0,2.11,2.11
+RTT-002916,1140,2025-12-31,Tax,Sales tax (IL),1.0,6.12,6.12
+LSD-001989,1141,2025-12-31,Labor,Trailer tyres - labor 0.5hr,0.5,125.4,62.7
+LSD-001989,1141,2025-12-31,Parts,Trailer tyres - part,1.0,266.61,266.61
+LSD-001989,1141,2025-12-31,Parts,Trailer tyres - part,1.0,262.22,262.22
+LSD-001989,1141,2025-12-31,Shop supplies,Shop supplies,1.0,20.32,20.32
+LSD-001989,1141,2025-12-31,Tax,Sales tax (TX),1.0,43.63,43.63
+RTT-002924,4005,2026-01-01,Labor,Electrical - labor 1.1hr,1.1,150.48,165.53
+RTT-002924,4005,2026-01-01,Parts,Electrical - part,1.0,61.55,61.55
+RTT-002924,4005,2026-01-01,Parts,Electrical - part,1.0,92.25,92.25
+RTT-002924,4005,2026-01-01,Parts,Electrical - part,1.0,76.25,76.25
+RTT-002924,4005,2026-01-01,Shop supplies,Shop supplies,1.0,8.4,8.4
+RTT-002924,4005,2026-01-01,Tax,Sales tax (IL),1.0,18.98,18.98
+RTT-002942,4016,2026-01-01,Labor,PM B service - labor 1.4hr,1.4,150.48,210.67
+RTT-002942,4016,2026-01-01,Parts,PM B service - part,1.0,36.54,36.54
+RTT-002942,4016,2026-01-01,Parts,PM B service - part,1.0,44.47,44.47
+RTT-002942,4016,2026-01-01,Shop supplies,Shop supplies,1.0,2.33,2.33
+RTT-002942,4016,2026-01-01,Tax,Sales tax (IL),1.0,6.68,6.68
+RTT-002953,4001,2026-01-02,Labor,Annual DOT inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-002953,4001,2026-01-02,Parts,Annual DOT inspection - part,1.0,22.52,22.52
+RTT-002953,4001,2026-01-02,Shop supplies,Shop supplies,1.0,1.07,1.07
+RTT-002953,4001,2026-01-02,Tax,Sales tax (IL),1.0,1.86,1.86
+MTW-005205,4010,2026-01-03,Labor,Starter / alternator - labor 1.3hr,1.3,120.12,156.16
+MTW-005205,4010,2026-01-03,Parts,Starter / alternator - part,1.0,59.22,59.22
+MTW-005205,4010,2026-01-03,Parts,Starter / alternator - part,1.0,64.76,64.76
+MTW-005205,4010,2026-01-03,Shop supplies,Shop supplies,1.0,6.32,6.32
+MTW-005205,4010,2026-01-03,Tax,Sales tax (IL),1.0,10.23,10.23
+RTT-002982,533423,2026-01-04,Labor,Engine oil & filters - labor 1.7hr,1.7,150.48,255.82
+RTT-002982,533423,2026-01-04,Parts,Engine oil & filters - part,1.0,46.3,46.3
+RTT-002982,533423,2026-01-04,Parts,Engine oil & filters - part,1.0,51.76,51.76
+RTT-002982,533423,2026-01-04,Parts,Engine oil & filters - part,1.0,39.08,39.08
+RTT-002982,533423,2026-01-04,Shop supplies,Shop supplies,1.0,7.41,7.41
+RTT-002982,533423,2026-01-04,Tax,Sales tax (IL),1.0,11.31,11.31
+GCT-002836,4006,2026-01-05,Labor,Trailer tyres - labor 0.7hr,0.7,117.48,82.24
+GCT-002836,4006,2026-01-05,Parts,Trailer tyres - part,1.0,260.21,260.21
+GCT-002836,4006,2026-01-05,Shop supplies,Shop supplies,1.0,11.29,11.29
+GCT-002836,4006,2026-01-05,Tax,Sales tax (MO),1.0,19.78,19.78
+MTW-005225,4007,2026-01-05,Labor,PM B service - labor 1.5hr,1.5,120.12,180.18
+MTW-005225,4007,2026-01-05,Parts,PM B service - part,1.0,30.34,30.34
+MTW-005225,4007,2026-01-05,Parts,PM B service - part,1.0,30.01,30.01
+MTW-005225,4007,2026-01-05,Shop supplies,Shop supplies,1.0,1.63,1.63
+MTW-005225,4007,2026-01-05,Tax,Sales tax (IL),1.0,4.98,4.98
+LSD-002008,4006,2026-01-06,Labor,Aftertreatment / DPF - labor 1.3hr,1.3,125.4,163.02
+LSD-002008,4006,2026-01-06,Parts,Aftertreatment / DPF - part,1.0,54.69,54.69
+LSD-002008,4006,2026-01-06,Shop supplies,Shop supplies,1.0,2.77,2.77
+LSD-002008,4006,2026-01-06,Tax,Sales tax (TX),1.0,4.51,4.51
+GLF-002703,3068,2026-01-07,Labor,Electrical - labor 1.2hr,1.2,128.04,153.65
+GLF-002703,3068,2026-01-07,Parts,Electrical - part,1.0,67.32,67.32
+GLF-002703,3068,2026-01-07,Parts,Electrical - part,1.0,36.27,36.27
+GLF-002703,3068,2026-01-07,Parts,Electrical - part,1.0,62.83,62.83
+GLF-002703,3068,2026-01-07,Shop supplies,Shop supplies,1.0,5.63,5.63
+GLF-002703,3068,2026-01-07,Tax,Sales tax (OH),1.0,12.07,12.07
+MTW-005251,4005,2026-01-09,Labor,HVAC - labor 0.9hr,0.9,120.12,108.11
+MTW-005251,4005,2026-01-09,Parts,HVAC - part,1.0,41.43,41.43
+MTW-005251,4005,2026-01-09,Shop supplies,Shop supplies,1.0,2.16,2.16
+MTW-005251,4005,2026-01-09,Tax,Sales tax (IL),1.0,3.42,3.42
+RTT-003009,533502,2026-01-10,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-003009,533502,2026-01-10,Parts,Annual DOT inspection - part,1.0,40.14,40.14
+RTT-003009,533502,2026-01-10,Shop supplies,Shop supplies,1.0,1.24,1.24
+RTT-003009,533502,2026-01-10,Tax,Sales tax (IL),1.0,3.31,3.31
+RTT-003026,1153,2026-01-12,Labor,Chassis lube & PM A - labor 1.5hr,1.5,150.48,225.72
+RTT-003026,1153,2026-01-12,Parts,Chassis lube & PM A - part,1.0,40.16,40.16
+RTT-003026,1153,2026-01-12,Parts,Chassis lube & PM A - part,1.0,32.51,32.51
+RTT-003026,1153,2026-01-12,Shop supplies,Shop supplies,1.0,2.59,2.59
+RTT-003026,1153,2026-01-12,Tax,Sales tax (IL),1.0,6.0,6.0
+CDR-002064,4004,2026-01-12,Labor,PM B service - labor 1.1hr,1.1,122.76,135.04
+CDR-002064,4004,2026-01-12,Parts,PM B service - part,1.0,31.49,31.49
+CDR-002064,4004,2026-01-12,Parts,PM B service - part,1.0,28.55,28.55
+CDR-002064,4004,2026-01-12,Parts,PM B service - part,1.0,39.93,39.93
+CDR-002064,4004,2026-01-12,Shop supplies,Shop supplies,1.0,5.05,5.05
+CDR-002064,4004,2026-01-12,Tax,Sales tax (IL),1.0,8.25,8.25
+RTT-003057,4015,2026-01-12,Labor,Engine oil & filters - labor 1.1hr,1.1,150.48,165.53
+RTT-003057,4015,2026-01-12,Parts,Engine oil & filters - part,1.0,44.94,44.94
+RTT-003057,4015,2026-01-12,Parts,Engine oil & filters - part,1.0,34.12,34.12
+RTT-003057,4015,2026-01-12,Shop supplies,Shop supplies,1.0,4.0,4.0
+RTT-003057,4015,2026-01-12,Tax,Sales tax (IL),1.0,6.52,6.52
+SKS-007581,531062,2026-01-12,Labor,Engine - labor 2.2hr,2.2,170.28,374.62
+SKS-007581,531062,2026-01-12,Parts,Engine - part,1.0,156.7,156.7
+SKS-007581,531062,2026-01-12,Shop supplies,Shop supplies,1.0,8.06,8.06
+SKS-007581,531062,2026-01-12,Tax,Sales tax (AZ),1.0,13.48,13.48
+RTT-003081,3069,2026-01-16,Labor,Turbocharger - labor 1.5hr,1.5,150.48,225.72
+RTT-003081,3069,2026-01-16,Parts,Turbocharger - part,1.0,275.81,275.81
+RTT-003081,3069,2026-01-16,Parts,Turbocharger - part,1.0,89.77,89.77
+RTT-003081,3069,2026-01-16,Parts,Turbocharger - part,1.0,277.46,277.46
+RTT-003081,3069,2026-01-16,Shop supplies,Shop supplies,1.0,22.83,22.83
+RTT-003081,3069,2026-01-16,Tax,Sales tax (IL),1.0,53.05,53.05
+RTT-003085,4013,2026-01-17,Labor,Drive tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-003085,4013,2026-01-17,Parts,Drive tyres - part,1.0,339.83,339.83
+RTT-003085,4013,2026-01-17,Parts,Drive tyres - part,1.0,314.9,314.9
+RTT-003085,4013,2026-01-17,Shop supplies,Shop supplies,1.0,16.94,16.94
+RTT-003085,4013,2026-01-17,Tax,Sales tax (IL),1.0,54.02,54.02
+RTT-003126,533496,2026-01-17,Labor,Transmission - labor 0.8hr,0.8,150.48,120.38
+RTT-003126,533496,2026-01-17,Parts,Transmission - part,1.0,68.94,68.94
+RTT-003126,533496,2026-01-17,Parts,Transmission - part,1.0,77.13,77.13
+RTT-003126,533496,2026-01-17,Shop supplies,Shop supplies,1.0,7.46,7.46
+RTT-003126,533496,2026-01-17,Tax,Sales tax (IL),1.0,12.05,12.05
+LSD-002035,3068,2026-01-18,Labor,Fuel system - labor 0.8hr,0.8,125.4,100.32
+LSD-002035,3068,2026-01-18,Parts,Fuel system - part,1.0,36.19,36.19
+LSD-002035,3068,2026-01-18,Shop supplies,Shop supplies,1.0,1.2,1.2
+LSD-002035,3068,2026-01-18,Tax,Sales tax (TX),1.0,2.99,2.99
+MTW-005272,4006,2026-01-19,Labor,Engine oil & filters - labor 1.4hr,1.4,120.12,168.17
+MTW-005272,4006,2026-01-19,Parts,Engine oil & filters - part,1.0,34.52,34.52
+MTW-005272,4006,2026-01-19,Parts,Engine oil & filters - part,1.0,31.27,31.27
+MTW-005272,4006,2026-01-19,Shop supplies,Shop supplies,1.0,2.99,2.99
+MTW-005272,4006,2026-01-19,Tax,Sales tax (IL),1.0,5.43,5.43
+RTT-003133,4007,2026-01-19,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-003133,4007,2026-01-19,Parts,Annual DOT inspection - part,1.0,43.51,43.51
+RTT-003133,4007,2026-01-19,Shop supplies,Shop supplies,1.0,2.12,2.12
+RTT-003133,4007,2026-01-19,Tax,Sales tax (IL),1.0,3.59,3.59
+RTT-003136,530080,2026-01-20,Labor,Annual DOT inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-003144,3068,2026-01-21,Labor,Cooling system - labor 1.5hr,1.5,150.48,225.72
+RTT-003144,3068,2026-01-21,Parts,Cooling system - part,1.0,236.45,236.45
+RTT-003144,3068,2026-01-21,Parts,Cooling system - part,1.0,215.58,215.58
+RTT-003144,3068,2026-01-21,Shop supplies,Shop supplies,1.0,14.66,14.66
+RTT-003144,3068,2026-01-21,Tax,Sales tax (IL),1.0,37.29,37.29
+RTT-003174,4002,2026-01-21,Labor,Chassis lube & PM A - labor 1.4hr,1.4,150.48,210.67
+RTT-003174,4002,2026-01-21,Parts,Chassis lube & PM A - part,1.0,41.6,41.6
+RTT-003174,4002,2026-01-21,Parts,Chassis lube & PM A - part,1.0,37.5,37.5
+RTT-003174,4002,2026-01-21,Parts,Chassis lube & PM A - part,1.0,30.77,30.77
+RTT-003174,4002,2026-01-21,Shop supplies,Shop supplies,1.0,3.72,3.72
+RTT-003174,4002,2026-01-21,Tax,Sales tax (IL),1.0,9.06,9.06
+RTT-003191,4002,2026-01-22,Labor,Aftertreatment / DPF - labor 1.6hr,1.6,150.48,240.77
+RTT-003191,4002,2026-01-22,Parts,Aftertreatment / DPF - part,1.0,55.92,55.92
+RTT-003191,4002,2026-01-22,Parts,Aftertreatment / DPF - part,1.0,72.59,72.59
+RTT-003191,4002,2026-01-22,Shop supplies,Shop supplies,1.0,6.88,6.88
+RTT-003191,4002,2026-01-22,Tax,Sales tax (IL),1.0,10.6,10.6
+RTT-003218,4012,2026-01-22,Labor,Steer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-003218,4012,2026-01-22,Parts,Steer tyres - part,1.0,305.31,305.31
+RTT-003218,4012,2026-01-22,Shop supplies,Shop supplies,1.0,11.84,11.84
+RTT-003218,4012,2026-01-22,Tax,Sales tax (IL),1.0,25.19,25.19
+RTT-003251,4010,2026-01-23,Labor,PM B service - labor 1.3hr,1.3,150.48,195.62
+RTT-003251,4010,2026-01-23,Parts,PM B service - part,1.0,43.79,43.79
+RTT-003251,4010,2026-01-23,Parts,PM B service - part,1.0,39.06,39.06
+RTT-003251,4010,2026-01-23,Shop supplies,Shop supplies,1.0,4.0,4.0
+RTT-003251,4010,2026-01-23,Tax,Sales tax (IL),1.0,6.84,6.84
+SKS-007605,3028,2026-01-25,Labor,PM B service - labor 1.3hr,1.3,170.28,221.36
+SKS-007605,3028,2026-01-25,Parts,PM B service - part,1.0,39.38,39.38
+SKS-007605,3028,2026-01-25,Parts,PM B service - part,1.0,46.38,46.38
+SKS-007605,3028,2026-01-25,Parts,PM B service - part,1.0,41.47,41.47
+SKS-007605,3028,2026-01-25,Shop supplies,Shop supplies,1.0,6.36,6.36
+SKS-007605,3028,2026-01-25,Tax,Sales tax (AZ),1.0,10.94,10.94
+RTT-003292,4012,2026-01-25,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-003292,4012,2026-01-25,Parts,Annual DOT inspection - part,1.0,30.28,30.28
+RTT-003292,4012,2026-01-25,Shop supplies,Shop supplies,1.0,1.33,1.33
+RTT-003292,4012,2026-01-25,Tax,Sales tax (IL),1.0,2.5,2.5
+RTT-003296,4019,2026-01-25,Labor,Brake shoes & drums - labor 2.9hr,2.9,150.48,436.39
+RTT-003296,4019,2026-01-25,Parts,Brake shoes & drums - part,1.0,111.18,111.18
+RTT-003296,4019,2026-01-25,Parts,Brake shoes & drums - part,1.0,190.86,190.86
+RTT-003296,4019,2026-01-25,Parts,Brake shoes & drums - part,1.0,171.6,171.6
+RTT-003296,4019,2026-01-25,Shop supplies,Shop supplies,1.0,18.37,18.37
+RTT-003296,4019,2026-01-25,Tax,Sales tax (IL),1.0,39.08,39.08
+RTT-003311,3069,2026-01-26,Labor,HVAC - labor 1.3hr,1.3,150.48,195.62
+RTT-003311,3069,2026-01-26,Parts,HVAC - part,1.0,97.64,97.64
+RTT-003311,3069,2026-01-26,Shop supplies,Shop supplies,1.0,5.35,5.35
+RTT-003311,3069,2026-01-26,Tax,Sales tax (IL),1.0,8.06,8.06
+CDR-002104,4001,2026-01-26,Labor,Air system - labor 3.5hr,3.5,122.76,429.66
+CDR-002104,4001,2026-01-26,Parts,Air system - part,1.0,332.45,332.45
+CDR-002104,4001,2026-01-26,Parts,Air system - part,1.0,156.96,156.96
+CDR-002104,4001,2026-01-26,Shop supplies,Shop supplies,1.0,26.4,26.4
+CDR-002104,4001,2026-01-26,Tax,Sales tax (IL),1.0,40.38,40.38
+RTT-003344,4019,2026-01-27,Labor,Air system - labor 1.1hr,1.1,150.48,165.53
+RTT-003344,4019,2026-01-27,Parts,Air system - part,1.0,78.37,78.37
+RTT-003344,4019,2026-01-27,Parts,Air system - part,1.0,60.66,60.66
+RTT-003344,4019,2026-01-27,Shop supplies,Shop supplies,1.0,7.57,7.57
+RTT-003344,4019,2026-01-27,Tax,Sales tax (IL),1.0,11.47,11.47
+GLF-002736,4019,2026-01-29,Labor,Engine oil & filters - labor 1.7hr,1.7,128.04,217.67
+GLF-002736,4019,2026-01-29,Parts,Engine oil & filters - part,1.0,29.55,29.55
+GLF-002736,4019,2026-01-29,Parts,Engine oil & filters - part,1.0,34.69,34.69
+GLF-002736,4019,2026-01-29,Shop supplies,Shop supplies,1.0,2.84,2.84
+GLF-002736,4019,2026-01-29,Tax,Sales tax (OH),1.0,4.66,4.66
+RTT-003363,4014,2026-01-31,Labor,Steering - labor 0.7hr,0.7,150.48,105.34
+RTT-003363,4014,2026-01-31,Parts,Steering - part,1.0,93.83,93.83
+RTT-003363,4014,2026-01-31,Parts,Steering - part,1.0,95.56,95.56
+RTT-003363,4014,2026-01-31,Parts,Steering - part,1.0,96.55,96.55
+RTT-003363,4014,2026-01-31,Shop supplies,Shop supplies,1.0,11.21,11.21
+RTT-003363,4014,2026-01-31,Tax,Sales tax (IL),1.0,23.59,23.59
+RTT-003391,533408,2026-02-02,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-003391,533408,2026-02-02,Parts,Annual DOT inspection - part,1.0,23.71,23.71
+RTT-003391,533408,2026-02-02,Shop supplies,Shop supplies,1.0,1.1,1.1
+RTT-003391,533408,2026-02-02,Tax,Sales tax (IL),1.0,1.96,1.96
+RTT-003430,1150,2026-02-03,Labor,Aftertreatment / DPF - labor 1.8hr,1.8,150.48,270.86
+RTT-003430,1150,2026-02-03,Parts,Aftertreatment / DPF - part,1.0,100.4,100.4
+RTT-003430,1150,2026-02-03,Shop supplies,Shop supplies,1.0,3.55,3.55
+RTT-003430,1150,2026-02-03,Tax,Sales tax (IL),1.0,8.28,8.28
+RTT-003434,3068,2026-02-03,Labor,Fifth wheel - labor 0.6hr,0.6,150.48,90.29
+RTT-003434,3068,2026-02-03,Parts,Fifth wheel - part,1.0,84.45,84.45
+RTT-003434,3068,2026-02-03,Parts,Fifth wheel - part,1.0,77.58,77.58
+RTT-003434,3068,2026-02-03,Parts,Fifth wheel - part,1.0,78.44,78.44
+RTT-003434,3068,2026-02-03,Shop supplies,Shop supplies,1.0,11.37,11.37
+RTT-003434,3068,2026-02-03,Tax,Sales tax (IL),1.0,19.84,19.84
+CDR-002124,533292,2026-02-03,Labor,Drive tyres - labor 0.7hr,0.7,122.76,85.93
+CDR-002124,533292,2026-02-03,Parts,Drive tyres - part,1.0,271.59,271.59
+CDR-002124,533292,2026-02-03,Shop supplies,Shop supplies,1.0,12.83,12.83
+CDR-002124,533292,2026-02-03,Tax,Sales tax (IL),1.0,22.41,22.41
+RTT-003438,533454,2026-02-03,Labor,Annual DOT inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-003446,1152,2026-02-04,Labor,Fifth wheel - labor 0.7hr,0.7,150.48,105.34
+RTT-003446,1152,2026-02-04,Parts,Fifth wheel - part,1.0,71.09,71.09
+RTT-003446,1152,2026-02-04,Parts,Fifth wheel - part,1.0,34.82,34.82
+RTT-003446,1152,2026-02-04,Parts,Fifth wheel - part,1.0,47.9,47.9
+RTT-003446,1152,2026-02-04,Shop supplies,Shop supplies,1.0,4.64,4.64
+RTT-003446,1152,2026-02-04,Tax,Sales tax (IL),1.0,12.69,12.69
+RTT-003456,4001,2026-02-04,Labor,Air system - labor 1.0hr,1.0,150.48,150.48
+RTT-003456,4001,2026-02-04,Parts,Air system - part,1.0,97.47,97.47
+RTT-003456,4001,2026-02-04,Parts,Air system - part,1.0,33.74,33.74
+RTT-003456,4001,2026-02-04,Shop supplies,Shop supplies,1.0,5.69,5.69
+RTT-003456,4001,2026-02-04,Tax,Sales tax (IL),1.0,10.82,10.82
+GLF-002772,4012,2026-02-04,Labor,Engine oil & filters - labor 1.1hr,1.1,128.04,140.84
+GLF-002772,4012,2026-02-04,Parts,Engine oil & filters - part,1.0,22.12,22.12
+GLF-002772,4012,2026-02-04,Parts,Engine oil & filters - part,1.0,24.24,24.24
+GLF-002772,4012,2026-02-04,Shop supplies,Shop supplies,1.0,1.61,1.61
+GLF-002772,4012,2026-02-04,Tax,Sales tax (OH),1.0,3.36,3.36
+MTW-005297,4018,2026-02-04,Labor,Turbocharger - labor 2.5hr,2.5,120.12,300.3
+MTW-005297,4018,2026-02-04,Parts,Turbocharger - part,1.0,140.97,140.97
+MTW-005297,4018,2026-02-04,Parts,Turbocharger - part,1.0,159.75,159.75
+MTW-005297,4018,2026-02-04,Shop supplies,Shop supplies,1.0,12.54,12.54
+MTW-005297,4018,2026-02-04,Tax,Sales tax (IL),1.0,24.81,24.81
+RTT-003491,1141,2026-02-06,Labor,Engine oil & filters - labor 1.7hr,1.7,150.48,255.82
+RTT-003491,1141,2026-02-06,Parts,Engine oil & filters - part,1.0,25.14,25.14
+RTT-003491,1141,2026-02-06,Parts,Engine oil & filters - part,1.0,27.78,27.78
+RTT-003491,1141,2026-02-06,Shop supplies,Shop supplies,1.0,2.2,2.2
+RTT-003491,1141,2026-02-06,Tax,Sales tax (IL),1.0,4.37,4.37
+SFO-002185,3059,2026-02-06,Labor,Cooling system - labor 0.5hr,0.5,172.92,86.46
+SFO-002185,3059,2026-02-06,Parts,Cooling system - part,1.0,62.94,62.94
+SFO-002185,3059,2026-02-06,Parts,Cooling system - part,1.0,112.25,112.25
+SFO-002185,3059,2026-02-06,Shop supplies,Shop supplies,1.0,4.8,4.8
+SFO-002185,3059,2026-02-06,Tax,Sales tax (IN),1.0,12.26,12.26
+LSD-002040,4001,2026-02-06,Labor,Brake chambers - labor 2.8hr,2.8,125.4,351.12
+LSD-002040,4001,2026-02-06,Parts,Brake chambers - part,1.0,93.7,93.7
+LSD-002040,4001,2026-02-06,Parts,Brake chambers - part,1.0,126.57,126.57
+LSD-002040,4001,2026-02-06,Parts,Brake chambers - part,1.0,85.81,85.81
+LSD-002040,4001,2026-02-06,Shop supplies,Shop supplies,1.0,11.24,11.24
+LSD-002040,4001,2026-02-06,Tax,Sales tax (TX),1.0,25.25,25.25
+LSD-002069,4004,2026-02-07,Labor,Engine - labor 1.9hr,1.9,125.4,238.26
+LSD-002069,4004,2026-02-07,Parts,Engine - part,1.0,75.61,75.61
+LSD-002069,4004,2026-02-07,Parts,Engine - part,1.0,261.73,261.73
+LSD-002069,4004,2026-02-07,Shop supplies,Shop supplies,1.0,13.63,13.63
+LSD-002069,4004,2026-02-07,Tax,Sales tax (TX),1.0,27.83,27.83
+VTC-002325,4006,2026-02-07,Labor,HVAC - labor 0.5hr,0.5,129.36,64.68
+VTC-002325,4006,2026-02-07,Parts,HVAC - part,1.0,31.68,31.68
+VTC-002325,4006,2026-02-07,Parts,HVAC - part,1.0,83.03,83.03
+VTC-002325,4006,2026-02-07,Shop supplies,Shop supplies,1.0,5.67,5.67
+VTC-002325,4006,2026-02-07,Tax,Sales tax (TN),1.0,10.9,10.9
+RTT-003530,4007,2026-02-09,Labor,Brake shoes & drums - labor 3.0hr,3.0,150.48,451.44
+RTT-003530,4007,2026-02-09,Parts,Brake shoes & drums - part,1.0,202.36,202.36
+RTT-003530,4007,2026-02-09,Parts,Brake shoes & drums - part,1.0,160.91,160.91
+RTT-003530,4007,2026-02-09,Shop supplies,Shop supplies,1.0,19.7,19.7
+RTT-003530,4007,2026-02-09,Tax,Sales tax (IL),1.0,29.97,29.97
+RTT-003561,534443,2026-02-09,Labor,Differential - labor 1.2hr,1.2,150.48,180.58
+RTT-003561,534443,2026-02-09,Parts,Differential - part,1.0,152.46,152.46
+RTT-003561,534443,2026-02-09,Parts,Differential - part,1.0,190.01,190.01
+RTT-003561,534443,2026-02-09,Shop supplies,Shop supplies,1.0,13.47,13.47
+RTT-003561,534443,2026-02-09,Tax,Sales tax (IL),1.0,28.25,28.25
+RTT-003591,1155,2026-02-10,Labor,PM B service - labor 1.2hr,1.2,150.48,180.58
+RTT-003591,1155,2026-02-10,Parts,PM B service - part,1.0,26.74,26.74
+RTT-003591,1155,2026-02-10,Parts,PM B service - part,1.0,28.24,28.24
+RTT-003591,1155,2026-02-10,Shop supplies,Shop supplies,1.0,2.74,2.74
+RTT-003591,1155,2026-02-10,Tax,Sales tax (IL),1.0,4.54,4.54
+RTT-003626,4019,2026-02-10,Labor,Electrical - labor 2.3hr,2.3,150.48,346.1
+RTT-003626,4019,2026-02-10,Parts,Electrical - part,1.0,242.88,242.88
+RTT-003626,4019,2026-02-10,Parts,Electrical - part,1.0,226.38,226.38
+RTT-003626,4019,2026-02-10,Shop supplies,Shop supplies,1.0,16.35,16.35
+RTT-003626,4019,2026-02-10,Tax,Sales tax (IL),1.0,38.71,38.71
+RTT-003656,531054,2026-02-10,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+GLF-002800,1152,2026-02-11,Labor,Starter / alternator - labor 1.4hr,1.4,128.04,179.26
+GLF-002800,1152,2026-02-11,Parts,Starter / alternator - part,1.0,23.85,23.85
+GLF-002800,1152,2026-02-11,Parts,Starter / alternator - part,1.0,49.95,49.95
+GLF-002800,1152,2026-02-11,Shop supplies,Shop supplies,1.0,2.01,2.01
+GLF-002800,1152,2026-02-11,Tax,Sales tax (OH),1.0,5.35,5.35
+TPM-007271,3068,2026-02-13,Labor,Tow & recovery - labor 2.3hr,2.3,182.16,418.97
+TPM-007271,3068,2026-02-13,Parts,Tow & recovery - part,1.0,411.05,411.05
+TPM-007271,3068,2026-02-13,Parts,Tow & recovery - part,1.0,322.98,322.98
+TPM-007271,3068,2026-02-13,Shop supplies,Shop supplies,1.0,23.22,23.22
+TPM-007271,3068,2026-02-13,Tax,Sales tax (MN),1.0,57.84,57.84
+GLF-002817,533496,2026-02-14,Labor,Roof panel - labor 1.4hr,1.4,128.04,179.26
+GLF-002817,533496,2026-02-14,Parts,Roof panel - part,1.0,201.53,201.53
+GLF-002817,533496,2026-02-14,Shop supplies,Shop supplies,1.0,6.81,6.81
+GLF-002817,533496,2026-02-14,Tax,Sales tax (OH),1.0,14.61,14.61
+RTT-003670,1152,2026-02-16,Labor,Aftertreatment / DPF - labor 1.0hr,1.0,150.48,150.48
+RTT-003670,1152,2026-02-16,Parts,Aftertreatment / DPF - part,1.0,92.42,92.42
+RTT-003670,1152,2026-02-16,Shop supplies,Shop supplies,1.0,4.41,4.41
+RTT-003670,1152,2026-02-16,Tax,Sales tax (IL),1.0,7.62,7.62
+RTT-003708,4001,2026-02-16,Labor,PM B service - labor 1.0hr,1.0,150.48,150.48
+RTT-003708,4001,2026-02-16,Parts,PM B service - part,1.0,31.38,31.38
+RTT-003708,4001,2026-02-16,Parts,PM B service - part,1.0,38.86,38.86
+RTT-003708,4001,2026-02-16,Shop supplies,Shop supplies,1.0,3.79,3.79
+RTT-003708,4001,2026-02-16,Tax,Sales tax (IL),1.0,5.79,5.79
+CDR-002137,4015,2026-02-16,Labor,Drive tyres - labor 0.8hr,0.8,122.76,98.21
+CDR-002137,4015,2026-02-16,Parts,Drive tyres - part,1.0,258.15,258.15
+CDR-002137,4015,2026-02-16,Shop supplies,Shop supplies,1.0,7.42,7.42
+CDR-002137,4015,2026-02-16,Tax,Sales tax (IL),1.0,21.3,21.3
+LSD-002083,4018,2026-02-16,Labor,Trailer tyres - labor 0.8hr,0.8,125.4,100.32
+LSD-002083,4018,2026-02-16,Parts,Trailer tyres - part,1.0,256.97,256.97
+LSD-002083,4018,2026-02-16,Parts,Trailer tyres - part,1.0,236.17,236.17
+LSD-002083,4018,2026-02-16,Shop supplies,Shop supplies,1.0,19.0,19.0
+LSD-002083,4018,2026-02-16,Tax,Sales tax (TX),1.0,40.68,40.68
+SFO-002191,533390,2026-02-16,Labor,Electrical - labor 1.2hr,1.2,172.92,207.5
+SFO-002191,533390,2026-02-16,Parts,Electrical - part,1.0,122.1,122.1
+SFO-002191,533390,2026-02-16,Parts,Electrical - part,1.0,187.36,187.36
+SFO-002191,533390,2026-02-16,Shop supplies,Shop supplies,1.0,13.88,13.88
+SFO-002191,533390,2026-02-16,Tax,Sales tax (IN),1.0,21.66,21.66
+RTT-003748,4005,2026-02-17,Labor,Lighting - labor 1.1hr,1.1,150.48,165.53
+RTT-003748,4005,2026-02-17,Parts,Lighting - part,1.0,90.16,90.16
+RTT-003748,4005,2026-02-17,Parts,Lighting - part,1.0,41.67,41.67
+RTT-003748,4005,2026-02-17,Parts,Lighting - part,1.0,47.23,47.23
+RTT-003748,4005,2026-02-17,Shop supplies,Shop supplies,1.0,7.22,7.22
+RTT-003748,4005,2026-02-17,Tax,Sales tax (IL),1.0,14.77,14.77
+RTT-003771,3059,2026-02-19,Labor,FHWA periodic inspection - labor 1.2hr,1.2,150.48,180.58
+RTT-003771,3059,2026-02-19,Parts,FHWA periodic inspection - part,1.0,37.03,37.03
+RTT-003771,3059,2026-02-19,Parts,FHWA periodic inspection - part,1.0,22.09,22.09
+RTT-003771,3059,2026-02-19,Shop supplies,Shop supplies,1.0,3.19,3.19
+RTT-003771,3059,2026-02-19,Tax,Sales tax (IL),1.0,4.88,4.88
+RTT-003803,4010,2026-02-20,Labor,HVAC - labor 1.4hr,1.4,150.48,210.67
+RTT-003803,4010,2026-02-20,Parts,HVAC - part,1.0,92.24,92.24
+RTT-003803,4010,2026-02-20,Parts,HVAC - part,1.0,28.18,28.18
+RTT-003803,4010,2026-02-20,Parts,HVAC - part,1.0,71.96,71.96
+RTT-003803,4010,2026-02-20,Shop supplies,Shop supplies,1.0,5.3,5.3
+RTT-003803,4010,2026-02-20,Tax,Sales tax (IL),1.0,15.87,15.87
+SKS-007632,3059,2026-02-21,Labor,PM B service - labor 1.3hr,1.3,170.28,221.36
+SKS-007632,3059,2026-02-21,Parts,PM B service - part,1.0,40.9,40.9
+SKS-007632,3059,2026-02-21,Parts,PM B service - part,1.0,40.2,40.2
+SKS-007632,3059,2026-02-21,Parts,PM B service - part,1.0,45.31,45.31
+SKS-007632,3059,2026-02-21,Shop supplies,Shop supplies,1.0,5.91,5.91
+SKS-007632,3059,2026-02-21,Tax,Sales tax (AZ),1.0,10.87,10.87
+IRA-001749,1152,2026-02-22,Labor,Roadside tyre - labor 1.8hr,1.8,187.44,337.39
+IRA-001749,1152,2026-02-22,Parts,Roadside tyre - part,1.0,514.27,514.27
+IRA-001749,1152,2026-02-22,Shop supplies,Shop supplies,1.0,25.99,25.99
+IRA-001749,1152,2026-02-22,Tax,Sales tax (IA),1.0,36.0,36.0
+RTT-003808,3028,2026-02-22,Labor,Suspension - labor 0.8hr,0.8,150.48,120.38
+RTT-003808,3028,2026-02-22,Parts,Suspension - part,1.0,28.0,28.0
+RTT-003808,3028,2026-02-22,Shop supplies,Shop supplies,1.0,1.07,1.07
+RTT-003808,3028,2026-02-22,Tax,Sales tax (IL),1.0,2.31,2.31
+LSD-002101,3069,2026-02-22,Labor,Clutch - labor 3.3hr,3.3,125.4,413.82
+LSD-002101,3069,2026-02-22,Parts,Clutch - part,1.0,232.75,232.75
+LSD-002101,3069,2026-02-22,Parts,Clutch - part,1.0,253.86,253.86
+LSD-002101,3069,2026-02-22,Parts,Clutch - part,1.0,230.58,230.58
+LSD-002101,3069,2026-02-22,Shop supplies,Shop supplies,1.0,36.91,36.91
+LSD-002101,3069,2026-02-22,Tax,Sales tax (TX),1.0,59.17,59.17
+RTT-003827,4013,2026-02-22,Labor,Steer tyres - labor 0.9hr,0.9,150.48,135.43
+RTT-003827,4013,2026-02-22,Parts,Steer tyres - part,1.0,338.39,338.39
+RTT-003827,4013,2026-02-22,Shop supplies,Shop supplies,1.0,9.28,9.28
+RTT-003827,4013,2026-02-22,Tax,Sales tax (IL),1.0,27.92,27.92
+CDR-002178,1154,2026-02-24,Labor,Aftertreatment / DPF - labor 2.4hr,2.4,122.76,294.62
+CDR-002178,1154,2026-02-24,Parts,Aftertreatment / DPF - part,1.0,228.2,228.2
+CDR-002178,1154,2026-02-24,Parts,Aftertreatment / DPF - part,1.0,152.13,152.13
+CDR-002178,1154,2026-02-24,Parts,Aftertreatment / DPF - part,1.0,100.41,100.41
+CDR-002178,1154,2026-02-24,Shop supplies,Shop supplies,1.0,21.65,21.65
+CDR-002178,1154,2026-02-24,Tax,Sales tax (IL),1.0,39.66,39.66
+RTT-003850,4005,2026-02-24,Labor,Steer tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-003850,4005,2026-02-24,Parts,Steer tyres - part,1.0,290.19,290.19
+RTT-003850,4005,2026-02-24,Shop supplies,Shop supplies,1.0,10.06,10.06
+RTT-003850,4005,2026-02-24,Tax,Sales tax (IL),1.0,23.94,23.94
+RTT-003868,1140,2026-02-25,Labor,Fuel system - labor 0.8hr,0.8,150.48,120.38
+RTT-003868,1140,2026-02-25,Parts,Fuel system - part,1.0,28.68,28.68
+RTT-003868,1140,2026-02-25,Shop supplies,Shop supplies,1.0,1.47,1.47
+RTT-003868,1140,2026-02-25,Tax,Sales tax (IL),1.0,2.37,2.37
+GCT-002869,3069,2026-02-25,Labor,Drive tyres - labor 0.4hr,0.4,117.48,46.99
+GCT-002869,3069,2026-02-25,Parts,Drive tyres - part,1.0,265.5,265.5
+GCT-002869,3069,2026-02-25,Shop supplies,Shop supplies,1.0,13.12,13.12
+GCT-002869,3069,2026-02-25,Tax,Sales tax (MO),1.0,20.18,20.18
+RTT-003894,4002,2026-02-25,Labor,Suspension - labor 0.9hr,0.9,150.48,135.43
+RTT-003894,4002,2026-02-25,Parts,Suspension - part,1.0,68.97,68.97
+RTT-003894,4002,2026-02-25,Shop supplies,Shop supplies,1.0,2.68,2.68
+RTT-003894,4002,2026-02-25,Tax,Sales tax (IL),1.0,5.69,5.69
+SKS-007665,533448,2026-02-25,Labor,Differential - labor 1.2hr,1.2,170.28,204.34
+SKS-007665,533448,2026-02-25,Parts,Differential - part,1.0,175.53,175.53
+SKS-007665,533448,2026-02-25,Parts,Differential - part,1.0,203.11,203.11
+SKS-007665,533448,2026-02-25,Shop supplies,Shop supplies,1.0,12.22,12.22
+SKS-007665,533448,2026-02-25,Tax,Sales tax (AZ),1.0,32.56,32.56
+RTT-003903,1140,2026-02-26,Labor,Chassis lube & PM A - labor 1.4hr,1.4,150.48,210.67
+RTT-003903,1140,2026-02-26,Parts,Chassis lube & PM A - part,1.0,25.63,25.63
+RTT-003903,1140,2026-02-26,Parts,Chassis lube & PM A - part,1.0,41.02,41.02
+RTT-003903,1140,2026-02-26,Parts,Chassis lube & PM A - part,1.0,43.44,43.44
+RTT-003903,1140,2026-02-26,Shop supplies,Shop supplies,1.0,2.83,2.83
+RTT-003903,1140,2026-02-26,Tax,Sales tax (IL),1.0,9.08,9.08
+LSD-002115,530080,2026-02-26,Labor,Transmission - labor 2.1hr,2.1,125.4,263.34
+LSD-002115,530080,2026-02-26,Parts,Transmission - part,1.0,38.2,38.2
+LSD-002115,530080,2026-02-26,Parts,Transmission - part,1.0,134.16,134.16
+LSD-002115,530080,2026-02-26,Shop supplies,Shop supplies,1.0,7.7,7.7
+LSD-002115,530080,2026-02-26,Tax,Sales tax (TX),1.0,14.22,14.22
+TPM-007297,4019,2026-02-27,Labor,Air line failure - labor 3.6hr,3.6,182.16,655.78
+TPM-007297,4019,2026-02-27,Parts,Air line failure - part,1.0,416.38,416.38
+TPM-007297,4019,2026-02-27,Shop supplies,Shop supplies,1.0,17.39,17.39
+TPM-007297,4019,2026-02-27,Tax,Sales tax (MN),1.0,32.81,32.81
+SFO-002232,4015,2026-03-03,Labor,Electrical - labor 0.9hr,0.9,172.92,155.63
+SFO-002232,4015,2026-03-03,Parts,Electrical - part,1.0,35.31,35.31
+SFO-002232,4015,2026-03-03,Parts,Electrical - part,1.0,42.1,42.1
+SFO-002232,4015,2026-03-03,Shop supplies,Shop supplies,1.0,2.41,2.41
+SFO-002232,4015,2026-03-03,Tax,Sales tax (IN),1.0,5.42,5.42
+LSD-002133,533248,2026-03-03,Labor,Cooling system - labor 1.8hr,1.8,125.4,225.72
+LSD-002133,533248,2026-03-03,Parts,Cooling system - part,1.0,79.51,79.51
+LSD-002133,533248,2026-03-03,Shop supplies,Shop supplies,1.0,2.12,2.12
+LSD-002133,533248,2026-03-03,Tax,Sales tax (TX),1.0,6.56,6.56
+RTT-003934,1152,2026-03-04,Labor,Chassis lube & PM A - labor 1.1hr,1.1,150.48,165.53
+RTT-003934,1152,2026-03-04,Parts,Chassis lube & PM A - part,1.0,43.42,43.42
+RTT-003934,1152,2026-03-04,Parts,Chassis lube & PM A - part,1.0,49.55,49.55
+RTT-003934,1152,2026-03-04,Shop supplies,Shop supplies,1.0,2.59,2.59
+RTT-003934,1152,2026-03-04,Tax,Sales tax (IL),1.0,7.67,7.67
+CDR-002184,4001,2026-03-05,Labor,Air system - labor 0.8hr,0.8,122.76,98.21
+CDR-002184,4001,2026-03-05,Parts,Air system - part,1.0,27.05,27.05
+CDR-002184,4001,2026-03-05,Parts,Air system - part,1.0,50.37,50.37
+CDR-002184,4001,2026-03-05,Parts,Air system - part,1.0,68.95,68.95
+CDR-002184,4001,2026-03-05,Shop supplies,Shop supplies,1.0,5.53,5.53
+CDR-002184,4001,2026-03-05,Tax,Sales tax (IL),1.0,12.08,12.08
+RTT-003949,4019,2026-03-05,Labor,Aftertreatment / DPF - labor 0.7hr,0.7,150.48,105.34
+RTT-003949,4019,2026-03-05,Parts,Aftertreatment / DPF - part,1.0,43.58,43.58
+RTT-003949,4019,2026-03-05,Parts,Aftertreatment / DPF - part,1.0,69.92,69.92
+RTT-003949,4019,2026-03-05,Parts,Aftertreatment / DPF - part,1.0,66.32,66.32
+RTT-003949,4019,2026-03-05,Shop supplies,Shop supplies,1.0,6.68,6.68
+RTT-003949,4019,2026-03-05,Tax,Sales tax (IL),1.0,14.84,14.84
+RTT-003973,530090,2026-03-06,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-003973,530090,2026-03-06,Parts,FHWA periodic inspection - part,1.0,28.34,28.34
+RTT-003973,530090,2026-03-06,Shop supplies,Shop supplies,1.0,1.0,1.0
+RTT-003973,530090,2026-03-06,Tax,Sales tax (IL),1.0,2.34,2.34
+RTT-003978,1153,2026-03-07,Labor,Fifth wheel - labor 0.8hr,0.8,150.48,120.38
+RTT-003978,1153,2026-03-07,Parts,Fifth wheel - part,1.0,46.67,46.67
+RTT-003978,1153,2026-03-07,Shop supplies,Shop supplies,1.0,2.44,2.44
+RTT-003978,1153,2026-03-07,Tax,Sales tax (IL),1.0,3.85,3.85
+GLF-002831,4005,2026-03-07,Labor,Chassis lube & PM A - labor 1.0hr,1.0,128.04,128.04
+GLF-002831,4005,2026-03-07,Parts,Chassis lube & PM A - part,1.0,35.06,35.06
+GLF-002831,4005,2026-03-07,Parts,Chassis lube & PM A - part,1.0,34.61,34.61
+GLF-002831,4005,2026-03-07,Parts,Chassis lube & PM A - part,1.0,38.15,38.15
+GLF-002831,4005,2026-03-07,Shop supplies,Shop supplies,1.0,4.81,4.81
+GLF-002831,4005,2026-03-07,Tax,Sales tax (OH),1.0,7.82,7.82
+LSD-002155,4012,2026-03-07,Labor,Brake chambers - labor 2.6hr,2.6,125.4,326.04
+LSD-002155,4012,2026-03-07,Parts,Brake chambers - part,1.0,127.82,127.82
+LSD-002155,4012,2026-03-07,Parts,Brake chambers - part,1.0,77.61,77.61
+LSD-002155,4012,2026-03-07,Shop supplies,Shop supplies,1.0,8.72,8.72
+LSD-002155,4012,2026-03-07,Tax,Sales tax (TX),1.0,16.95,16.95
+VTC-002330,533496,2026-03-07,Labor,Air system - labor 1.0hr,1.0,129.36,129.36
+VTC-002330,533496,2026-03-07,Parts,Air system - part,1.0,76.2,76.2
+VTC-002330,533496,2026-03-07,Shop supplies,Shop supplies,1.0,2.08,2.08
+VTC-002330,533496,2026-03-07,Tax,Sales tax (TN),1.0,7.24,7.24
+MTW-005308,4013,2026-03-08,Labor,Engine oil & filters - labor 1.3hr,1.3,120.12,156.16
+MTW-005308,4013,2026-03-08,Parts,Engine oil & filters - part,1.0,35.3,35.3
+MTW-005308,4013,2026-03-08,Parts,Engine oil & filters - part,1.0,23.37,23.37
+MTW-005308,4013,2026-03-08,Shop supplies,Shop supplies,1.0,2.69,2.69
+MTW-005308,4013,2026-03-08,Tax,Sales tax (IL),1.0,4.84,4.84
+RTT-003997,4018,2026-03-08,Labor,Electrical - labor 1.8hr,1.8,150.48,270.86
+RTT-003997,4018,2026-03-08,Parts,Electrical - part,1.0,170.05,170.05
+RTT-003997,4018,2026-03-08,Parts,Electrical - part,1.0,239.32,239.32
+RTT-003997,4018,2026-03-08,Parts,Electrical - part,1.0,462.05,462.05
+RTT-003997,4018,2026-03-08,Shop supplies,Shop supplies,1.0,26.05,26.05
+RTT-003997,4018,2026-03-08,Tax,Sales tax (IL),1.0,71.89,71.89
+MTW-005325,3068,2026-03-09,Labor,Aftertreatment / DPF - labor 1.2hr,1.2,120.12,144.14
+MTW-005325,3068,2026-03-09,Parts,Aftertreatment / DPF - part,1.0,70.99,70.99
+MTW-005325,3068,2026-03-09,Parts,Aftertreatment / DPF - part,1.0,31.13,31.13
+MTW-005325,3068,2026-03-09,Parts,Aftertreatment / DPF - part,1.0,59.76,59.76
+MTW-005325,3068,2026-03-09,Shop supplies,Shop supplies,1.0,7.58,7.58
+MTW-005325,3068,2026-03-09,Tax,Sales tax (IL),1.0,13.36,13.36
+RTT-004030,4002,2026-03-09,Labor,Annual DOT inspection - labor 1.2hr,1.2,150.48,180.58
+RTT-004030,4002,2026-03-09,Parts,Annual DOT inspection - part,1.0,24.96,24.96
+RTT-004030,4002,2026-03-09,Shop supplies,Shop supplies,1.0,1.11,1.11
+RTT-004030,4002,2026-03-09,Tax,Sales tax (IL),1.0,2.06,2.06
+LSD-002164,4006,2026-03-09,Labor,Air brake valves - labor 3.0hr,3.0,125.4,376.2
+LSD-002164,4006,2026-03-09,Parts,Air brake valves - part,1.0,92.13,92.13
+LSD-002164,4006,2026-03-09,Parts,Air brake valves - part,1.0,150.36,150.36
+LSD-002164,4006,2026-03-09,Shop supplies,Shop supplies,1.0,13.06,13.06
+LSD-002164,4006,2026-03-09,Tax,Sales tax (TX),1.0,20.01,20.01
+GLF-002834,533496,2026-03-09,Labor,Roof panel - labor 2.3hr,2.3,128.04,294.49
+GLF-002834,533496,2026-03-09,Parts,Roof panel - part,1.0,140.77,140.77
+GLF-002834,533496,2026-03-09,Shop supplies,Shop supplies,1.0,6.16,6.16
+GLF-002834,533496,2026-03-09,Tax,Sales tax (OH),1.0,10.21,10.21
+RTT-004071,1156,2026-03-10,Labor,FHWA periodic inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-004100,3068,2026-03-10,Labor,PM B service - labor 1.5hr,1.5,150.48,225.72
+RTT-004100,3068,2026-03-10,Parts,PM B service - part,1.0,41.26,41.26
+RTT-004100,3068,2026-03-10,Parts,PM B service - part,1.0,33.18,33.18
+RTT-004100,3068,2026-03-10,Shop supplies,Shop supplies,1.0,3.04,3.04
+RTT-004100,3068,2026-03-10,Tax,Sales tax (IL),1.0,6.14,6.14
+RTT-004117,4019,2026-03-10,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-004146,4005,2026-03-11,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-004146,4005,2026-03-11,Parts,FHWA periodic inspection - part,1.0,22.24,22.24
+RTT-004146,4005,2026-03-11,Parts,FHWA periodic inspection - part,1.0,38.82,38.82
+RTT-004146,4005,2026-03-11,Shop supplies,Shop supplies,1.0,3.26,3.26
+RTT-004146,4005,2026-03-11,Tax,Sales tax (IL),1.0,5.04,5.04
+RTT-004156,4001,2026-03-12,Labor,Starter / alternator - labor 1.4hr,1.4,150.48,210.67
+RTT-004156,4001,2026-03-12,Parts,Starter / alternator - part,1.0,64.92,64.92
+RTT-004156,4001,2026-03-12,Shop supplies,Shop supplies,1.0,1.74,1.74
+RTT-004156,4001,2026-03-12,Tax,Sales tax (IL),1.0,5.36,5.36
+RTT-004188,4005,2026-03-12,Labor,Starter / alternator - labor 0.9hr,0.9,150.48,135.43
+RTT-004188,4005,2026-03-12,Parts,Starter / alternator - part,1.0,76.1,76.1
+RTT-004188,4005,2026-03-12,Shop supplies,Shop supplies,1.0,2.82,2.82
+RTT-004188,4005,2026-03-12,Tax,Sales tax (IL),1.0,6.28,6.28
+RTT-004229,4006,2026-03-12,Labor,Steering - labor 1.0hr,1.0,150.48,150.48
+RTT-004229,4006,2026-03-12,Parts,Steering - part,1.0,33.14,33.14
+RTT-004229,4006,2026-03-12,Parts,Steering - part,1.0,87.39,87.39
+RTT-004229,4006,2026-03-12,Shop supplies,Shop supplies,1.0,5.41,5.41
+RTT-004229,4006,2026-03-12,Tax,Sales tax (IL),1.0,9.94,9.94
+LSD-002189,4019,2026-03-12,Labor,Exhaust - labor 1.4hr,1.4,125.4,175.56
+LSD-002189,4019,2026-03-12,Parts,Exhaust - part,1.0,34.15,34.15
+LSD-002189,4019,2026-03-12,Parts,Exhaust - part,1.0,55.59,55.59
+LSD-002189,4019,2026-03-12,Parts,Exhaust - part,1.0,67.78,67.78
+LSD-002189,4019,2026-03-12,Shop supplies,Shop supplies,1.0,5.0,5.0
+LSD-002189,4019,2026-03-12,Tax,Sales tax (TX),1.0,13.0,13.0
+RTT-004240,4014,2026-03-14,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-004267,530079,2026-03-18,Labor,FHWA periodic inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-004267,530079,2026-03-18,Parts,FHWA periodic inspection - part,1.0,20.98,20.98
+RTT-004267,530079,2026-03-18,Shop supplies,Shop supplies,1.0,0.84,0.84
+RTT-004267,530079,2026-03-18,Tax,Sales tax (IL),1.0,1.73,1.73
+RTT-004294,533409,2026-03-20,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-004334,1150,2026-03-24,Labor,PM B service - labor 1.4hr,1.4,150.48,210.67
+RTT-004334,1150,2026-03-24,Parts,PM B service - part,1.0,30.79,30.79
+RTT-004334,1150,2026-03-24,Parts,PM B service - part,1.0,31.91,31.91
+RTT-004334,1150,2026-03-24,Parts,PM B service - part,1.0,40.57,40.57
+RTT-004334,1150,2026-03-24,Shop supplies,Shop supplies,1.0,3.1,3.1
+RTT-004334,1150,2026-03-24,Tax,Sales tax (IL),1.0,8.52,8.52
+RTT-004372,3069,2026-03-25,Labor,Annual DOT inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-004372,3069,2026-03-25,Parts,Annual DOT inspection - part,1.0,18.66,18.66
+RTT-004372,3069,2026-03-25,Parts,Annual DOT inspection - part,1.0,35.72,35.72
+RTT-004372,3069,2026-03-25,Shop supplies,Shop supplies,1.0,2.98,2.98
+RTT-004372,3069,2026-03-25,Tax,Sales tax (IL),1.0,4.49,4.49
+GLF-002837,1154,2026-03-26,Labor,Brake chambers - labor 2.5hr,2.5,128.04,320.1
+GLF-002837,1154,2026-03-26,Parts,Brake chambers - part,1.0,81.07,81.07
+GLF-002837,1154,2026-03-26,Parts,Brake chambers - part,1.0,79.16,79.16
+GLF-002837,1154,2026-03-26,Shop supplies,Shop supplies,1.0,6.69,6.69
+GLF-002837,1154,2026-03-26,Tax,Sales tax (OH),1.0,11.62,11.62
+RTT-004375,4017,2026-03-26,Labor,Chassis lube & PM A - labor 1.5hr,1.5,150.48,225.72
+RTT-004375,4017,2026-03-26,Parts,Chassis lube & PM A - part,1.0,45.3,45.3
+RTT-004375,4017,2026-03-26,Parts,Chassis lube & PM A - part,1.0,36.17,36.17
+RTT-004375,4017,2026-03-26,Shop supplies,Shop supplies,1.0,2.16,2.16
+RTT-004375,4017,2026-03-26,Tax,Sales tax (IL),1.0,6.72,6.72
+LSD-002215,1140,2026-03-27,Labor,Fuel system - labor 0.9hr,0.9,125.4,112.86
+LSD-002215,1140,2026-03-27,Parts,Fuel system - part,1.0,46.28,46.28
+LSD-002215,1140,2026-03-27,Shop supplies,Shop supplies,1.0,1.73,1.73
+LSD-002215,1140,2026-03-27,Tax,Sales tax (TX),1.0,3.82,3.82
+RTT-004409,1155,2026-03-27,Labor,Exhaust - labor 0.6hr,0.6,150.48,90.29
+RTT-004409,1155,2026-03-27,Parts,Exhaust - part,1.0,94.4,94.4
+RTT-004409,1155,2026-03-27,Shop supplies,Shop supplies,1.0,3.41,3.41
+RTT-004409,1155,2026-03-27,Tax,Sales tax (IL),1.0,7.79,7.79
+SKS-007706,3068,2026-03-27,Labor,Steer tyres - labor 0.4hr,0.4,170.28,68.11
+SKS-007706,3068,2026-03-27,Parts,Steer tyres - part,1.0,366.06,366.06
+SKS-007706,3068,2026-03-27,Shop supplies,Shop supplies,1.0,9.82,9.82
+SKS-007706,3068,2026-03-27,Tax,Sales tax (AZ),1.0,31.48,31.48
+RTT-004438,4017,2026-04-01,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-004438,4017,2026-04-01,Parts,Annual DOT inspection - part,1.0,35.02,35.02
+RTT-004438,4017,2026-04-01,Shop supplies,Shop supplies,1.0,1.25,1.25
+RTT-004438,4017,2026-04-01,Tax,Sales tax (IL),1.0,2.89,2.89
+RTT-004479,534445,2026-04-01,Labor,Engine oil & filters - labor 0.8hr,0.8,150.48,120.38
+RTT-004479,534445,2026-04-01,Parts,Engine oil & filters - part,1.0,39.51,39.51
+RTT-004479,534445,2026-04-01,Shop supplies,Shop supplies,1.0,1.29,1.29
+RTT-004479,534445,2026-04-01,Tax,Sales tax (IL),1.0,3.26,3.26
+GCT-002899,4014,2026-04-02,Labor,Engine oil & filters - labor 1.3hr,1.3,117.48,152.72
+GCT-002899,4014,2026-04-02,Parts,Engine oil & filters - part,1.0,24.47,24.47
+GCT-002899,4014,2026-04-02,Parts,Engine oil & filters - part,1.0,27.03,27.03
+GCT-002899,4014,2026-04-02,Shop supplies,Shop supplies,1.0,2.26,2.26
+GCT-002899,4014,2026-04-02,Tax,Sales tax (MO),1.0,3.91,3.91
+GLF-002848,4007,2026-04-04,Labor,Suspension - labor 1.2hr,1.2,128.04,153.65
+GLF-002848,4007,2026-04-04,Parts,Suspension - part,1.0,37.83,37.83
+GLF-002848,4007,2026-04-04,Parts,Suspension - part,1.0,42.5,42.5
+GLF-002848,4007,2026-04-04,Parts,Suspension - part,1.0,75.08,75.08
+GLF-002848,4007,2026-04-04,Shop supplies,Shop supplies,1.0,4.08,4.08
+GLF-002848,4007,2026-04-04,Tax,Sales tax (OH),1.0,11.27,11.27
+PSF-003613,1154,2026-04-05,Labor,PM B service - labor 1.6hr,1.6,134.64,215.42
+PSF-003613,1154,2026-04-05,Parts,PM B service - part,1.0,34.07,34.07
+PSF-003613,1154,2026-04-05,Parts,PM B service - part,1.0,41.84,41.84
+PSF-003613,1154,2026-04-05,Shop supplies,Shop supplies,1.0,2.21,2.21
+PSF-003613,1154,2026-04-05,Tax,Sales tax (GA),1.0,6.07,6.07
+RTT-004497,4012,2026-04-05,Labor,Fuel system - labor 0.6hr,0.6,150.48,90.29
+RTT-004497,4012,2026-04-05,Parts,Fuel system - part,1.0,55.01,55.01
+RTT-004497,4012,2026-04-05,Parts,Fuel system - part,1.0,38.3,38.3
+RTT-004497,4012,2026-04-05,Parts,Fuel system - part,1.0,57.39,57.39
+RTT-004497,4012,2026-04-05,Shop supplies,Shop supplies,1.0,7.7,7.7
+RTT-004497,4012,2026-04-05,Tax,Sales tax (IL),1.0,12.43,12.43
+RTT-004513,4018,2026-04-05,Labor,FHWA periodic inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-004513,4018,2026-04-05,Parts,FHWA periodic inspection - part,1.0,32.11,32.11
+RTT-004513,4018,2026-04-05,Shop supplies,Shop supplies,1.0,1.18,1.18
+RTT-004513,4018,2026-04-05,Tax,Sales tax (IL),1.0,2.65,2.65
+GLF-002859,3069,2026-04-06,Labor,Chassis lube & PM A - labor 1.6hr,1.6,128.04,204.86
+GLF-002859,3069,2026-04-06,Parts,Chassis lube & PM A - part,1.0,42.53,42.53
+GLF-002859,3069,2026-04-06,Parts,Chassis lube & PM A - part,1.0,25.02,25.02
+GLF-002859,3069,2026-04-06,Parts,Chassis lube & PM A - part,1.0,41.8,41.8
+GLF-002859,3069,2026-04-06,Shop supplies,Shop supplies,1.0,4.62,4.62
+GLF-002859,3069,2026-04-06,Tax,Sales tax (OH),1.0,7.93,7.93
+RTT-004523,4013,2026-04-06,Labor,Air brake valves - labor 3.0hr,3.0,150.48,451.44
+RTT-004523,4013,2026-04-06,Parts,Air brake valves - part,1.0,173.11,173.11
+RTT-004523,4013,2026-04-06,Parts,Air brake valves - part,1.0,124.04,124.04
+RTT-004523,4013,2026-04-06,Shop supplies,Shop supplies,1.0,10.08,10.08
+RTT-004523,4013,2026-04-06,Tax,Sales tax (IL),1.0,24.51,24.51
+RTT-004546,533409,2026-04-06,Labor,Engine - labor 2.0hr,2.0,150.48,300.96
+RTT-004546,533409,2026-04-06,Parts,Engine - part,1.0,59.0,59.0
+RTT-004546,533409,2026-04-06,Shop supplies,Shop supplies,1.0,3.13,3.13
+RTT-004546,533409,2026-04-06,Tax,Sales tax (IL),1.0,4.87,4.87
+RTT-004551,530080,2026-04-07,Labor,Turbocharger - labor 0.8hr,0.8,150.48,120.38
+RTT-004551,530080,2026-04-07,Parts,Turbocharger - part,1.0,105.34,105.34
+RTT-004551,530080,2026-04-07,Parts,Turbocharger - part,1.0,55.93,55.93
+RTT-004551,530080,2026-04-07,Shop supplies,Shop supplies,1.0,5.51,5.51
+RTT-004551,530080,2026-04-07,Tax,Sales tax (IL),1.0,13.3,13.3
+LSD-002224,1150,2026-04-10,Labor,Drive tyres - labor 0.7hr,0.7,125.4,87.78
+LSD-002224,1150,2026-04-10,Parts,Drive tyres - part,1.0,272.97,272.97
+LSD-002224,1150,2026-04-10,Shop supplies,Shop supplies,1.0,14.39,14.39
+LSD-002224,1150,2026-04-10,Tax,Sales tax (TX),1.0,22.52,22.52
+RTT-004567,534443,2026-04-10,Labor,Transmission - labor 1.4hr,1.4,150.48,210.67
+RTT-004567,534443,2026-04-10,Parts,Transmission - part,1.0,162.74,162.74
+RTT-004567,534443,2026-04-10,Parts,Transmission - part,1.0,91.18,91.18
+RTT-004567,534443,2026-04-10,Shop supplies,Shop supplies,1.0,8.19,8.19
+RTT-004567,534443,2026-04-10,Tax,Sales tax (IL),1.0,20.95,20.95
+RTT-004574,4016,2026-04-11,Labor,Engine oil & filters - labor 1.1hr,1.1,150.48,165.53
+RTT-004574,4016,2026-04-11,Parts,Engine oil & filters - part,1.0,39.95,39.95
+RTT-004574,4016,2026-04-11,Parts,Engine oil & filters - part,1.0,25.78,25.78
+RTT-004574,4016,2026-04-11,Shop supplies,Shop supplies,1.0,1.78,1.78
+RTT-004574,4016,2026-04-11,Tax,Sales tax (IL),1.0,5.42,5.42
+GLF-002867,1152,2026-04-13,Labor,Drive tyres - labor 0.8hr,0.8,128.04,102.43
+GLF-002867,1152,2026-04-13,Parts,Drive tyres - part,1.0,281.16,281.16
+GLF-002867,1152,2026-04-13,Shop supplies,Shop supplies,1.0,10.44,10.44
+GLF-002867,1152,2026-04-13,Tax,Sales tax (OH),1.0,20.38,20.38
+RTT-004605,3068,2026-04-13,Labor,Drive tyres - labor 0.5hr,0.5,150.48,75.24
+RTT-004605,3068,2026-04-13,Parts,Drive tyres - part,1.0,312.64,312.64
+RTT-004605,3068,2026-04-13,Shop supplies,Shop supplies,1.0,12.72,12.72
+RTT-004605,3068,2026-04-13,Tax,Sales tax (IL),1.0,25.79,25.79
+RTT-004643,1154,2026-04-14,Labor,Turbocharger - labor 1.7hr,1.7,150.48,255.82
+RTT-004643,1154,2026-04-14,Parts,Turbocharger - part,1.0,295.39,295.39
+RTT-004643,1154,2026-04-14,Parts,Turbocharger - part,1.0,194.24,194.24
+RTT-004643,1154,2026-04-14,Shop supplies,Shop supplies,1.0,22.14,22.14
+RTT-004643,1154,2026-04-14,Tax,Sales tax (IL),1.0,40.39,40.39
+PSF-003646,1155,2026-04-14,Labor,Drive tyres - labor 0.5hr,0.5,134.64,67.32
+PSF-003646,1155,2026-04-14,Parts,Drive tyres - part,1.0,255.3,255.3
+PSF-003646,1155,2026-04-14,Shop supplies,Shop supplies,1.0,12.2,12.2
+PSF-003646,1155,2026-04-14,Tax,Sales tax (GA),1.0,20.42,20.42
+RTT-004646,3069,2026-04-16,Labor,Starter / alternator - labor 1.1hr,1.1,150.48,165.53
+RTT-004646,3069,2026-04-16,Parts,Starter / alternator - part,1.0,76.84,76.84
+RTT-004646,3069,2026-04-16,Parts,Starter / alternator - part,1.0,43.87,43.87
+RTT-004646,3069,2026-04-16,Shop supplies,Shop supplies,1.0,5.89,5.89
+RTT-004646,3069,2026-04-16,Tax,Sales tax (IL),1.0,9.96,9.96
+LSD-002229,1141,2026-04-17,Labor,Steering - labor 1.4hr,1.4,125.4,175.56
+LSD-002229,1141,2026-04-17,Parts,Steering - part,1.0,60.63,60.63
+LSD-002229,1141,2026-04-17,Shop supplies,Shop supplies,1.0,1.99,1.99
+LSD-002229,1141,2026-04-17,Tax,Sales tax (TX),1.0,5.0,5.0
+RTT-004675,534445,2026-04-19,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-004697,4010,2026-04-20,Labor,PM B service - labor 1.1hr,1.1,150.48,165.53
+RTT-004697,4010,2026-04-20,Parts,PM B service - part,1.0,45.05,45.05
+RTT-004697,4010,2026-04-20,Parts,PM B service - part,1.0,49.08,49.08
+RTT-004697,4010,2026-04-20,Shop supplies,Shop supplies,1.0,4.29,4.29
+RTT-004697,4010,2026-04-20,Tax,Sales tax (IL),1.0,7.77,7.77
+PSF-003662,4013,2026-04-21,Labor,Steer tyres - labor 0.9hr,0.9,134.64,121.18
+PSF-003662,4013,2026-04-21,Parts,Steer tyres - part,1.0,257.78,257.78
+PSF-003662,4013,2026-04-21,Parts,Steer tyres - part,1.0,268.63,268.63
+PSF-003662,4013,2026-04-21,Shop supplies,Shop supplies,1.0,26.75,26.75
+PSF-003662,4013,2026-04-21,Tax,Sales tax (GA),1.0,42.11,42.11
+RTT-004725,4004,2026-04-22,Labor,Chassis lube & PM A - labor 1.7hr,1.7,150.48,255.82
+RTT-004725,4004,2026-04-22,Parts,Chassis lube & PM A - part,1.0,47.94,47.94
+RTT-004725,4004,2026-04-22,Parts,Chassis lube & PM A - part,1.0,41.3,41.3
+RTT-004725,4004,2026-04-22,Parts,Chassis lube & PM A - part,1.0,34.83,34.83
+RTT-004725,4004,2026-04-22,Shop supplies,Shop supplies,1.0,5.47,5.47
+RTT-004725,4004,2026-04-22,Tax,Sales tax (IL),1.0,10.24,10.24
+RTT-004739,1140,2026-04-23,Labor,Trailer tyres - labor 0.8hr,0.8,150.48,120.38
+RTT-004739,1140,2026-04-23,Parts,Trailer tyres - part,1.0,318.66,318.66
+RTT-004739,1140,2026-04-23,Shop supplies,Shop supplies,1.0,9.72,9.72
+RTT-004739,1140,2026-04-23,Tax,Sales tax (IL),1.0,26.29,26.29
+RTT-004750,4001,2026-04-23,Labor,Aftertreatment / DPF - labor 1.0hr,1.0,150.48,150.48
+RTT-004750,4001,2026-04-23,Parts,Aftertreatment / DPF - part,1.0,65.46,65.46
+RTT-004750,4001,2026-04-23,Parts,Aftertreatment / DPF - part,1.0,88.57,88.57
+RTT-004750,4001,2026-04-23,Parts,Aftertreatment / DPF - part,1.0,62.79,62.79
+RTT-004750,4001,2026-04-23,Shop supplies,Shop supplies,1.0,10.8,10.8
+RTT-004750,4001,2026-04-23,Tax,Sales tax (IL),1.0,17.89,17.89
+PSF-003670,4007,2026-04-23,Labor,Engine oil & filters - labor 1.6hr,1.6,134.64,215.42
+PSF-003670,4007,2026-04-23,Parts,Engine oil & filters - part,1.0,29.66,29.66
+PSF-003670,4007,2026-04-23,Parts,Engine oil & filters - part,1.0,31.19,31.19
+PSF-003670,4007,2026-04-23,Shop supplies,Shop supplies,1.0,3.33,3.33
+PSF-003670,4007,2026-04-23,Tax,Sales tax (GA),1.0,4.87,4.87
+RTT-004791,4016,2026-04-23,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-004791,4016,2026-04-23,Parts,Annual DOT inspection - part,1.0,32.56,32.56
+RTT-004791,4016,2026-04-23,Parts,Annual DOT inspection - part,1.0,36.61,36.61
+RTT-004791,4016,2026-04-23,Shop supplies,Shop supplies,1.0,3.32,3.32
+RTT-004791,4016,2026-04-23,Tax,Sales tax (IL),1.0,5.71,5.71
+PSF-003693,4007,2026-04-24,Labor,Suspension - labor 1.0hr,1.0,134.64,134.64
+PSF-003693,4007,2026-04-24,Parts,Suspension - part,1.0,168.63,168.63
+PSF-003693,4007,2026-04-24,Parts,Suspension - part,1.0,207.12,207.12
+PSF-003693,4007,2026-04-24,Shop supplies,Shop supplies,1.0,17.84,17.84
+PSF-003693,4007,2026-04-24,Tax,Sales tax (GA),1.0,30.06,30.06
+RTT-004798,4013,2026-04-24,Labor,Aftertreatment / DPF - labor 1.1hr,1.1,150.48,165.53
+RTT-004798,4013,2026-04-24,Parts,Aftertreatment / DPF - part,1.0,98.34,98.34
+RTT-004798,4013,2026-04-24,Parts,Aftertreatment / DPF - part,1.0,195.27,195.27
+RTT-004798,4013,2026-04-24,Shop supplies,Shop supplies,1.0,14.32,14.32
+RTT-004798,4013,2026-04-24,Tax,Sales tax (IL),1.0,24.22,24.22
+RTT-004830,4015,2026-04-25,Labor,Chassis lube & PM A - labor 1.2hr,1.2,150.48,180.58
+RTT-004830,4015,2026-04-25,Parts,Chassis lube & PM A - part,1.0,33.75,33.75
+RTT-004830,4015,2026-04-25,Parts,Chassis lube & PM A - part,1.0,46.76,46.76
+RTT-004830,4015,2026-04-25,Parts,Chassis lube & PM A - part,1.0,41.9,41.9
+RTT-004830,4015,2026-04-25,Shop supplies,Shop supplies,1.0,3.5,3.5
+RTT-004830,4015,2026-04-25,Tax,Sales tax (IL),1.0,10.1,10.1
+IRA-001768,4001,2026-04-26,Labor,Jump start / batteries - labor 1.2hr,1.2,187.44,224.93
+IRA-001768,4001,2026-04-26,Parts,Jump start / batteries - part,1.0,225.28,225.28
+IRA-001768,4001,2026-04-26,Shop supplies,Shop supplies,1.0,11.46,11.46
+IRA-001768,4001,2026-04-26,Tax,Sales tax (IA),1.0,15.77,15.77
+RTT-004839,4019,2026-04-26,Labor,PM B service - labor 1.1hr,1.1,150.48,165.53
+RTT-004839,4019,2026-04-26,Parts,PM B service - part,1.0,26.4,26.4
+RTT-004839,4019,2026-04-26,Parts,PM B service - part,1.0,30.48,30.48
+RTT-004839,4019,2026-04-26,Parts,PM B service - part,1.0,36.32,36.32
+RTT-004839,4019,2026-04-26,Shop supplies,Shop supplies,1.0,3.71,3.71
+RTT-004839,4019,2026-04-26,Tax,Sales tax (IL),1.0,7.69,7.69
+RTT-004867,1140,2026-04-27,Labor,Trailer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-004867,1140,2026-04-27,Parts,Trailer tyres - part,1.0,277.64,277.64
+RTT-004867,1140,2026-04-27,Parts,Trailer tyres - part,1.0,340.7,340.7
+RTT-004867,1140,2026-04-27,Parts,Trailer tyres - part,1.0,284.91,284.91
+RTT-004867,1140,2026-04-27,Shop supplies,Shop supplies,1.0,40.81,40.81
+RTT-004867,1140,2026-04-27,Tax,Sales tax (IL),1.0,74.52,74.52
+RTT-004873,3028,2026-04-27,Labor,PM B service - labor 1.0hr,1.0,150.48,150.48
+RTT-004873,3028,2026-04-27,Parts,PM B service - part,1.0,47.15,47.15
+RTT-004873,3028,2026-04-27,Parts,PM B service - part,1.0,25.42,25.42
+RTT-004873,3028,2026-04-27,Parts,PM B service - part,1.0,39.49,39.49
+RTT-004873,3028,2026-04-27,Shop supplies,Shop supplies,1.0,3.47,3.47
+RTT-004873,3028,2026-04-27,Tax,Sales tax (IL),1.0,9.24,9.24
+GLF-002874,4004,2026-04-28,Labor,Air system - labor 0.8hr,0.8,128.04,102.43
+GLF-002874,4004,2026-04-28,Parts,Air system - part,1.0,30.02,30.02
+GLF-002874,4004,2026-04-28,Parts,Air system - part,1.0,35.87,35.87
+GLF-002874,4004,2026-04-28,Shop supplies,Shop supplies,1.0,1.93,1.93
+GLF-002874,4004,2026-04-28,Tax,Sales tax (OH),1.0,4.78,4.78
+RTT-004882,4019,2026-04-29,Labor,Air system - labor 0.8hr,0.8,150.48,120.38
+RTT-004882,4019,2026-04-29,Parts,Air system - part,1.0,72.42,72.42
+RTT-004882,4019,2026-04-29,Shop supplies,Shop supplies,1.0,1.95,1.95
+RTT-004882,4019,2026-04-29,Tax,Sales tax (IL),1.0,5.97,5.97
+LSD-002235,1154,2026-05-01,Labor,Air system - labor 1.0hr,1.0,125.4,125.4
+LSD-002235,1154,2026-05-01,Parts,Air system - part,1.0,50.35,50.35
+LSD-002235,1154,2026-05-01,Shop supplies,Shop supplies,1.0,2.21,2.21
+LSD-002235,1154,2026-05-01,Tax,Sales tax (TX),1.0,4.15,4.15
+PSF-003701,4012,2026-05-01,Labor,Engine oil & filters - labor 1.4hr,1.4,134.64,188.5
+PSF-003701,4012,2026-05-01,Parts,Engine oil & filters - part,1.0,29.59,29.59
+PSF-003701,4012,2026-05-01,Parts,Engine oil & filters - part,1.0,23.57,23.57
+PSF-003701,4012,2026-05-01,Parts,Engine oil & filters - part,1.0,31.98,31.98
+PSF-003701,4012,2026-05-01,Shop supplies,Shop supplies,1.0,3.31,3.31
+PSF-003701,4012,2026-05-01,Tax,Sales tax (GA),1.0,6.81,6.81
+SFO-002236,1155,2026-05-02,Labor,Suspension - labor 2.4hr,2.4,172.92,415.01
+SFO-002236,1155,2026-05-02,Parts,Suspension - part,1.0,347.6,347.6
+SFO-002236,1155,2026-05-02,Parts,Suspension - part,1.0,280.51,280.51
+SFO-002236,1155,2026-05-02,Parts,Suspension - part,1.0,352.74,352.74
+SFO-002236,1155,2026-05-02,Shop supplies,Shop supplies,1.0,37.69,37.69
+SFO-002236,1155,2026-05-02,Tax,Sales tax (IN),1.0,68.66,68.66
+RTT-004894,4010,2026-05-02,Labor,Fifth wheel - labor 1.0hr,1.0,150.48,150.48
+RTT-004894,4010,2026-05-02,Parts,Fifth wheel - part,1.0,83.62,83.62
+RTT-004894,4010,2026-05-02,Parts,Fifth wheel - part,1.0,83.09,83.09
+RTT-004894,4010,2026-05-02,Shop supplies,Shop supplies,1.0,4.54,4.54
+RTT-004894,4010,2026-05-02,Tax,Sales tax (IL),1.0,13.75,13.75
+LSD-002245,534445,2026-05-04,Labor,Clutch - labor 1.2hr,1.2,125.4,150.48
+LSD-002245,534445,2026-05-04,Parts,Clutch - part,1.0,91.65,91.65
+LSD-002245,534445,2026-05-04,Parts,Clutch - part,1.0,96.45,96.45
+LSD-002245,534445,2026-05-04,Shop supplies,Shop supplies,1.0,9.3,9.3
+LSD-002245,534445,2026-05-04,Tax,Sales tax (TX),1.0,15.52,15.52
+RTT-004915,4002,2026-05-06,Labor,Chassis lube & PM A - labor 1.1hr,1.1,150.48,165.53
+RTT-004915,4002,2026-05-06,Parts,Chassis lube & PM A - part,1.0,45.72,45.72
+RTT-004915,4002,2026-05-06,Parts,Chassis lube & PM A - part,1.0,44.01,44.01
+RTT-004915,4002,2026-05-06,Parts,Chassis lube & PM A - part,1.0,41.97,41.97
+RTT-004915,4002,2026-05-06,Shop supplies,Shop supplies,1.0,4.72,4.72
+RTT-004915,4002,2026-05-06,Tax,Sales tax (IL),1.0,10.87,10.87
+RTT-004947,4019,2026-05-06,Labor,Air brake valves - labor 3.2hr,3.2,150.48,481.54
+RTT-004947,4019,2026-05-06,Parts,Air brake valves - part,1.0,124.08,124.08
+RTT-004947,4019,2026-05-06,Parts,Air brake valves - part,1.0,127.73,127.73
+RTT-004947,4019,2026-05-06,Shop supplies,Shop supplies,1.0,10.81,10.81
+RTT-004947,4019,2026-05-06,Tax,Sales tax (IL),1.0,20.77,20.77
+RTT-004965,4006,2026-05-07,Labor,PM B service - labor 1.6hr,1.6,150.48,240.77
+RTT-004965,4006,2026-05-07,Parts,PM B service - part,1.0,44.24,44.24
+RTT-004965,4006,2026-05-07,Parts,PM B service - part,1.0,41.88,41.88
+RTT-004965,4006,2026-05-07,Shop supplies,Shop supplies,1.0,3.49,3.49
+RTT-004965,4006,2026-05-07,Tax,Sales tax (IL),1.0,7.1,7.1
+GCT-002938,533496,2026-05-08,Labor,Clutch - labor 1.7hr,1.7,117.48,199.72
+GCT-002938,533496,2026-05-08,Parts,Clutch - part,1.0,36.27,36.27
+GCT-002938,533496,2026-05-08,Parts,Clutch - part,1.0,126.7,126.7
+GCT-002938,533496,2026-05-08,Shop supplies,Shop supplies,1.0,8.32,8.32
+GCT-002938,533496,2026-05-08,Tax,Sales tax (MO),1.0,12.39,12.39
+RTT-004980,1153,2026-05-10,Labor,Trailer tyres - labor 0.4hr,0.4,150.48,60.19
+RTT-004980,1153,2026-05-10,Parts,Trailer tyres - part,1.0,288.46,288.46
+RTT-004980,1153,2026-05-10,Parts,Trailer tyres - part,1.0,275.7,275.7
+RTT-004980,1153,2026-05-10,Shop supplies,Shop supplies,1.0,29.92,29.92
+RTT-004980,1153,2026-05-10,Tax,Sales tax (IL),1.0,46.54,46.54
+RTT-004988,1152,2026-05-11,Labor,Fifth wheel - labor 0.8hr,0.8,150.48,120.38
+RTT-004988,1152,2026-05-11,Parts,Fifth wheel - part,1.0,64.09,64.09
+RTT-004988,1152,2026-05-11,Parts,Fifth wheel - part,1.0,64.87,64.87
+RTT-004988,1152,2026-05-11,Shop supplies,Shop supplies,1.0,6.39,6.39
+RTT-004988,1152,2026-05-11,Tax,Sales tax (IL),1.0,10.64,10.64
+LSD-002260,533496,2026-05-12,Labor,Transmission - labor 1.8hr,1.8,125.4,225.72
+LSD-002260,533496,2026-05-12,Parts,Transmission - part,1.0,83.23,83.23
+LSD-002260,533496,2026-05-12,Parts,Transmission - part,1.0,64.23,64.23
+LSD-002260,533496,2026-05-12,Shop supplies,Shop supplies,1.0,3.7,3.7
+LSD-002260,533496,2026-05-12,Tax,Sales tax (TX),1.0,12.17,12.17
+GCT-002971,4006,2026-05-13,Labor,Starter / alternator - labor 0.8hr,0.8,117.48,93.98
+GCT-002971,4006,2026-05-13,Parts,Starter / alternator - part,1.0,41.64,41.64
+GCT-002971,4006,2026-05-13,Parts,Starter / alternator - part,1.0,28.12,28.12
+GCT-002971,4006,2026-05-13,Shop supplies,Shop supplies,1.0,2.44,2.44
+GCT-002971,4006,2026-05-13,Tax,Sales tax (MO),1.0,5.3,5.3
+RTT-005016,1153,2026-05-15,Labor,PM B service - labor 1.4hr,1.4,150.48,210.67
+RTT-005016,1153,2026-05-15,Parts,PM B service - part,1.0,36.55,36.55
+RTT-005016,1153,2026-05-15,Parts,PM B service - part,1.0,43.62,43.62
+RTT-005016,1153,2026-05-15,Shop supplies,Shop supplies,1.0,2.96,2.96
+RTT-005016,1153,2026-05-15,Tax,Sales tax (IL),1.0,6.61,6.61
+RTT-005033,4001,2026-05-17,Labor,Steer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-005033,4001,2026-05-17,Parts,Steer tyres - part,1.0,298.96,298.96
+RTT-005033,4001,2026-05-17,Parts,Steer tyres - part,1.0,322.83,322.83
+RTT-005033,4001,2026-05-17,Shop supplies,Shop supplies,1.0,32.67,32.67
+RTT-005033,4001,2026-05-17,Tax,Sales tax (IL),1.0,51.3,51.3
+RTT-005073,1141,2026-05-18,Labor,Clutch - labor 2.3hr,2.3,150.48,346.1
+RTT-005073,1141,2026-05-18,Parts,Clutch - part,1.0,108.68,108.68
+RTT-005073,1141,2026-05-18,Parts,Clutch - part,1.0,234.74,234.74
+RTT-005073,1141,2026-05-18,Shop supplies,Shop supplies,1.0,17.15,17.15
+RTT-005073,1141,2026-05-18,Tax,Sales tax (IL),1.0,28.33,28.33
+GCT-003000,1155,2026-05-18,Labor,Engine oil & filters - labor 1.6hr,1.6,117.48,187.97
+GCT-003000,1155,2026-05-18,Parts,Engine oil & filters - part,1.0,33.68,33.68
+GCT-003000,1155,2026-05-18,Parts,Engine oil & filters - part,1.0,31.64,31.64
+GCT-003000,1155,2026-05-18,Shop supplies,Shop supplies,1.0,3.33,3.33
+GCT-003000,1155,2026-05-18,Tax,Sales tax (MO),1.0,4.96,4.96
+CDR-002214,4002,2026-05-19,Labor,Steer tyres - labor 0.8hr,0.8,122.76,98.21
+CDR-002214,4002,2026-05-19,Parts,Steer tyres - part,1.0,232.79,232.79
+CDR-002214,4002,2026-05-19,Shop supplies,Shop supplies,1.0,7.53,7.53
+CDR-002214,4002,2026-05-19,Tax,Sales tax (IL),1.0,19.21,19.21
+MTW-005360,4018,2026-05-20,Labor,Engine oil & filters - labor 1.6hr,1.6,120.12,192.19
+MTW-005360,4018,2026-05-20,Parts,Engine oil & filters - part,1.0,23.76,23.76
+MTW-005360,4018,2026-05-20,Parts,Engine oil & filters - part,1.0,29.3,29.3
+MTW-005360,4018,2026-05-20,Parts,Engine oil & filters - part,1.0,21.76,21.76
+MTW-005360,4018,2026-05-20,Shop supplies,Shop supplies,1.0,3.35,3.35
+MTW-005360,4018,2026-05-20,Tax,Sales tax (IL),1.0,6.17,6.17
+RTT-005094,530085,2026-05-20,Labor,Aftertreatment / DPF - labor 1.6hr,1.6,150.48,240.77
+RTT-005094,530085,2026-05-20,Parts,Aftertreatment / DPF - part,1.0,162.9,162.9
+RTT-005094,530085,2026-05-20,Parts,Aftertreatment / DPF - part,1.0,102.37,102.37
+RTT-005094,530085,2026-05-20,Shop supplies,Shop supplies,1.0,11.74,11.74
+RTT-005094,530085,2026-05-20,Tax,Sales tax (IL),1.0,21.88,21.88
+LSD-002267,4001,2026-05-21,Labor,Starter / alternator - labor 0.5hr,0.5,125.4,62.7
+LSD-002267,4001,2026-05-21,Parts,Starter / alternator - part,1.0,68.92,68.92
+LSD-002267,4001,2026-05-21,Parts,Starter / alternator - part,1.0,49.19,49.19
+LSD-002267,4001,2026-05-21,Parts,Starter / alternator - part,1.0,79.81,79.81
+LSD-002267,4001,2026-05-21,Shop supplies,Shop supplies,1.0,8.31,8.31
+LSD-002267,4001,2026-05-21,Tax,Sales tax (TX),1.0,16.33,16.33
+GCT-003027,530080,2026-05-21,Labor,Roof panel - labor 3.2hr,3.2,117.48,375.94
+GCT-003027,530080,2026-05-21,Parts,Roof panel - part,1.0,105.08,105.08
+GCT-003027,530080,2026-05-21,Shop supplies,Shop supplies,1.0,3.54,3.54
+GCT-003027,530080,2026-05-21,Tax,Sales tax (MO),1.0,7.99,7.99
+RTT-005104,1150,2026-05-22,Labor,Exhaust - labor 1.1hr,1.1,150.48,165.53
+RTT-005104,1150,2026-05-22,Parts,Exhaust - part,1.0,89.02,89.02
+RTT-005104,1150,2026-05-22,Shop supplies,Shop supplies,1.0,3.73,3.73
+RTT-005104,1150,2026-05-22,Tax,Sales tax (IL),1.0,7.34,7.34
+RTT-005143,4001,2026-05-22,Labor,Suspension - labor 1.3hr,1.3,150.48,195.62
+RTT-005143,4001,2026-05-22,Parts,Suspension - part,1.0,42.93,42.93
+RTT-005143,4001,2026-05-22,Parts,Suspension - part,1.0,57.64,57.64
+RTT-005143,4001,2026-05-22,Shop supplies,Shop supplies,1.0,3.57,3.57
+RTT-005143,4001,2026-05-22,Tax,Sales tax (IL),1.0,8.3,8.3
+RTT-005174,530090,2026-05-22,Labor,Electrical - labor 1.6hr,1.6,150.48,240.77
+RTT-005174,530090,2026-05-22,Parts,Electrical - part,1.0,124.9,124.9
+RTT-005174,530090,2026-05-22,Shop supplies,Shop supplies,1.0,4.0,4.0
+RTT-005174,530090,2026-05-22,Tax,Sales tax (IL),1.0,10.3,10.3
+RTT-005200,533450,2026-05-22,Labor,Suspension - labor 2.0hr,2.0,150.48,300.96
+RTT-005200,533450,2026-05-22,Parts,Suspension - part,1.0,231.88,231.88
+RTT-005200,533450,2026-05-22,Parts,Suspension - part,1.0,138.59,138.59
+RTT-005200,533450,2026-05-22,Parts,Suspension - part,1.0,156.56,156.56
+RTT-005200,533450,2026-05-22,Shop supplies,Shop supplies,1.0,17.02,17.02
+RTT-005200,533450,2026-05-22,Tax,Sales tax (IL),1.0,43.48,43.48
+RTT-005205,533496,2026-05-24,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-005205,533496,2026-05-24,Parts,Annual DOT inspection - part,1.0,35.27,35.27
+RTT-005205,533496,2026-05-24,Shop supplies,Shop supplies,1.0,1.54,1.54
+RTT-005205,533496,2026-05-24,Tax,Sales tax (IL),1.0,2.91,2.91
+RTT-005238,4012,2026-05-25,Labor,Cooling system - labor 1.2hr,1.2,150.48,180.58
+RTT-005238,4012,2026-05-25,Parts,Cooling system - part,1.0,28.64,28.64
+RTT-005238,4012,2026-05-25,Shop supplies,Shop supplies,1.0,1.5,1.5
+RTT-005238,4012,2026-05-25,Tax,Sales tax (IL),1.0,2.36,2.36
+LSD-002301,4014,2026-05-26,Labor,Brake chambers - labor 2.0hr,2.0,125.4,250.8
+LSD-002301,4014,2026-05-26,Parts,Brake chambers - part,1.0,173.0,173.0
+LSD-002301,4014,2026-05-26,Parts,Brake chambers - part,1.0,156.47,156.47
+LSD-002301,4014,2026-05-26,Shop supplies,Shop supplies,1.0,17.92,17.92
+LSD-002301,4014,2026-05-26,Tax,Sales tax (TX),1.0,27.18,27.18
+RTT-005273,533390,2026-05-27,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-005273,533390,2026-05-27,Parts,Annual DOT inspection - part,1.0,31.91,31.91
+RTT-005273,533390,2026-05-27,Shop supplies,Shop supplies,1.0,0.92,0.92
+RTT-005273,533390,2026-05-27,Tax,Sales tax (IL),1.0,2.63,2.63
+LSD-002308,1141,2026-05-28,Labor,Chassis lube & PM A - labor 1.6hr,1.6,125.4,200.64
+LSD-002308,1141,2026-05-28,Parts,Chassis lube & PM A - part,1.0,33.32,33.32
+LSD-002308,1141,2026-05-28,Parts,Chassis lube & PM A - part,1.0,34.0,34.0
+LSD-002308,1141,2026-05-28,Shop supplies,Shop supplies,1.0,2.13,2.13
+LSD-002308,1141,2026-05-28,Tax,Sales tax (TX),1.0,5.55,5.55
+RTT-005296,1153,2026-05-28,Labor,Drive tyres - labor 0.8hr,0.8,150.48,120.38
+RTT-005296,1153,2026-05-28,Parts,Drive tyres - part,1.0,321.51,321.51
+RTT-005296,1153,2026-05-28,Shop supplies,Shop supplies,1.0,10.97,10.97
+RTT-005296,1153,2026-05-28,Tax,Sales tax (IL),1.0,26.52,26.52
+SFO-002244,4004,2026-05-28,Labor,Brake chambers - labor 2.8hr,2.8,172.92,484.18
+SFO-002244,4004,2026-05-28,Parts,Brake chambers - part,1.0,115.57,115.57
+SFO-002244,4004,2026-05-28,Parts,Brake chambers - part,1.0,127.61,127.61
+SFO-002244,4004,2026-05-28,Shop supplies,Shop supplies,1.0,6.75,6.75
+SFO-002244,4004,2026-05-28,Tax,Sales tax (IN),1.0,17.02,17.02
+LSD-002312,1140,2026-05-29,Labor,Air system - labor 1.4hr,1.4,125.4,175.56
+LSD-002312,1140,2026-05-29,Parts,Air system - part,1.0,64.34,64.34
+LSD-002312,1140,2026-05-29,Parts,Air system - part,1.0,53.35,53.35
+LSD-002312,1140,2026-05-29,Shop supplies,Shop supplies,1.0,3.88,3.88
+LSD-002312,1140,2026-05-29,Tax,Sales tax (TX),1.0,9.71,9.71
+GCT-003053,3068,2026-05-29,Labor,Engine - labor 3.2hr,3.2,117.48,375.94
+GCT-003053,3068,2026-05-29,Parts,Engine - part,1.0,234.86,234.86
+GCT-003053,3068,2026-05-29,Parts,Engine - part,1.0,75.65,75.65
+GCT-003053,3068,2026-05-29,Shop supplies,Shop supplies,1.0,10.54,10.54
+GCT-003053,3068,2026-05-29,Tax,Sales tax (MO),1.0,23.6,23.6
+GLF-002882,4014,2026-05-29,Labor,Aftertreatment / DPF - labor 1.3hr,1.3,128.04,166.45
+GLF-002882,4014,2026-05-29,Parts,Aftertreatment / DPF - part,1.0,74.14,74.14
+GLF-002882,4014,2026-05-29,Parts,Aftertreatment / DPF - part,1.0,57.42,57.42
+GLF-002882,4014,2026-05-29,Parts,Aftertreatment / DPF - part,1.0,43.51,43.51
+GLF-002882,4014,2026-05-29,Shop supplies,Shop supplies,1.0,9.2,9.2
+GLF-002882,4014,2026-05-29,Tax,Sales tax (OH),1.0,12.69,12.69
+RTT-005308,3068,2026-05-30,Labor,Engine oil & filters - labor 1.0hr,1.0,150.48,150.48
+RTT-005308,3068,2026-05-30,Parts,Engine oil & filters - part,1.0,28.34,28.34
+RTT-005308,3068,2026-05-30,Parts,Engine oil & filters - part,1.0,35.95,35.95
+RTT-005308,3068,2026-05-30,Parts,Engine oil & filters - part,1.0,30.52,30.52
+RTT-005308,3068,2026-05-30,Shop supplies,Shop supplies,1.0,3.97,3.97
+RTT-005308,3068,2026-05-30,Tax,Sales tax (IL),1.0,7.82,7.82
+RTT-005346,533448,2026-05-30,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+SFO-002266,534444,2026-05-31,Labor,Steer tyres - labor 0.8hr,0.8,172.92,138.34
+SFO-002266,534444,2026-05-31,Parts,Steer tyres - part,1.0,297.73,297.73
+SFO-002266,534444,2026-05-31,Parts,Steer tyres - part,1.0,376.81,376.81
+SFO-002266,534444,2026-05-31,Shop supplies,Shop supplies,1.0,18.95,18.95
+SFO-002266,534444,2026-05-31,Tax,Sales tax (IN),1.0,47.22,47.22
+CDR-002232,3059,2026-06-03,Labor,Chassis lube & PM A - labor 1.4hr,1.4,122.76,171.86
+CDR-002232,3059,2026-06-03,Parts,Chassis lube & PM A - part,1.0,30.43,30.43
+CDR-002232,3059,2026-06-03,Parts,Chassis lube & PM A - part,1.0,22.62,22.62
+CDR-002232,3059,2026-06-03,Shop supplies,Shop supplies,1.0,2.01,2.01
+CDR-002232,3059,2026-06-03,Tax,Sales tax (IL),1.0,4.38,4.38
+LSD-002324,533450,2026-06-03,Labor,Rear doors - labor 2.2hr,2.2,125.4,275.88
+LSD-002324,533450,2026-06-03,Parts,Rear doors - part,1.0,112.6,112.6
+LSD-002324,533450,2026-06-03,Shop supplies,Shop supplies,1.0,5.65,5.65
+LSD-002324,533450,2026-06-03,Tax,Sales tax (TX),1.0,9.29,9.29
+RTT-005354,1152,2026-06-05,Labor,Engine oil & filters - labor 1.4hr,1.4,150.48,210.67
+RTT-005354,1152,2026-06-05,Parts,Engine oil & filters - part,1.0,40.32,40.32
+RTT-005354,1152,2026-06-05,Parts,Engine oil & filters - part,1.0,36.55,36.55
+RTT-005354,1152,2026-06-05,Parts,Engine oil & filters - part,1.0,30.44,30.44
+RTT-005354,1152,2026-06-05,Shop supplies,Shop supplies,1.0,4.85,4.85
+RTT-005354,1152,2026-06-05,Tax,Sales tax (IL),1.0,8.85,8.85
+RTT-005358,4001,2026-06-05,Labor,Chassis lube & PM A - labor 1.2hr,1.2,150.48,180.58
+RTT-005358,4001,2026-06-05,Parts,Chassis lube & PM A - part,1.0,31.26,31.26
+RTT-005358,4001,2026-06-05,Parts,Chassis lube & PM A - part,1.0,32.16,32.16
+RTT-005358,4001,2026-06-05,Shop supplies,Shop supplies,1.0,2.58,2.58
+RTT-005358,4001,2026-06-05,Tax,Sales tax (IL),1.0,5.23,5.23
+RTT-005382,4014,2026-06-05,Labor,Exhaust - labor 1.4hr,1.4,150.48,210.67
+RTT-005382,4014,2026-06-05,Parts,Exhaust - part,1.0,66.67,66.67
+RTT-005382,4014,2026-06-05,Parts,Exhaust - part,1.0,89.02,89.02
+RTT-005382,4014,2026-06-05,Shop supplies,Shop supplies,1.0,5.9,5.9
+RTT-005382,4014,2026-06-05,Tax,Sales tax (IL),1.0,12.84,12.84
+RTT-005394,1152,2026-06-06,Labor,Air brake valves - labor 3.2hr,3.2,150.48,481.54
+RTT-005394,1152,2026-06-06,Parts,Air brake valves - part,1.0,96.19,96.19
+RTT-005394,1152,2026-06-06,Parts,Air brake valves - part,1.0,97.67,97.67
+RTT-005394,1152,2026-06-06,Parts,Air brake valves - part,1.0,190.29,190.29
+RTT-005394,1152,2026-06-06,Shop supplies,Shop supplies,1.0,14.36,14.36
+RTT-005394,1152,2026-06-06,Tax,Sales tax (IL),1.0,31.69,31.69
+RTT-005420,4006,2026-06-07,Labor,Cooling system - labor 3.7hr,3.7,150.48,556.78
+RTT-005420,4006,2026-06-07,Parts,Cooling system - part,1.0,230.51,230.51
+RTT-005420,4006,2026-06-07,Parts,Cooling system - part,1.0,375.28,375.28
+RTT-005420,4006,2026-06-07,Parts,Cooling system - part,1.0,241.61,241.61
+RTT-005420,4006,2026-06-07,Shop supplies,Shop supplies,1.0,29.38,29.38
+RTT-005420,4006,2026-06-07,Tax,Sales tax (IL),1.0,69.91,69.91
+RTT-005447,3028,2026-06-08,Labor,Steer tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-005447,3028,2026-06-08,Parts,Steer tyres - part,1.0,309.54,309.54
+RTT-005447,3028,2026-06-08,Shop supplies,Shop supplies,1.0,8.97,8.97
+RTT-005447,3028,2026-06-08,Tax,Sales tax (IL),1.0,25.54,25.54
+VTC-002352,3069,2026-06-08,Labor,Brake chambers - labor 2.5hr,2.5,129.36,323.4
+VTC-002352,3069,2026-06-08,Parts,Brake chambers - part,1.0,110.13,110.13
+VTC-002352,3069,2026-06-08,Parts,Brake chambers - part,1.0,117.47,117.47
+VTC-002352,3069,2026-06-08,Shop supplies,Shop supplies,1.0,11.29,11.29
+VTC-002352,3069,2026-06-08,Tax,Sales tax (TN),1.0,21.62,21.62
+RTT-005480,1152,2026-06-10,Labor,Air brake valves - labor 2.9hr,2.9,150.48,436.39
+RTT-005480,1152,2026-06-10,Parts,Air brake valves - part,1.0,136.21,136.21
+RTT-005480,1152,2026-06-10,Parts,Air brake valves - part,1.0,175.43,175.43
+RTT-005480,1152,2026-06-10,Shop supplies,Shop supplies,1.0,14.86,14.86
+RTT-005480,1152,2026-06-10,Tax,Sales tax (IL),1.0,25.71,25.71
+RTT-005485,530079,2026-06-11,Labor,Engine oil & filters - labor 0.9hr,0.9,150.48,135.43
+RTT-005485,530079,2026-06-11,Parts,Engine oil & filters - part,1.0,45.26,45.26
+RTT-005485,530079,2026-06-11,Shop supplies,Shop supplies,1.0,1.29,1.29
+RTT-005485,530079,2026-06-11,Tax,Sales tax (IL),1.0,3.73,3.73
+RTT-005502,1140,2026-06-12,Labor,Engine oil & filters - labor 1.3hr,1.3,150.48,195.62
+RTT-005502,1140,2026-06-12,Parts,Engine oil & filters - part,1.0,42.94,42.94
+RTT-005502,1140,2026-06-12,Parts,Engine oil & filters - part,1.0,39.13,39.13
+RTT-005502,1140,2026-06-12,Parts,Engine oil & filters - part,1.0,40.32,40.32
+RTT-005502,1140,2026-06-12,Shop supplies,Shop supplies,1.0,3.28,3.28
+RTT-005502,1140,2026-06-12,Tax,Sales tax (IL),1.0,10.1,10.1
+SFO-002272,530090,2026-06-12,Labor,Air system - labor 1.6hr,1.6,172.92,276.67
+SFO-002272,530090,2026-06-12,Parts,Air system - part,1.0,156.98,156.98
+SFO-002272,530090,2026-06-12,Parts,Air system - part,1.0,83.81,83.81
+SFO-002272,530090,2026-06-12,Shop supplies,Shop supplies,1.0,8.33,8.33
+SFO-002272,530090,2026-06-12,Tax,Sales tax (IN),1.0,16.86,16.86
+PSF-003735,4012,2026-06-13,Labor,Steering - labor 1.6hr,1.6,134.64,215.42
+PSF-003735,4012,2026-06-13,Parts,Steering - part,1.0,38.75,38.75
+PSF-003735,4012,2026-06-13,Shop supplies,Shop supplies,1.0,1.55,1.55
+PSF-003735,4012,2026-06-13,Tax,Sales tax (GA),1.0,3.1,3.1
+SFO-002310,4013,2026-06-14,Labor,PM B service - labor 1.5hr,1.5,172.92,259.38
+SFO-002310,4013,2026-06-14,Parts,PM B service - part,1.0,55.84,55.84
+SFO-002310,4013,2026-06-14,Parts,PM B service - part,1.0,47.81,47.81
+SFO-002310,4013,2026-06-14,Parts,PM B service - part,1.0,36.81,36.81
+SFO-002310,4013,2026-06-14,Shop supplies,Shop supplies,1.0,6.23,6.23
+SFO-002310,4013,2026-06-14,Tax,Sales tax (IN),1.0,9.83,9.83
+RTT-005529,530084,2026-06-14,Labor,Steer tyres - labor 0.9hr,0.9,150.48,135.43
+RTT-005529,530084,2026-06-14,Parts,Steer tyres - part,1.0,296.45,296.45
+RTT-005529,530084,2026-06-14,Shop supplies,Shop supplies,1.0,11.27,11.27
+RTT-005529,530084,2026-06-14,Tax,Sales tax (IL),1.0,24.46,24.46
+RTT-005538,533450,2026-06-14,Labor,Rear doors - labor 1.8hr,1.8,150.48,270.86
+RTT-005538,533450,2026-06-14,Parts,Rear doors - part,1.0,223.93,223.93
+RTT-005538,533450,2026-06-14,Parts,Rear doors - part,1.0,226.98,226.98
+RTT-005538,533450,2026-06-14,Shop supplies,Shop supplies,1.0,23.82,23.82
+RTT-005538,533450,2026-06-14,Tax,Sales tax (IL),1.0,37.2,37.2
+RTT-005542,533454,2026-06-14,Labor,Trailer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-005542,533454,2026-06-14,Parts,Trailer tyres - part,1.0,325.63,325.63
+RTT-005542,533454,2026-06-14,Shop supplies,Shop supplies,1.0,10.49,10.49
+RTT-005542,533454,2026-06-14,Tax,Sales tax (IL),1.0,26.86,26.86
+RTT-005573,1150,2026-06-15,Labor,Chassis lube & PM A - labor 1.4hr,1.4,150.48,210.67
+RTT-005573,1150,2026-06-15,Parts,Chassis lube & PM A - part,1.0,39.45,39.45
+RTT-005573,1150,2026-06-15,Parts,Chassis lube & PM A - part,1.0,38.66,38.66
+RTT-005573,1150,2026-06-15,Parts,Chassis lube & PM A - part,1.0,27.28,27.28
+RTT-005573,1150,2026-06-15,Shop supplies,Shop supplies,1.0,5.47,5.47
+RTT-005573,1150,2026-06-15,Tax,Sales tax (IL),1.0,8.69,8.69
+LSD-002352,4001,2026-06-15,Labor,Steering - labor 0.5hr,0.5,125.4,62.7
+LSD-002352,4001,2026-06-15,Parts,Steering - part,1.0,43.36,43.36
+LSD-002352,4001,2026-06-15,Parts,Steering - part,1.0,45.11,45.11
+LSD-002352,4001,2026-06-15,Parts,Steering - part,1.0,26.26,26.26
+LSD-002352,4001,2026-06-15,Shop supplies,Shop supplies,1.0,6.2,6.2
+LSD-002352,4001,2026-06-15,Tax,Sales tax (TX),1.0,9.47,9.47
+RTT-005609,533502,2026-06-15,Labor,Chassis lube & PM A - labor 0.8hr,0.8,150.48,120.38
+RTT-005609,533502,2026-06-15,Parts,Chassis lube & PM A - part,1.0,41.59,41.59
+RTT-005609,533502,2026-06-15,Shop supplies,Shop supplies,1.0,2.13,2.13
+RTT-005609,533502,2026-06-15,Tax,Sales tax (IL),1.0,3.43,3.43
+RTT-005620,1152,2026-06-18,Labor,Air brake valves - labor 2.3hr,2.3,150.48,346.1
+RTT-005620,1152,2026-06-18,Parts,Air brake valves - part,1.0,94.58,94.58
+RTT-005620,1152,2026-06-18,Parts,Air brake valves - part,1.0,127.34,127.34
+RTT-005620,1152,2026-06-18,Shop supplies,Shop supplies,1.0,6.82,6.82
+RTT-005620,1152,2026-06-18,Tax,Sales tax (IL),1.0,18.31,18.31
+LSD-002371,4018,2026-06-18,Labor,Fuel system - labor 1.4hr,1.4,125.4,175.56
+LSD-002371,4018,2026-06-18,Parts,Fuel system - part,1.0,68.74,68.74
+LSD-002371,4018,2026-06-18,Parts,Fuel system - part,1.0,49.09,49.09
+LSD-002371,4018,2026-06-18,Shop supplies,Shop supplies,1.0,3.72,3.72
+LSD-002371,4018,2026-06-18,Tax,Sales tax (TX),1.0,9.72,9.72
+RTT-005661,1141,2026-06-21,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-005661,1141,2026-06-21,Parts,Annual DOT inspection - part,1.0,32.34,32.34
+RTT-005661,1141,2026-06-21,Parts,Annual DOT inspection - part,1.0,24.89,24.89
+RTT-005661,1141,2026-06-21,Shop supplies,Shop supplies,1.0,2.89,2.89
+RTT-005661,1141,2026-06-21,Tax,Sales tax (IL),1.0,4.72,4.72
+RTT-005674,3059,2026-06-21,Labor,HVAC - labor 1.4hr,1.4,150.48,210.67
+RTT-005674,3059,2026-06-21,Parts,HVAC - part,1.0,92.03,92.03
+RTT-005674,3059,2026-06-21,Shop supplies,Shop supplies,1.0,3.46,3.46
+RTT-005674,3059,2026-06-21,Tax,Sales tax (IL),1.0,7.59,7.59
+LSD-002393,4015,2026-06-21,Labor,Drive tyres - labor 0.7hr,0.7,125.4,87.78
+LSD-002393,4015,2026-06-21,Parts,Drive tyres - part,1.0,238.4,238.4
+LSD-002393,4015,2026-06-21,Shop supplies,Shop supplies,1.0,11.2,11.2
+LSD-002393,4015,2026-06-21,Tax,Sales tax (TX),1.0,19.67,19.67
+PSF-003771,4005,2026-06-22,Labor,Engine oil & filters - labor 1.4hr,1.4,134.64,188.5
+PSF-003771,4005,2026-06-22,Parts,Engine oil & filters - part,1.0,36.25,36.25
+PSF-003771,4005,2026-06-22,Parts,Engine oil & filters - part,1.0,40.77,40.77
+PSF-003771,4005,2026-06-22,Parts,Engine oil & filters - part,1.0,25.81,25.81
+PSF-003771,4005,2026-06-22,Shop supplies,Shop supplies,1.0,2.98,2.98
+PSF-003771,4005,2026-06-22,Tax,Sales tax (GA),1.0,8.23,8.23
+LSD-002423,533450,2026-06-22,Labor,Rear doors - labor 1.5hr,1.5,125.4,188.1
+LSD-002423,533450,2026-06-22,Parts,Rear doors - part,1.0,87.43,87.43
+LSD-002423,533450,2026-06-22,Shop supplies,Shop supplies,1.0,2.27,2.27
+LSD-002423,533450,2026-06-22,Tax,Sales tax (TX),1.0,7.21,7.21
+IRA-001773,1141,2026-06-23,Labor,Air line failure - labor 4.6hr,4.6,187.44,862.22
+IRA-001773,1141,2026-06-23,Parts,Air line failure - part,1.0,291.74,291.74
+IRA-001773,1141,2026-06-23,Shop supplies,Shop supplies,1.0,8.86,8.86
+IRA-001773,1141,2026-06-23,Tax,Sales tax (IA),1.0,20.42,20.42
+RTT-005677,4007,2026-06-24,Labor,HVAC - labor 1.2hr,1.2,150.48,180.58
+RTT-005677,4007,2026-06-24,Parts,HVAC - part,1.0,58.56,58.56
+RTT-005677,4007,2026-06-24,Parts,HVAC - part,1.0,33.99,33.99
+RTT-005677,4007,2026-06-24,Shop supplies,Shop supplies,1.0,2.33,2.33
+RTT-005677,4007,2026-06-24,Tax,Sales tax (IL),1.0,7.64,7.64
+RTT-005704,1140,2026-06-25,Labor,Drive tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-005704,1140,2026-06-25,Parts,Drive tyres - part,1.0,279.81,279.81
+RTT-005704,1140,2026-06-25,Parts,Drive tyres - part,1.0,283.73,283.73
+RTT-005704,1140,2026-06-25,Parts,Drive tyres - part,1.0,318.13,318.13
+RTT-005704,1140,2026-06-25,Shop supplies,Shop supplies,1.0,24.73,24.73
+RTT-005704,1140,2026-06-25,Tax,Sales tax (IL),1.0,72.74,72.74
+IRA-001790,1141,2026-06-25,Labor,Roadside tyre - labor 2.1hr,2.1,187.44,393.62
+IRA-001790,1141,2026-06-25,Parts,Roadside tyre - part,1.0,492.42,492.42
+IRA-001790,1141,2026-06-25,Parts,Roadside tyre - part,1.0,495.37,495.37
+IRA-001790,1141,2026-06-25,Shop supplies,Shop supplies,1.0,46.44,46.44
+IRA-001790,1141,2026-06-25,Tax,Sales tax (IA),1.0,69.15,69.15
+RTT-005710,1154,2026-06-25,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+RTT-005710,1154,2026-06-25,Parts,Annual DOT inspection - part,1.0,17.97,17.97
+RTT-005710,1154,2026-06-25,Shop supplies,Shop supplies,1.0,0.58,0.58
+RTT-005710,1154,2026-06-25,Tax,Sales tax (IL),1.0,1.48,1.48
+SFO-002345,4002,2026-06-26,Labor,Trailer tyres - labor 0.4hr,0.4,172.92,69.17
+SFO-002345,4002,2026-06-26,Parts,Trailer tyres - part,1.0,353.27,353.27
+SFO-002345,4002,2026-06-26,Shop supplies,Shop supplies,1.0,18.02,18.02
+SFO-002345,4002,2026-06-26,Tax,Sales tax (IN),1.0,24.73,24.73
+LSD-002448,533423,2026-06-26,Labor,Chassis lube & PM A - labor 1.0hr,1.0,125.4,125.4
+LSD-002448,533423,2026-06-26,Parts,Chassis lube & PM A - part,1.0,40.81,40.81
+LSD-002448,533423,2026-06-26,Parts,Chassis lube & PM A - part,1.0,38.77,38.77
+LSD-002448,533423,2026-06-26,Parts,Chassis lube & PM A - part,1.0,25.62,25.62
+LSD-002448,533423,2026-06-26,Shop supplies,Shop supplies,1.0,3.86,3.86
+LSD-002448,533423,2026-06-26,Tax,Sales tax (TX),1.0,8.68,8.68
+VTC-002357,1141,2026-06-27,Labor,Cooling system - labor 1.2hr,1.2,129.36,155.23
+VTC-002357,1141,2026-06-27,Parts,Cooling system - part,1.0,51.52,51.52
+VTC-002357,1141,2026-06-27,Parts,Cooling system - part,1.0,73.98,73.98
+VTC-002357,1141,2026-06-27,Shop supplies,Shop supplies,1.0,6.74,6.74
+VTC-002357,1141,2026-06-27,Tax,Sales tax (TN),1.0,11.92,11.92
+LSD-002476,1150,2026-06-27,Labor,Electrical - labor 1.7hr,1.7,125.4,213.18
+LSD-002476,1150,2026-06-27,Parts,Electrical - part,1.0,132.18,132.18
+LSD-002476,1150,2026-06-27,Parts,Electrical - part,1.0,243.26,243.26
+LSD-002476,1150,2026-06-27,Shop supplies,Shop supplies,1.0,9.88,9.88
+LSD-002476,1150,2026-06-27,Tax,Sales tax (TX),1.0,30.97,30.97
+RTT-005739,533280,2026-06-28,Labor,FHWA periodic inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-005739,533280,2026-06-28,Parts,FHWA periodic inspection - part,1.0,26.01,26.01
+RTT-005739,533280,2026-06-28,Shop supplies,Shop supplies,1.0,0.83,0.83
+RTT-005739,533280,2026-06-28,Tax,Sales tax (IL),1.0,2.15,2.15
+GCT-003084,4014,2026-06-29,Labor,Engine oil & filters - labor 1.6hr,1.6,117.48,187.97
+GCT-003084,4014,2026-06-29,Parts,Engine oil & filters - part,1.0,25.51,25.51
+GCT-003084,4014,2026-06-29,Parts,Engine oil & filters - part,1.0,24.49,24.49
+GCT-003084,4014,2026-06-29,Shop supplies,Shop supplies,1.0,1.64,1.64
+GCT-003084,4014,2026-06-29,Tax,Sales tax (MO),1.0,3.8,3.8
+RTT-005751,4015,2026-07-02,Labor,Electrical - labor 1.4hr,1.4,150.48,210.67
+RTT-005751,4015,2026-07-02,Parts,Electrical - part,1.0,30.99,30.99
+RTT-005751,4015,2026-07-02,Parts,Electrical - part,1.0,43.09,43.09
+RTT-005751,4015,2026-07-02,Parts,Electrical - part,1.0,56.0,56.0
+RTT-005751,4015,2026-07-02,Shop supplies,Shop supplies,1.0,5.22,5.22
+RTT-005751,4015,2026-07-02,Tax,Sales tax (IL),1.0,10.73,10.73
+GCT-003122,4017,2026-07-02,Labor,Engine oil & filters - labor 1.1hr,1.1,117.48,129.23
+GCT-003122,4017,2026-07-02,Parts,Engine oil & filters - part,1.0,25.68,25.68
+GCT-003122,4017,2026-07-02,Parts,Engine oil & filters - part,1.0,26.19,26.19
+GCT-003122,4017,2026-07-02,Parts,Engine oil & filters - part,1.0,36.7,36.7
+GCT-003122,4017,2026-07-02,Shop supplies,Shop supplies,1.0,4.62,4.62
+GCT-003122,4017,2026-07-02,Tax,Sales tax (MO),1.0,6.73,6.73
+MTW-005395,4012,2026-07-03,Labor,Electrical - labor 0.8hr,0.8,120.12,96.1
+MTW-005395,4012,2026-07-03,Parts,Electrical - part,1.0,55.1,55.1
+MTW-005395,4012,2026-07-03,Shop supplies,Shop supplies,1.0,2.0,2.0
+MTW-005395,4012,2026-07-03,Tax,Sales tax (IL),1.0,4.55,4.55
+GCT-003140,4014,2026-07-03,Labor,Engine - labor 1.8hr,1.8,117.48,211.46
+GCT-003140,4014,2026-07-03,Parts,Engine - part,1.0,118.84,118.84
+GCT-003140,4014,2026-07-03,Parts,Engine - part,1.0,97.7,97.7
+GCT-003140,4014,2026-07-03,Parts,Engine - part,1.0,236.41,236.41
+GCT-003140,4014,2026-07-03,Shop supplies,Shop supplies,1.0,15.64,15.64
+GCT-003140,4014,2026-07-03,Tax,Sales tax (MO),1.0,34.42,34.42
+RTT-005771,534444,2026-07-03,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-005771,534444,2026-07-03,Parts,Annual DOT inspection - part,1.0,38.61,38.61
+RTT-005771,534444,2026-07-03,Shop supplies,Shop supplies,1.0,1.98,1.98
+RTT-005771,534444,2026-07-03,Tax,Sales tax (IL),1.0,3.19,3.19
+GLF-002907,1150,2026-07-05,Labor,HVAC - labor 1.0hr,1.0,128.04,128.04
+GLF-002907,1150,2026-07-05,Parts,HVAC - part,1.0,78.79,78.79
+GLF-002907,1150,2026-07-05,Shop supplies,Shop supplies,1.0,3.06,3.06
+GLF-002907,1150,2026-07-05,Tax,Sales tax (OH),1.0,5.71,5.71
+LSD-002486,4001,2026-07-05,Labor,Electrical - labor 1.2hr,1.2,125.4,150.48
+LSD-002486,4001,2026-07-05,Parts,Electrical - part,1.0,135.37,135.37
+LSD-002486,4001,2026-07-05,Parts,Electrical - part,1.0,225.89,225.89
+LSD-002486,4001,2026-07-05,Parts,Electrical - part,1.0,252.38,252.38
+LSD-002486,4001,2026-07-05,Shop supplies,Shop supplies,1.0,17.3,17.3
+LSD-002486,4001,2026-07-05,Tax,Sales tax (TX),1.0,50.63,50.63
+SFO-002385,4018,2026-07-05,Labor,Trailer tyres - labor 1.0hr,1.0,172.92,172.92
+SFO-002385,4018,2026-07-05,Parts,Trailer tyres - part,1.0,320.74,320.74
+SFO-002385,4018,2026-07-05,Shop supplies,Shop supplies,1.0,11.5,11.5
+SFO-002385,4018,2026-07-05,Tax,Sales tax (IN),1.0,22.45,22.45
+RTT-005800,4016,2026-07-06,Labor,Chassis lube & PM A - labor 1.5hr,1.5,150.48,225.72
+RTT-005800,4016,2026-07-06,Parts,Chassis lube & PM A - part,1.0,38.37,38.37
+RTT-005800,4016,2026-07-06,Parts,Chassis lube & PM A - part,1.0,46.43,46.43
+RTT-005800,4016,2026-07-06,Shop supplies,Shop supplies,1.0,2.43,2.43
+RTT-005800,4016,2026-07-06,Tax,Sales tax (IL),1.0,7.0,7.0
+RTT-005831,1150,2026-07-07,Labor,Cooling system - labor 1.3hr,1.3,150.48,195.62
+RTT-005831,1150,2026-07-07,Parts,Cooling system - part,1.0,82.33,82.33
+RTT-005831,1150,2026-07-07,Parts,Cooling system - part,1.0,79.38,79.38
+RTT-005831,1150,2026-07-07,Shop supplies,Shop supplies,1.0,8.78,8.78
+RTT-005831,1150,2026-07-07,Tax,Sales tax (IL),1.0,13.34,13.34
+CDR-002235,1154,2026-07-08,Labor,PM B service - labor 1.0hr,1.0,122.76,122.76
+CDR-002235,1154,2026-07-08,Parts,PM B service - part,1.0,34.66,34.66
+CDR-002235,1154,2026-07-08,Parts,PM B service - part,1.0,30.47,30.47
+CDR-002235,1154,2026-07-08,Shop supplies,Shop supplies,1.0,3.28,3.28
+CDR-002235,1154,2026-07-08,Tax,Sales tax (IL),1.0,5.37,5.37
+LSD-002498,4012,2026-07-08,Labor,HVAC - labor 0.5hr,0.5,125.4,62.7
+LSD-002498,4012,2026-07-08,Parts,HVAC - part,1.0,32.8,32.8
+LSD-002498,4012,2026-07-08,Shop supplies,Shop supplies,1.0,1.41,1.41
+LSD-002498,4012,2026-07-08,Tax,Sales tax (TX),1.0,2.71,2.71
+RTT-005871,4018,2026-07-11,Labor,Starter / alternator - labor 1.2hr,1.2,150.48,180.58
+RTT-005871,4018,2026-07-11,Parts,Starter / alternator - part,1.0,82.09,82.09
+RTT-005871,4018,2026-07-11,Shop supplies,Shop supplies,1.0,2.82,2.82
+RTT-005871,4018,2026-07-11,Tax,Sales tax (IL),1.0,6.77,6.77
+RTT-005904,530084,2026-07-11,Labor,Cooling system - labor 0.7hr,0.7,150.48,105.34
+RTT-005904,530084,2026-07-11,Parts,Cooling system - part,1.0,168.1,168.1
+RTT-005904,530084,2026-07-11,Shop supplies,Shop supplies,1.0,7.03,7.03
+RTT-005904,530084,2026-07-11,Tax,Sales tax (IL),1.0,13.87,13.87
+RTT-005944,531053,2026-07-11,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-005944,531053,2026-07-11,Parts,FHWA periodic inspection - part,1.0,25.51,25.51
+RTT-005944,531053,2026-07-11,Shop supplies,Shop supplies,1.0,1.03,1.03
+RTT-005944,531053,2026-07-11,Tax,Sales tax (IL),1.0,2.1,2.1
+LSD-002506,4004,2026-07-12,Labor,Chassis lube & PM A - labor 1.6hr,1.6,125.4,200.64
+LSD-002506,4004,2026-07-12,Parts,Chassis lube & PM A - part,1.0,29.6,29.6
+LSD-002506,4004,2026-07-12,Parts,Chassis lube & PM A - part,1.0,24.79,24.79
+LSD-002506,4004,2026-07-12,Parts,Chassis lube & PM A - part,1.0,31.76,31.76
+LSD-002506,4004,2026-07-12,Shop supplies,Shop supplies,1.0,4.0,4.0
+LSD-002506,4004,2026-07-12,Tax,Sales tax (TX),1.0,7.11,7.11
+RTT-005959,531054,2026-07-14,Labor,Side panel - labor 2.3hr,2.3,150.48,346.1
+RTT-005959,531054,2026-07-14,Parts,Side panel - part,1.0,131.4,131.4
+RTT-005959,531054,2026-07-14,Parts,Side panel - part,1.0,112.2,112.2
+RTT-005959,531054,2026-07-14,Shop supplies,Shop supplies,1.0,7.95,7.95
+RTT-005959,531054,2026-07-14,Tax,Sales tax (IL),1.0,20.1,20.1
+RTT-005994,533423,2026-07-18,Labor,FHWA periodic inspection - labor 0.7hr,0.7,150.48,105.34
+VTC-002360,4010,2026-07-19,Labor,Chassis lube & PM A - labor 1.5hr,1.5,129.36,194.04
+VTC-002360,4010,2026-07-19,Parts,Chassis lube & PM A - part,1.0,23.9,23.9
+VTC-002360,4010,2026-07-19,Parts,Chassis lube & PM A - part,1.0,37.31,37.31
+VTC-002360,4010,2026-07-19,Parts,Chassis lube & PM A - part,1.0,26.68,26.68
+VTC-002360,4010,2026-07-19,Shop supplies,Shop supplies,1.0,2.99,2.99
+VTC-002360,4010,2026-07-19,Tax,Sales tax (TN),1.0,8.35,8.35
+LSD-002541,4004,2026-07-22,Labor,Brake chambers - labor 3.3hr,3.3,125.4,413.82
+LSD-002541,4004,2026-07-22,Parts,Brake chambers - part,1.0,132.16,132.16
+LSD-002541,4004,2026-07-22,Parts,Brake chambers - part,1.0,167.41,167.41
+LSD-002541,4004,2026-07-22,Shop supplies,Shop supplies,1.0,16.35,16.35
+LSD-002541,4004,2026-07-22,Tax,Sales tax (TX),1.0,24.71,24.71
+LSD-002577,4004,2026-07-23,Labor,Aftertreatment / DPF - labor 0.8hr,0.8,125.4,100.32
+LSD-002577,4004,2026-07-23,Parts,Aftertreatment / DPF - part,1.0,31.74,31.74
+LSD-002577,4004,2026-07-23,Shop supplies,Shop supplies,1.0,1.38,1.38
+LSD-002577,4004,2026-07-23,Tax,Sales tax (TX),1.0,2.62,2.62
+LSD-002593,4007,2026-07-23,Labor,HVAC - labor 1.4hr,1.4,125.4,175.56
+LSD-002593,4007,2026-07-23,Parts,HVAC - part,1.0,79.65,79.65
+LSD-002593,4007,2026-07-23,Parts,HVAC - part,1.0,70.4,70.4
+LSD-002593,4007,2026-07-23,Parts,HVAC - part,1.0,69.69,69.69
+LSD-002593,4007,2026-07-23,Shop supplies,Shop supplies,1.0,8.75,8.75
+LSD-002593,4007,2026-07-23,Tax,Sales tax (TX),1.0,18.13,18.13
+RTT-006008,4010,2026-07-23,Labor,Annual DOT inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-006008,4010,2026-07-23,Parts,Annual DOT inspection - part,1.0,38.61,38.61
+RTT-006008,4010,2026-07-23,Parts,Annual DOT inspection - part,1.0,31.58,31.58
+RTT-006008,4010,2026-07-23,Shop supplies,Shop supplies,1.0,2.66,2.66
+RTT-006008,4010,2026-07-23,Tax,Sales tax (IL),1.0,5.79,5.79
+VTC-002379,3069,2026-07-24,Labor,Engine - labor 1.8hr,1.8,129.36,232.85
+VTC-002379,3069,2026-07-24,Parts,Engine - part,1.0,273.83,273.83
+VTC-002379,3069,2026-07-24,Parts,Engine - part,1.0,74.23,74.23
+VTC-002379,3069,2026-07-24,Parts,Engine - part,1.0,80.67,80.67
+VTC-002379,3069,2026-07-24,Shop supplies,Shop supplies,1.0,22.52,22.52
+VTC-002379,3069,2026-07-24,Tax,Sales tax (TN),1.0,40.73,40.73
+RTT-006033,530080,2026-07-25,Labor,Trailer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-006033,530080,2026-07-25,Parts,Trailer tyres - part,1.0,309.69,309.69
+RTT-006033,530080,2026-07-25,Parts,Trailer tyres - part,1.0,334.94,334.94
+RTT-006033,530080,2026-07-25,Parts,Trailer tyres - part,1.0,296.89,296.89
+RTT-006033,530080,2026-07-25,Shop supplies,Shop supplies,1.0,48.43,48.43
+RTT-006033,530080,2026-07-25,Tax,Sales tax (IL),1.0,77.68,77.68
+PSF-003788,4012,2026-07-26,Labor,Engine oil & filters - labor 1.4hr,1.4,134.64,188.5
+PSF-003788,4012,2026-07-26,Parts,Engine oil & filters - part,1.0,23.0,23.0
+PSF-003788,4012,2026-07-26,Parts,Engine oil & filters - part,1.0,31.0,31.0
+PSF-003788,4012,2026-07-26,Shop supplies,Shop supplies,1.0,2.18,2.18
+PSF-003788,4012,2026-07-26,Tax,Sales tax (GA),1.0,4.32,4.32
+SFO-002398,533409,2026-07-27,Labor,PM B service - labor 1.3hr,1.3,172.92,224.8
+SFO-002398,533409,2026-07-27,Parts,PM B service - part,1.0,30.2,30.2
+SFO-002398,533409,2026-07-27,Parts,PM B service - part,1.0,50.3,50.3
+SFO-002398,533409,2026-07-27,Shop supplies,Shop supplies,1.0,3.71,3.71
+SFO-002398,533409,2026-07-27,Tax,Sales tax (IN),1.0,5.64,5.64
+TPM-007302,1141,2026-07-28,Labor,Tow & recovery - labor 2.5hr,2.5,182.16,455.4
+TPM-007302,1141,2026-07-28,Parts,Tow & recovery - part,1.0,159.3,159.3
+TPM-007302,1141,2026-07-28,Shop supplies,Shop supplies,1.0,6.35,6.35
+TPM-007302,1141,2026-07-28,Tax,Sales tax (MN),1.0,12.55,12.55
+RTT-006045,3028,2026-07-28,Labor,Air system - labor 1.2hr,1.2,150.48,180.58
+RTT-006045,3028,2026-07-28,Parts,Air system - part,1.0,51.59,51.59
+RTT-006045,3028,2026-07-28,Parts,Air system - part,1.0,79.67,79.67
+RTT-006045,3028,2026-07-28,Parts,Air system - part,1.0,59.36,59.36
+RTT-006045,3028,2026-07-28,Shop supplies,Shop supplies,1.0,8.77,8.77
+RTT-006045,3028,2026-07-28,Tax,Sales tax (IL),1.0,15.73,15.73
+MTW-005432,4005,2026-07-28,Labor,HVAC - labor 1.4hr,1.4,120.12,168.17
+MTW-005432,4005,2026-07-28,Parts,HVAC - part,1.0,69.69,69.69
+MTW-005432,4005,2026-07-28,Shop supplies,Shop supplies,1.0,2.34,2.34
+MTW-005432,4005,2026-07-28,Tax,Sales tax (IL),1.0,5.75,5.75
+RTT-006062,3069,2026-07-29,Labor,Chassis lube & PM A - labor 1.4hr,1.4,150.48,210.67
+RTT-006062,3069,2026-07-29,Parts,Chassis lube & PM A - part,1.0,26.71,26.71
+RTT-006062,3069,2026-07-29,Parts,Chassis lube & PM A - part,1.0,37.87,37.87
+RTT-006062,3069,2026-07-29,Parts,Chassis lube & PM A - part,1.0,40.69,40.69
+RTT-006062,3069,2026-07-29,Shop supplies,Shop supplies,1.0,4.89,4.89
+RTT-006062,3069,2026-07-29,Tax,Sales tax (IL),1.0,8.68,8.68
+VTC-002419,4019,2026-07-29,Labor,Starter / alternator - labor 0.6hr,0.6,129.36,77.62
+VTC-002419,4019,2026-07-29,Parts,Starter / alternator - part,1.0,38.38,38.38
+VTC-002419,4019,2026-07-29,Parts,Starter / alternator - part,1.0,40.64,40.64
+VTC-002419,4019,2026-07-29,Shop supplies,Shop supplies,1.0,3.55,3.55
+VTC-002419,4019,2026-07-29,Tax,Sales tax (TN),1.0,7.51,7.51
+VTC-002437,1154,2026-07-31,Labor,Starter / alternator - labor 0.5hr,0.5,129.36,64.68
+VTC-002437,1154,2026-07-31,Parts,Starter / alternator - part,1.0,27.24,27.24
+VTC-002437,1154,2026-07-31,Parts,Starter / alternator - part,1.0,73.23,73.23
+VTC-002437,1154,2026-07-31,Shop supplies,Shop supplies,1.0,4.91,4.91
+VTC-002437,1154,2026-07-31,Tax,Sales tax (TN),1.0,9.54,9.54
+RTT-006071,3028,2026-08-01,Labor,Engine oil & filters - labor 1.6hr,1.6,150.48,240.77
+RTT-006071,3028,2026-08-01,Parts,Engine oil & filters - part,1.0,41.76,41.76
+RTT-006071,3028,2026-08-01,Parts,Engine oil & filters - part,1.0,34.36,34.36
+RTT-006071,3028,2026-08-01,Parts,Engine oil & filters - part,1.0,38.34,38.34
+RTT-006071,3028,2026-08-01,Shop supplies,Shop supplies,1.0,5.34,5.34
+RTT-006071,3028,2026-08-01,Tax,Sales tax (IL),1.0,9.44,9.44
+RTT-006081,1150,2026-08-02,Labor,Steering - labor 1.2hr,1.2,150.48,180.58
+RTT-006081,1150,2026-08-02,Parts,Steering - part,1.0,61.92,61.92
+RTT-006081,1150,2026-08-02,Parts,Steering - part,1.0,95.8,95.8
+RTT-006081,1150,2026-08-02,Shop supplies,Shop supplies,1.0,7.22,7.22
+RTT-006081,1150,2026-08-02,Tax,Sales tax (IL),1.0,13.01,13.01
+SKS-007743,533280,2026-08-02,Labor,Landing gear - labor 2.1hr,2.1,170.28,357.59
+SKS-007743,533280,2026-08-02,Parts,Landing gear - part,1.0,254.37,254.37
+SKS-007743,533280,2026-08-02,Parts,Landing gear - part,1.0,219.45,219.45
+SKS-007743,533280,2026-08-02,Shop supplies,Shop supplies,1.0,18.69,18.69
+SKS-007743,533280,2026-08-02,Tax,Sales tax (AZ),1.0,40.75,40.75
+RTT-006100,4007,2026-08-03,Labor,PM B service - labor 1.7hr,1.7,150.48,255.82
+RTT-006100,4007,2026-08-03,Parts,PM B service - part,1.0,29.11,29.11
+RTT-006100,4007,2026-08-03,Parts,PM B service - part,1.0,25.2,25.2
+RTT-006100,4007,2026-08-03,Shop supplies,Shop supplies,1.0,1.42,1.42
+RTT-006100,4007,2026-08-03,Tax,Sales tax (IL),1.0,4.48,4.48
+RTT-006125,4015,2026-08-04,Labor,Chassis lube & PM A - labor 1.2hr,1.2,150.48,180.58
+RTT-006125,4015,2026-08-04,Parts,Chassis lube & PM A - part,1.0,41.69,41.69
+RTT-006125,4015,2026-08-04,Parts,Chassis lube & PM A - part,1.0,36.05,36.05
+RTT-006125,4015,2026-08-04,Parts,Chassis lube & PM A - part,1.0,45.36,45.36
+RTT-006125,4015,2026-08-04,Shop supplies,Shop supplies,1.0,6.57,6.57
+RTT-006125,4015,2026-08-04,Tax,Sales tax (IL),1.0,10.16,10.16
+CDR-002270,4019,2026-08-05,Labor,Engine oil & filters - labor 1.2hr,1.2,122.76,147.31
+CDR-002270,4019,2026-08-05,Parts,Engine oil & filters - part,1.0,33.09,33.09
+CDR-002270,4019,2026-08-05,Parts,Engine oil & filters - part,1.0,21.57,21.57
+CDR-002270,4019,2026-08-05,Parts,Engine oil & filters - part,1.0,39.04,39.04
+CDR-002270,4019,2026-08-05,Shop supplies,Shop supplies,1.0,2.99,2.99
+CDR-002270,4019,2026-08-05,Tax,Sales tax (IL),1.0,7.73,7.73
+RTT-006141,4002,2026-08-06,Labor,Engine oil & filters - labor 1.5hr,1.5,150.48,225.72
+RTT-006141,4002,2026-08-06,Parts,Engine oil & filters - part,1.0,33.92,33.92
+RTT-006141,4002,2026-08-06,Parts,Engine oil & filters - part,1.0,36.51,36.51
+RTT-006141,4002,2026-08-06,Parts,Engine oil & filters - part,1.0,36.24,36.24
+RTT-006141,4002,2026-08-06,Shop supplies,Shop supplies,1.0,3.23,3.23
+RTT-006141,4002,2026-08-06,Tax,Sales tax (IL),1.0,8.8,8.8
+RTT-006178,1155,2026-08-08,Labor,PM B service - labor 1.1hr,1.1,150.48,165.53
+RTT-006178,1155,2026-08-08,Parts,PM B service - part,1.0,49.0,49.0
+RTT-006178,1155,2026-08-08,Parts,PM B service - part,1.0,49.59,49.59
+RTT-006178,1155,2026-08-08,Shop supplies,Shop supplies,1.0,2.59,2.59
+RTT-006178,1155,2026-08-08,Tax,Sales tax (IL),1.0,8.13,8.13
+RTT-006181,4017,2026-08-08,Labor,Exhaust - labor 0.6hr,0.6,150.48,90.29
+RTT-006181,4017,2026-08-08,Parts,Exhaust - part,1.0,95.37,95.37
+RTT-006181,4017,2026-08-08,Parts,Exhaust - part,1.0,79.58,79.58
+RTT-006181,4017,2026-08-08,Shop supplies,Shop supplies,1.0,8.96,8.96
+RTT-006181,4017,2026-08-08,Tax,Sales tax (IL),1.0,14.43,14.43
+LSD-002629,530084,2026-08-09,Labor,Trailer tyres - labor 1.0hr,1.0,125.4,125.4
+LSD-002629,530084,2026-08-09,Parts,Trailer tyres - part,1.0,244.48,244.48
+LSD-002629,530084,2026-08-09,Parts,Trailer tyres - part,1.0,245.46,245.46
+LSD-002629,530084,2026-08-09,Shop supplies,Shop supplies,1.0,21.16,21.16
+LSD-002629,530084,2026-08-09,Tax,Sales tax (TX),1.0,40.42,40.42
+RTT-006199,1150,2026-08-10,Labor,Drive tyres - labor 1.0hr,1.0,150.48,150.48
+RTT-006199,1150,2026-08-10,Parts,Drive tyres - part,1.0,329.15,329.15
+RTT-006199,1150,2026-08-10,Parts,Drive tyres - part,1.0,295.41,295.41
+RTT-006199,1150,2026-08-10,Shop supplies,Shop supplies,1.0,25.72,25.72
+RTT-006199,1150,2026-08-10,Tax,Sales tax (IL),1.0,51.53,51.53
+GCT-003168,4012,2026-08-10,Labor,HVAC - labor 1.0hr,1.0,117.48,117.48
+GCT-003168,4012,2026-08-10,Parts,HVAC - part,1.0,73.15,73.15
+GCT-003168,4012,2026-08-10,Shop supplies,Shop supplies,1.0,3.43,3.43
+GCT-003168,4012,2026-08-10,Tax,Sales tax (MO),1.0,5.56,5.56
+CDR-002277,533390,2026-08-10,Labor,Electrical - labor 1.2hr,1.2,122.76,147.31
+CDR-002277,533390,2026-08-10,Parts,Electrical - part,1.0,51.71,51.71
+CDR-002277,533390,2026-08-10,Shop supplies,Shop supplies,1.0,2.62,2.62
+CDR-002277,533390,2026-08-10,Tax,Sales tax (IL),1.0,4.27,4.27
+CDR-002293,4006,2026-08-12,Labor,PM B service - labor 1.4hr,1.4,122.76,171.86
+CDR-002293,4006,2026-08-12,Parts,PM B service - part,1.0,35.41,35.41
+CDR-002293,4006,2026-08-12,Parts,PM B service - part,1.0,20.52,20.52
+CDR-002293,4006,2026-08-12,Shop supplies,Shop supplies,1.0,2.81,2.81
+CDR-002293,4006,2026-08-12,Tax,Sales tax (IL),1.0,4.61,4.61
+RTT-006204,3068,2026-08-14,Labor,HVAC - labor 0.9hr,0.9,150.48,135.43
+RTT-006204,3068,2026-08-14,Parts,HVAC - part,1.0,46.07,46.07
+RTT-006204,3068,2026-08-14,Shop supplies,Shop supplies,1.0,2.25,2.25
+RTT-006204,3068,2026-08-14,Tax,Sales tax (IL),1.0,3.8,3.8
+RTT-006239,1155,2026-08-15,Labor,Steer tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-006239,1155,2026-08-15,Parts,Steer tyres - part,1.0,339.18,339.18
+RTT-006239,1155,2026-08-15,Parts,Steer tyres - part,1.0,278.28,278.28
+RTT-006239,1155,2026-08-15,Shop supplies,Shop supplies,1.0,23.69,23.69
+RTT-006239,1155,2026-08-15,Tax,Sales tax (IL),1.0,50.94,50.94
+MTW-005436,4013,2026-08-15,Labor,Brake shoes & drums - labor 2.9hr,2.9,120.12,348.35
+MTW-005436,4013,2026-08-15,Parts,Brake shoes & drums - part,1.0,74.03,74.03
+MTW-005436,4013,2026-08-15,Parts,Brake shoes & drums - part,1.0,125.45,125.45
+MTW-005436,4013,2026-08-15,Parts,Brake shoes & drums - part,1.0,126.16,126.16
+MTW-005436,4013,2026-08-15,Shop supplies,Shop supplies,1.0,8.77,8.77
+MTW-005436,4013,2026-08-15,Tax,Sales tax (IL),1.0,26.87,26.87
+RTT-006280,4006,2026-08-16,Labor,Steer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-006280,4006,2026-08-16,Parts,Steer tyres - part,1.0,320.37,320.37
+RTT-006280,4006,2026-08-16,Parts,Steer tyres - part,1.0,322.95,322.95
+RTT-006280,4006,2026-08-16,Shop supplies,Shop supplies,1.0,21.97,21.97
+RTT-006280,4006,2026-08-16,Tax,Sales tax (IL),1.0,53.07,53.07
+RTT-006289,1154,2026-08-17,Labor,Steer tyres - labor 0.5hr,0.5,150.48,75.24
+RTT-006289,1154,2026-08-17,Parts,Steer tyres - part,1.0,274.27,274.27
+RTT-006289,1154,2026-08-17,Shop supplies,Shop supplies,1.0,13.39,13.39
+RTT-006289,1154,2026-08-17,Tax,Sales tax (IL),1.0,22.63,22.63
+RTT-006323,3068,2026-08-17,Labor,Engine - labor 2.9hr,2.9,150.48,436.39
+RTT-006323,3068,2026-08-17,Parts,Engine - part,1.0,117.98,117.98
+RTT-006323,3068,2026-08-17,Parts,Engine - part,1.0,161.23,161.23
+RTT-006323,3068,2026-08-17,Parts,Engine - part,1.0,130.36,130.36
+RTT-006323,3068,2026-08-17,Shop supplies,Shop supplies,1.0,18.15,18.15
+RTT-006323,3068,2026-08-17,Tax,Sales tax (IL),1.0,33.79,33.79
+CDR-002303,3069,2026-08-17,Labor,Cooling system - labor 1.1hr,1.1,122.76,135.04
+CDR-002303,3069,2026-08-17,Parts,Cooling system - part,1.0,62.12,62.12
+CDR-002303,3069,2026-08-17,Parts,Cooling system - part,1.0,72.68,72.68
+CDR-002303,3069,2026-08-17,Shop supplies,Shop supplies,1.0,6.62,6.62
+CDR-002303,3069,2026-08-17,Tax,Sales tax (IL),1.0,11.12,11.12
+CDR-002329,530085,2026-08-18,Labor,Steer tyres - labor 0.6hr,0.6,122.76,73.66
+CDR-002329,530085,2026-08-18,Parts,Steer tyres - part,1.0,227.59,227.59
+CDR-002329,530085,2026-08-18,Parts,Steer tyres - part,1.0,200.92,200.92
+CDR-002329,530085,2026-08-18,Shop supplies,Shop supplies,1.0,16.24,16.24
+CDR-002329,530085,2026-08-18,Tax,Sales tax (IL),1.0,35.35,35.35
+RTT-006332,4004,2026-08-19,Labor,Fuel system - labor 0.8hr,0.8,150.48,120.38
+RTT-006332,4004,2026-08-19,Parts,Fuel system - part,1.0,55.96,55.96
+RTT-006332,4004,2026-08-19,Parts,Fuel system - part,1.0,70.29,70.29
+RTT-006332,4004,2026-08-19,Shop supplies,Shop supplies,1.0,4.06,4.06
+RTT-006332,4004,2026-08-19,Tax,Sales tax (IL),1.0,10.42,10.42
+RTT-006347,531062,2026-08-19,Labor,Rear doors - labor 2.8hr,2.8,150.48,421.34
+RTT-006347,531062,2026-08-19,Parts,Rear doors - part,1.0,134.67,134.67
+RTT-006347,531062,2026-08-19,Parts,Rear doors - part,1.0,315.86,315.86
+RTT-006347,531062,2026-08-19,Shop supplies,Shop supplies,1.0,19.07,19.07
+RTT-006347,531062,2026-08-19,Tax,Sales tax (IL),1.0,37.17,37.17
+CDR-002346,1141,2026-08-20,Labor,Transmission - labor 4.2hr,4.2,122.76,515.59
+CDR-002346,1141,2026-08-20,Parts,Transmission - part,1.0,378.6,378.6
+CDR-002346,1141,2026-08-20,Parts,Transmission - part,1.0,119.55,119.55
+CDR-002346,1141,2026-08-20,Parts,Transmission - part,1.0,341.97,341.97
+CDR-002346,1141,2026-08-20,Shop supplies,Shop supplies,1.0,30.23,30.23
+CDR-002346,1141,2026-08-20,Tax,Sales tax (IL),1.0,69.31,69.31
+CDR-002370,3069,2026-08-20,Labor,Air system - labor 0.7hr,0.7,122.76,85.93
+CDR-002370,3069,2026-08-20,Parts,Air system - part,1.0,74.07,74.07
+CDR-002370,3069,2026-08-20,Parts,Air system - part,1.0,38.97,38.97
+CDR-002370,3069,2026-08-20,Shop supplies,Shop supplies,1.0,3.69,3.69
+CDR-002370,3069,2026-08-20,Tax,Sales tax (IL),1.0,9.33,9.33
+CDR-002392,4018,2026-08-20,Labor,Engine oil & filters - labor 1.2hr,1.2,122.76,147.31
+CDR-002392,4018,2026-08-20,Parts,Engine oil & filters - part,1.0,33.34,33.34
+CDR-002392,4018,2026-08-20,Parts,Engine oil & filters - part,1.0,36.73,36.73
+CDR-002392,4018,2026-08-20,Shop supplies,Shop supplies,1.0,2.49,2.49
+CDR-002392,4018,2026-08-20,Tax,Sales tax (IL),1.0,5.78,5.78
+SFO-002402,3069,2026-08-22,Labor,Exhaust - labor 1.0hr,1.0,172.92,172.92
+SFO-002402,3069,2026-08-22,Parts,Exhaust - part,1.0,53.7,53.7
+SFO-002402,3069,2026-08-22,Parts,Exhaust - part,1.0,51.88,51.88
+SFO-002402,3069,2026-08-22,Parts,Exhaust - part,1.0,50.81,50.81
+SFO-002402,3069,2026-08-22,Shop supplies,Shop supplies,1.0,6.73,6.73
+SFO-002402,3069,2026-08-22,Tax,Sales tax (IN),1.0,10.95,10.95
+RTT-006372,4013,2026-08-22,Labor,FHWA periodic inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-006411,4019,2026-08-23,Labor,Suspension - labor 2.7hr,2.7,150.48,406.3
+RTT-006411,4019,2026-08-23,Parts,Suspension - part,1.0,107.72,107.72
+RTT-006411,4019,2026-08-23,Parts,Suspension - part,1.0,240.71,240.71
+RTT-006411,4019,2026-08-23,Parts,Suspension - part,1.0,106.53,106.53
+RTT-006411,4019,2026-08-23,Shop supplies,Shop supplies,1.0,13.43,13.43
+RTT-006411,4019,2026-08-23,Tax,Sales tax (IL),1.0,37.53,37.53
+PSF-003817,4005,2026-08-24,Labor,Brake chambers - labor 2.4hr,2.4,134.64,323.14
+PSF-003817,4005,2026-08-24,Parts,Brake chambers - part,1.0,171.25,171.25
+PSF-003817,4005,2026-08-24,Parts,Brake chambers - part,1.0,179.84,179.84
+PSF-003817,4005,2026-08-24,Parts,Brake chambers - part,1.0,116.47,116.47
+PSF-003817,4005,2026-08-24,Shop supplies,Shop supplies,1.0,25.07,25.07
+PSF-003817,4005,2026-08-24,Tax,Sales tax (GA),1.0,37.4,37.4
+RTT-006439,1141,2026-08-25,Labor,Trailer tyres - labor 0.4hr,0.4,150.48,60.19
+RTT-006439,1141,2026-08-25,Parts,Trailer tyres - part,1.0,299.05,299.05
+RTT-006439,1141,2026-08-25,Shop supplies,Shop supplies,1.0,13.1,13.1
+RTT-006439,1141,2026-08-25,Tax,Sales tax (IL),1.0,24.67,24.67
+RTT-006446,4017,2026-08-25,Labor,Suspension - labor 0.9hr,0.9,150.48,135.43
+RTT-006446,4017,2026-08-25,Parts,Suspension - part,1.0,87.32,87.32
+RTT-006446,4017,2026-08-25,Parts,Suspension - part,1.0,30.09,30.09
+RTT-006446,4017,2026-08-25,Shop supplies,Shop supplies,1.0,5.49,5.49
+RTT-006446,4017,2026-08-25,Tax,Sales tax (IL),1.0,9.69,9.69
+RTT-006457,531062,2026-08-26,Labor,Annual DOT inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-006457,531062,2026-08-26,Parts,Annual DOT inspection - part,1.0,40.73,40.73
+RTT-006457,531062,2026-08-26,Shop supplies,Shop supplies,1.0,1.62,1.62
+RTT-006457,531062,2026-08-26,Tax,Sales tax (IL),1.0,3.36,3.36
+RTT-006464,1141,2026-08-27,Labor,Drive tyres - labor 1.0hr,1.0,150.48,150.48
+RTT-006464,1141,2026-08-27,Parts,Drive tyres - part,1.0,324.62,324.62
+RTT-006464,1141,2026-08-27,Parts,Drive tyres - part,1.0,274.75,274.75
+RTT-006464,1141,2026-08-27,Parts,Drive tyres - part,1.0,321.65,321.65
+RTT-006464,1141,2026-08-27,Shop supplies,Shop supplies,1.0,49.32,49.32
+RTT-006464,1141,2026-08-27,Tax,Sales tax (IL),1.0,75.98,75.98
+RTT-006471,3059,2026-08-27,Labor,Chassis lube & PM A - labor 1.7hr,1.7,150.48,255.82
+RTT-006471,3059,2026-08-27,Parts,Chassis lube & PM A - part,1.0,25.43,25.43
+RTT-006471,3059,2026-08-27,Parts,Chassis lube & PM A - part,1.0,26.62,26.62
+RTT-006471,3059,2026-08-27,Parts,Chassis lube & PM A - part,1.0,49.53,49.53
+RTT-006471,3059,2026-08-27,Shop supplies,Shop supplies,1.0,5.07,5.07
+RTT-006471,3059,2026-08-27,Tax,Sales tax (IL),1.0,8.38,8.38
+RTT-006497,1152,2026-08-29,Labor,PM B service - labor 1.2hr,1.2,150.48,180.58
+RTT-006497,1152,2026-08-29,Parts,PM B service - part,1.0,32.55,32.55
+RTT-006497,1152,2026-08-29,Parts,PM B service - part,1.0,48.79,48.79
+RTT-006497,1152,2026-08-29,Parts,PM B service - part,1.0,29.11,29.11
+RTT-006497,1152,2026-08-29,Shop supplies,Shop supplies,1.0,3.32,3.32
+RTT-006497,1152,2026-08-29,Tax,Sales tax (IL),1.0,9.11,9.11
+RTT-006506,4001,2026-08-29,Labor,PM B service - labor 1.0hr,1.0,150.48,150.48
+RTT-006506,4001,2026-08-29,Parts,PM B service - part,1.0,45.38,45.38
+RTT-006506,4001,2026-08-29,Parts,PM B service - part,1.0,29.3,29.3
+RTT-006506,4001,2026-08-29,Shop supplies,Shop supplies,1.0,2.43,2.43
+RTT-006506,4001,2026-08-29,Tax,Sales tax (IL),1.0,6.16,6.16
+IRA-001807,4005,2026-08-29,Labor,Roadside tyre - labor 2.5hr,2.5,187.44,468.6
+IRA-001807,4005,2026-08-29,Parts,Roadside tyre - part,1.0,371.05,371.05
+IRA-001807,4005,2026-08-29,Shop supplies,Shop supplies,1.0,13.94,13.94
+IRA-001807,4005,2026-08-29,Tax,Sales tax (IA),1.0,25.97,25.97
+RTT-006541,4010,2026-08-29,Labor,Chassis lube & PM A - labor 1.2hr,1.2,150.48,180.58
+RTT-006541,4010,2026-08-29,Parts,Chassis lube & PM A - part,1.0,43.2,43.2
+RTT-006541,4010,2026-08-29,Parts,Chassis lube & PM A - part,1.0,31.84,31.84
+RTT-006541,4010,2026-08-29,Parts,Chassis lube & PM A - part,1.0,48.71,48.71
+RTT-006541,4010,2026-08-29,Shop supplies,Shop supplies,1.0,5.62,5.62
+RTT-006541,4010,2026-08-29,Tax,Sales tax (IL),1.0,10.21,10.21
+CDR-002408,4005,2026-08-31,Labor,Drive tyres - labor 0.6hr,0.6,122.76,73.66
+CDR-002408,4005,2026-08-31,Parts,Drive tyres - part,1.0,225.8,225.8
+CDR-002408,4005,2026-08-31,Shop supplies,Shop supplies,1.0,6.04,6.04
+CDR-002408,4005,2026-08-31,Tax,Sales tax (IL),1.0,18.63,18.63
+RTT-006571,4015,2026-09-03,Labor,Suspension - labor 1.4hr,1.4,150.48,210.67
+RTT-006571,4015,2026-09-03,Parts,Suspension - part,1.0,82.21,82.21
+RTT-006571,4015,2026-09-03,Parts,Suspension - part,1.0,66.13,66.13
+RTT-006571,4015,2026-09-03,Parts,Suspension - part,1.0,52.92,52.92
+RTT-006571,4015,2026-09-03,Shop supplies,Shop supplies,1.0,11.06,11.06
+RTT-006571,4015,2026-09-03,Tax,Sales tax (IL),1.0,16.6,16.6
+IRA-001840,3028,2026-09-04,Labor,Fuel system - labor 4.3hr,4.3,187.44,805.99
+IRA-001840,3028,2026-09-04,Parts,Fuel system - part,1.0,351.4,351.4
+IRA-001840,3028,2026-09-04,Parts,Fuel system - part,1.0,661.07,661.07
+IRA-001840,3028,2026-09-04,Parts,Fuel system - part,1.0,776.94,776.94
+IRA-001840,3028,2026-09-04,Shop supplies,Shop supplies,1.0,65.7,65.7
+IRA-001840,3028,2026-09-04,Tax,Sales tax (IA),1.0,125.26,125.26
+RTT-006596,1141,2026-09-05,Labor,PM B service - labor 1.1hr,1.1,150.48,165.53
+RTT-006596,1141,2026-09-05,Parts,PM B service - part,1.0,42.55,42.55
+RTT-006596,1141,2026-09-05,Parts,PM B service - part,1.0,26.23,26.23
+RTT-006596,1141,2026-09-05,Shop supplies,Shop supplies,1.0,2.45,2.45
+RTT-006596,1141,2026-09-05,Tax,Sales tax (IL),1.0,5.67,5.67
+RTT-006600,4010,2026-09-08,Labor,Air system - labor 1.1hr,1.1,150.48,165.53
+RTT-006600,4010,2026-09-08,Parts,Air system - part,1.0,94.96,94.96
+RTT-006600,4010,2026-09-08,Shop supplies,Shop supplies,1.0,4.14,4.14
+RTT-006600,4010,2026-09-08,Tax,Sales tax (IL),1.0,7.83,7.83
+RTT-006613,1153,2026-09-09,Labor,PM B service - labor 1.3hr,1.3,150.48,195.62
+RTT-006613,1153,2026-09-09,Parts,PM B service - part,1.0,33.13,33.13
+RTT-006613,1153,2026-09-09,Parts,PM B service - part,1.0,33.45,33.45
+RTT-006613,1153,2026-09-09,Parts,PM B service - part,1.0,34.38,34.38
+RTT-006613,1153,2026-09-09,Shop supplies,Shop supplies,1.0,3.38,3.38
+RTT-006613,1153,2026-09-09,Tax,Sales tax (IL),1.0,8.33,8.33
+GCT-003177,4015,2026-09-10,Labor,Brake shoes & drums - labor 3.5hr,3.5,117.48,411.18
+GCT-003177,4015,2026-09-10,Parts,Brake shoes & drums - part,1.0,108.93,108.93
+GCT-003177,4015,2026-09-10,Parts,Brake shoes & drums - part,1.0,120.27,120.27
+GCT-003177,4015,2026-09-10,Parts,Brake shoes & drums - part,1.0,83.42,83.42
+GCT-003177,4015,2026-09-10,Shop supplies,Shop supplies,1.0,8.51,8.51
+GCT-003177,4015,2026-09-10,Tax,Sales tax (MO),1.0,23.76,23.76
+CDR-002439,3059,2026-09-11,Labor,Steer tyres - labor 0.4hr,0.4,122.76,49.1
+CDR-002439,3059,2026-09-11,Parts,Steer tyres - part,1.0,244.94,244.94
+CDR-002439,3059,2026-09-11,Shop supplies,Shop supplies,1.0,8.8,8.8
+CDR-002439,3059,2026-09-11,Tax,Sales tax (IL),1.0,20.21,20.21
+RTT-006640,4013,2026-09-12,Labor,Chassis lube & PM A - labor 1.4hr,1.4,150.48,210.67
+RTT-006640,4013,2026-09-12,Parts,Chassis lube & PM A - part,1.0,38.1,38.1
+RTT-006640,4013,2026-09-12,Parts,Chassis lube & PM A - part,1.0,47.43,47.43
+RTT-006640,4013,2026-09-12,Parts,Chassis lube & PM A - part,1.0,49.41,49.41
+RTT-006640,4013,2026-09-12,Shop supplies,Shop supplies,1.0,6.8,6.8
+RTT-006640,4013,2026-09-12,Tax,Sales tax (IL),1.0,11.13,11.13
+RTT-006672,3068,2026-09-14,Labor,Chassis lube & PM A - labor 1.6hr,1.6,150.48,240.77
+RTT-006672,3068,2026-09-14,Parts,Chassis lube & PM A - part,1.0,32.11,32.11
+RTT-006672,3068,2026-09-14,Parts,Chassis lube & PM A - part,1.0,40.91,40.91
+RTT-006672,3068,2026-09-14,Parts,Chassis lube & PM A - part,1.0,30.8,30.8
+RTT-006672,3068,2026-09-14,Shop supplies,Shop supplies,1.0,5.12,5.12
+RTT-006672,3068,2026-09-14,Tax,Sales tax (IL),1.0,8.57,8.57
+RTT-006689,3028,2026-09-16,Labor,Clutch - labor 2.6hr,2.6,150.48,391.25
+RTT-006689,3028,2026-09-16,Parts,Clutch - part,1.0,192.11,192.11
+RTT-006689,3028,2026-09-16,Parts,Clutch - part,1.0,307.5,307.5
+RTT-006689,3028,2026-09-16,Parts,Clutch - part,1.0,124.46,124.46
+RTT-006689,3028,2026-09-16,Shop supplies,Shop supplies,1.0,22.11,22.11
+RTT-006689,3028,2026-09-16,Tax,Sales tax (IL),1.0,51.49,51.49
+RTT-006707,1141,2026-09-17,Labor,Air system - labor 0.5hr,0.5,150.48,75.24
+RTT-006707,1141,2026-09-17,Parts,Air system - part,1.0,61.36,61.36
+RTT-006707,1141,2026-09-17,Parts,Air system - part,1.0,45.98,45.98
+RTT-006707,1141,2026-09-17,Shop supplies,Shop supplies,1.0,3.6,3.6
+RTT-006707,1141,2026-09-17,Tax,Sales tax (IL),1.0,8.86,8.86
+RTT-006715,4016,2026-09-17,Labor,Trailer tyres - labor 0.5hr,0.5,150.48,75.24
+RTT-006715,4016,2026-09-17,Parts,Trailer tyres - part,1.0,310.82,310.82
+RTT-006715,4016,2026-09-17,Shop supplies,Shop supplies,1.0,16.01,16.01
+RTT-006715,4016,2026-09-17,Tax,Sales tax (IL),1.0,25.64,25.64
+RTT-006732,1140,2026-09-18,Labor,Chassis lube & PM A - labor 1.5hr,1.5,150.48,225.72
+RTT-006732,1140,2026-09-18,Parts,Chassis lube & PM A - part,1.0,39.49,39.49
+RTT-006732,1140,2026-09-18,Parts,Chassis lube & PM A - part,1.0,49.81,49.81
+RTT-006732,1140,2026-09-18,Shop supplies,Shop supplies,1.0,2.58,2.58
+RTT-006732,1140,2026-09-18,Tax,Sales tax (IL),1.0,7.37,7.37
+MTW-005449,4017,2026-09-18,Labor,Fifth wheel - labor 1.0hr,1.0,120.12,120.12
+MTW-005449,4017,2026-09-18,Parts,Fifth wheel - part,1.0,27.0,27.0
+MTW-005449,4017,2026-09-18,Parts,Fifth wheel - part,1.0,36.88,36.88
+MTW-005449,4017,2026-09-18,Shop supplies,Shop supplies,1.0,3.29,3.29
+MTW-005449,4017,2026-09-18,Tax,Sales tax (IL),1.0,5.27,5.27
+MTW-005486,3068,2026-09-21,Labor,Steering - labor 1.3hr,1.3,120.12,156.16
+MTW-005486,3068,2026-09-21,Parts,Steering - part,1.0,23.07,23.07
+MTW-005486,3068,2026-09-21,Parts,Steering - part,1.0,75.26,75.26
+MTW-005486,3068,2026-09-21,Parts,Steering - part,1.0,23.49,23.49
+MTW-005486,3068,2026-09-21,Shop supplies,Shop supplies,1.0,3.93,3.93
+MTW-005486,3068,2026-09-21,Tax,Sales tax (IL),1.0,10.05,10.05
+RTT-006744,533409,2026-09-21,Labor,Steer tyres - labor 0.5hr,0.5,150.48,75.24
+RTT-006744,533409,2026-09-21,Parts,Steer tyres - part,1.0,284.96,284.96
+RTT-006744,533409,2026-09-21,Shop supplies,Shop supplies,1.0,11.98,11.98
+RTT-006744,533409,2026-09-21,Tax,Sales tax (IL),1.0,23.51,23.51
+RTT-006766,1141,2026-09-22,Labor,Exhaust - labor 1.2hr,1.2,150.48,180.58
+RTT-006766,1141,2026-09-22,Parts,Exhaust - part,1.0,29.95,29.95
+RTT-006766,1141,2026-09-22,Shop supplies,Shop supplies,1.0,1.59,1.59
+RTT-006766,1141,2026-09-22,Tax,Sales tax (IL),1.0,2.47,2.47
+GLF-002933,1150,2026-09-23,Labor,PM B service - labor 1.1hr,1.1,128.04,140.84
+GLF-002933,1150,2026-09-23,Parts,PM B service - part,1.0,41.42,41.42
+GLF-002933,1150,2026-09-23,Parts,PM B service - part,1.0,35.65,35.65
+GLF-002933,1150,2026-09-23,Parts,PM B service - part,1.0,25.86,25.86
+GLF-002933,1150,2026-09-23,Shop supplies,Shop supplies,1.0,3.53,3.53
+GLF-002933,1150,2026-09-23,Tax,Sales tax (OH),1.0,7.46,7.46
+IRA-001860,3028,2026-09-23,Labor,Fuel system - labor 1.3hr,1.3,187.44,243.67
+IRA-001860,3028,2026-09-23,Parts,Fuel system - part,1.0,316.9,316.9
+IRA-001860,3028,2026-09-23,Shop supplies,Shop supplies,1.0,15.06,15.06
+IRA-001860,3028,2026-09-23,Tax,Sales tax (IA),1.0,22.18,22.18
+RTT-006776,1140,2026-09-24,Labor,Differential - labor 2.0hr,2.0,150.48,300.96
+RTT-006776,1140,2026-09-24,Parts,Differential - part,1.0,259.61,259.61
+RTT-006776,1140,2026-09-24,Parts,Differential - part,1.0,458.26,458.26
+RTT-006776,1140,2026-09-24,Parts,Differential - part,1.0,356.39,356.39
+RTT-006776,1140,2026-09-24,Shop supplies,Shop supplies,1.0,57.5,57.5
+RTT-006776,1140,2026-09-24,Tax,Sales tax (IL),1.0,88.63,88.63
+LSD-002664,4014,2026-09-24,Labor,Engine oil & filters - labor 1.2hr,1.2,125.4,150.48
+LSD-002664,4014,2026-09-24,Parts,Engine oil & filters - part,1.0,30.57,30.57
+LSD-002664,4014,2026-09-24,Parts,Engine oil & filters - part,1.0,32.57,32.57
+LSD-002664,4014,2026-09-24,Parts,Engine oil & filters - part,1.0,32.94,32.94
+LSD-002664,4014,2026-09-24,Shop supplies,Shop supplies,1.0,4.23,4.23
+LSD-002664,4014,2026-09-24,Tax,Sales tax (TX),1.0,7.93,7.93
+RTT-006815,533248,2026-09-24,Labor,FHWA periodic inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-006831,533450,2026-09-24,Labor,FHWA periodic inspection - labor 1.1hr,1.1,150.48,165.53
+RTT-006871,1153,2026-09-25,Labor,Annual DOT inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-006891,3068,2026-09-25,Labor,Differential - labor 1.9hr,1.9,150.48,285.91
+RTT-006891,3068,2026-09-25,Parts,Differential - part,1.0,82.6,82.6
+RTT-006891,3068,2026-09-25,Parts,Differential - part,1.0,235.82,235.82
+RTT-006891,3068,2026-09-25,Parts,Differential - part,1.0,111.97,111.97
+RTT-006891,3068,2026-09-25,Shop supplies,Shop supplies,1.0,17.47,17.47
+RTT-006891,3068,2026-09-25,Tax,Sales tax (IL),1.0,35.51,35.51
+RTT-006899,1153,2026-09-26,Labor,Trailer tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-006899,1153,2026-09-26,Parts,Trailer tyres - part,1.0,323.23,323.23
+RTT-006899,1153,2026-09-26,Parts,Trailer tyres - part,1.0,335.06,335.06
+RTT-006899,1153,2026-09-26,Shop supplies,Shop supplies,1.0,33.4,33.4
+RTT-006899,1153,2026-09-26,Tax,Sales tax (IL),1.0,54.31,54.31
+RTT-006928,1140,2026-09-27,Labor,Turbocharger - labor 1.6hr,1.6,150.48,240.77
+RTT-006928,1140,2026-09-27,Parts,Turbocharger - part,1.0,272.83,272.83
+RTT-006928,1140,2026-09-27,Parts,Turbocharger - part,1.0,165.36,165.36
+RTT-006928,1140,2026-09-27,Shop supplies,Shop supplies,1.0,23.65,23.65
+RTT-006928,1140,2026-09-27,Tax,Sales tax (IL),1.0,36.15,36.15
+RTT-006951,1154,2026-09-27,Labor,Chassis lube & PM A - labor 1.5hr,1.5,150.48,225.72
+RTT-006951,1154,2026-09-27,Parts,Chassis lube & PM A - part,1.0,30.47,30.47
+RTT-006951,1154,2026-09-27,Parts,Chassis lube & PM A - part,1.0,44.34,44.34
+RTT-006951,1154,2026-09-27,Shop supplies,Shop supplies,1.0,2.69,2.69
+RTT-006951,1154,2026-09-27,Tax,Sales tax (IL),1.0,6.17,6.17
+LSD-002674,533292,2026-09-27,Labor,Rear doors - labor 3.0hr,3.0,125.4,376.2
+LSD-002674,533292,2026-09-27,Parts,Rear doors - part,1.0,133.57,133.57
+LSD-002674,533292,2026-09-27,Parts,Rear doors - part,1.0,141.09,141.09
+LSD-002674,533292,2026-09-27,Shop supplies,Shop supplies,1.0,10.44,10.44
+LSD-002674,533292,2026-09-27,Tax,Sales tax (TX),1.0,22.66,22.66
+RTT-006977,1152,2026-09-28,Labor,Air system - labor 1.0hr,1.0,150.48,150.48
+RTT-006977,1152,2026-09-28,Parts,Air system - part,1.0,48.47,48.47
+RTT-006977,1152,2026-09-28,Parts,Air system - part,1.0,93.64,93.64
+RTT-006977,1152,2026-09-28,Parts,Air system - part,1.0,81.05,81.05
+RTT-006977,1152,2026-09-28,Shop supplies,Shop supplies,1.0,11.97,11.97
+RTT-006977,1152,2026-09-28,Tax,Sales tax (IL),1.0,18.41,18.41
+GCT-003204,4015,2026-09-28,Labor,Brake shoes & drums - labor 2.5hr,2.5,117.48,293.7
+GCT-003204,4015,2026-09-28,Parts,Brake shoes & drums - part,1.0,103.76,103.76
+GCT-003204,4015,2026-09-28,Parts,Brake shoes & drums - part,1.0,139.47,139.47
+GCT-003204,4015,2026-09-28,Shop supplies,Shop supplies,1.0,8.46,8.46
+GCT-003204,4015,2026-09-28,Tax,Sales tax (MO),1.0,18.49,18.49
+LSD-002697,530090,2026-09-28,Labor,PM B service - labor 0.8hr,0.8,125.4,100.32
+LSD-002697,530090,2026-09-28,Parts,PM B service - part,1.0,32.3,32.3
+LSD-002697,530090,2026-09-28,Parts,PM B service - part,1.0,22.01,22.01
+LSD-002697,530090,2026-09-28,Shop supplies,Shop supplies,1.0,2.81,2.81
+LSD-002697,530090,2026-09-28,Tax,Sales tax (TX),1.0,4.48,4.48
+PSF-003856,1141,2026-09-29,Labor,Fuel system - labor 0.7hr,0.7,134.64,94.25
+PSF-003856,1141,2026-09-29,Parts,Fuel system - part,1.0,61.38,61.38
+PSF-003856,1141,2026-09-29,Parts,Fuel system - part,1.0,76.86,76.86
+PSF-003856,1141,2026-09-29,Shop supplies,Shop supplies,1.0,5.16,5.16
+PSF-003856,1141,2026-09-29,Tax,Sales tax (GA),1.0,11.06,11.06
+RTT-006998,4013,2026-10-01,Labor,HVAC - labor 1.2hr,1.2,150.48,180.58
+RTT-006998,4013,2026-10-01,Parts,HVAC - part,1.0,36.1,36.1
+RTT-006998,4013,2026-10-01,Parts,HVAC - part,1.0,72.16,72.16
+RTT-006998,4013,2026-10-01,Shop supplies,Shop supplies,1.0,5.47,5.47
+RTT-006998,4013,2026-10-01,Tax,Sales tax (IL),1.0,8.93,8.93
+MTW-005519,3028,2026-10-03,Labor,Electrical - labor 3.3hr,3.3,120.12,396.4
+MTW-005519,3028,2026-10-03,Parts,Electrical - part,1.0,137.06,137.06
+MTW-005519,3028,2026-10-03,Parts,Electrical - part,1.0,162.54,162.54
+MTW-005519,3028,2026-10-03,Shop supplies,Shop supplies,1.0,13.86,13.86
+MTW-005519,3028,2026-10-03,Tax,Sales tax (IL),1.0,24.72,24.72
+GLF-002965,4005,2026-10-03,Labor,Chassis lube & PM A - labor 1.6hr,1.6,128.04,204.86
+GLF-002965,4005,2026-10-03,Parts,Chassis lube & PM A - part,1.0,25.9,25.9
+GLF-002965,4005,2026-10-03,Parts,Chassis lube & PM A - part,1.0,26.72,26.72
+GLF-002965,4005,2026-10-03,Parts,Chassis lube & PM A - part,1.0,33.96,33.96
+GLF-002965,4005,2026-10-03,Shop supplies,Shop supplies,1.0,2.6,2.6
+GLF-002965,4005,2026-10-03,Tax,Sales tax (OH),1.0,6.28,6.28
+RTT-007008,4013,2026-10-03,Labor,Cooling system - labor 1.1hr,1.1,150.48,165.53
+RTT-007008,4013,2026-10-03,Parts,Cooling system - part,1.0,162.55,162.55
+RTT-007008,4013,2026-10-03,Parts,Cooling system - part,1.0,197.25,197.25
+RTT-007008,4013,2026-10-03,Shop supplies,Shop supplies,1.0,10.92,10.92
+RTT-007008,4013,2026-10-03,Tax,Sales tax (IL),1.0,29.68,29.68
+VTC-002444,4002,2026-10-04,Labor,Trailer tyres - labor 0.8hr,0.8,129.36,103.49
+VTC-002444,4002,2026-10-04,Parts,Trailer tyres - part,1.0,261.57,261.57
+VTC-002444,4002,2026-10-04,Shop supplies,Shop supplies,1.0,7.9,7.9
+VTC-002444,4002,2026-10-04,Tax,Sales tax (TN),1.0,24.85,24.85
+RTT-007020,4013,2026-10-04,Labor,Air brake valves - labor 2.8hr,2.8,150.48,421.34
+RTT-007020,4013,2026-10-04,Parts,Air brake valves - part,1.0,99.57,99.57
+RTT-007020,4013,2026-10-04,Parts,Air brake valves - part,1.0,158.54,158.54
+RTT-007020,4013,2026-10-04,Shop supplies,Shop supplies,1.0,11.72,11.72
+RTT-007020,4013,2026-10-04,Tax,Sales tax (IL),1.0,21.29,21.29
+RTT-007034,4001,2026-10-08,Labor,Transmission - labor 1.8hr,1.8,150.48,270.86
+RTT-007034,4001,2026-10-08,Parts,Transmission - part,1.0,326.0,326.0
+RTT-007034,4001,2026-10-08,Parts,Transmission - part,1.0,412.05,412.05
+RTT-007034,4001,2026-10-08,Shop supplies,Shop supplies,1.0,19.17,19.17
+RTT-007034,4001,2026-10-08,Tax,Sales tax (IL),1.0,60.89,60.89
+RTT-007068,4004,2026-10-08,Labor,Engine oil & filters - labor 1.1hr,1.1,150.48,165.53
+RTT-007068,4004,2026-10-08,Parts,Engine oil & filters - part,1.0,47.29,47.29
+RTT-007068,4004,2026-10-08,Parts,Engine oil & filters - part,1.0,27.9,27.9
+RTT-007068,4004,2026-10-08,Parts,Engine oil & filters - part,1.0,48.78,48.78
+RTT-007068,4004,2026-10-08,Shop supplies,Shop supplies,1.0,5.67,5.67
+RTT-007068,4004,2026-10-08,Tax,Sales tax (IL),1.0,10.23,10.23
+SKS-007753,4017,2026-10-08,Labor,Engine oil & filters - labor 1.7hr,1.7,170.28,289.48
+SKS-007753,4017,2026-10-08,Parts,Engine oil & filters - part,1.0,46.45,46.45
+SKS-007753,4017,2026-10-08,Parts,Engine oil & filters - part,1.0,38.16,38.16
+SKS-007753,4017,2026-10-08,Parts,Engine oil & filters - part,1.0,32.64,32.64
+SKS-007753,4017,2026-10-08,Shop supplies,Shop supplies,1.0,5.55,5.55
+SKS-007753,4017,2026-10-08,Tax,Sales tax (AZ),1.0,10.08,10.08
+LSD-002722,533408,2026-10-08,Labor,Floor repair - labor 3.1hr,3.1,125.4,388.74
+LSD-002722,533408,2026-10-08,Parts,Floor repair - part,1.0,184.12,184.12
+LSD-002722,533408,2026-10-08,Shop supplies,Shop supplies,1.0,5.63,5.63
+LSD-002722,533408,2026-10-08,Tax,Sales tax (TX),1.0,15.19,15.19
+RTT-007091,3069,2026-10-09,Labor,PM B service - labor 1.6hr,1.6,150.48,240.77
+RTT-007091,3069,2026-10-09,Parts,PM B service - part,1.0,30.18,30.18
+RTT-007091,3069,2026-10-09,Parts,PM B service - part,1.0,36.72,36.72
+RTT-007091,3069,2026-10-09,Parts,PM B service - part,1.0,28.42,28.42
+RTT-007091,3069,2026-10-09,Shop supplies,Shop supplies,1.0,2.46,2.46
+RTT-007091,3069,2026-10-09,Tax,Sales tax (IL),1.0,7.86,7.86
+VTC-002478,4004,2026-10-10,Labor,Cooling system - labor 0.9hr,0.9,129.36,116.42
+VTC-002478,4004,2026-10-10,Parts,Cooling system - part,1.0,63.32,63.32
+VTC-002478,4004,2026-10-10,Shop supplies,Shop supplies,1.0,1.91,1.91
+VTC-002478,4004,2026-10-10,Tax,Sales tax (TN),1.0,6.02,6.02
+RTT-007097,4004,2026-10-10,Labor,FHWA periodic inspection - labor 1.0hr,1.0,150.48,150.48
+RTT-007130,533454,2026-10-10,Labor,Suspension - labor 1.5hr,1.5,150.48,225.72
+RTT-007130,533454,2026-10-10,Parts,Suspension - part,1.0,85.61,85.61
+RTT-007130,533454,2026-10-10,Parts,Suspension - part,1.0,193.39,193.39
+RTT-007130,533454,2026-10-10,Shop supplies,Shop supplies,1.0,14.75,14.75
+RTT-007130,533454,2026-10-10,Tax,Sales tax (IL),1.0,23.02,23.02
+RTT-007162,3059,2026-10-12,Labor,Fuel system - labor 1.2hr,1.2,150.48,180.58
+RTT-007162,3059,2026-10-12,Parts,Fuel system - part,1.0,81.83,81.83
+RTT-007162,3059,2026-10-12,Parts,Fuel system - part,1.0,86.3,86.3
+RTT-007162,3059,2026-10-12,Parts,Fuel system - part,1.0,48.19,48.19
+RTT-007162,3059,2026-10-12,Shop supplies,Shop supplies,1.0,9.66,9.66
+RTT-007162,3059,2026-10-12,Tax,Sales tax (IL),1.0,17.85,17.85
+CDR-002474,4001,2026-10-13,Labor,Drive tyres - labor 0.8hr,0.8,122.76,98.21
+CDR-002474,4001,2026-10-13,Parts,Drive tyres - part,1.0,240.13,240.13
+CDR-002474,4001,2026-10-13,Parts,Drive tyres - part,1.0,271.61,271.61
+CDR-002474,4001,2026-10-13,Shop supplies,Shop supplies,1.0,26.75,26.75
+CDR-002474,4001,2026-10-13,Tax,Sales tax (IL),1.0,42.22,42.22
+RTT-007179,531054,2026-10-13,Labor,Air system - labor 0.9hr,0.9,150.48,135.43
+RTT-007179,531054,2026-10-13,Parts,Air system - part,1.0,58.38,58.38
+RTT-007179,531054,2026-10-13,Shop supplies,Shop supplies,1.0,2.68,2.68
+RTT-007179,531054,2026-10-13,Tax,Sales tax (IL),1.0,4.82,4.82
+VTC-002485,4004,2026-10-15,Labor,Air system - labor 2.5hr,2.5,129.36,323.4
+VTC-002485,4004,2026-10-15,Parts,Air system - part,1.0,135.85,135.85
+VTC-002485,4004,2026-10-15,Shop supplies,Shop supplies,1.0,3.65,3.65
+VTC-002485,4004,2026-10-15,Tax,Sales tax (TN),1.0,12.91,12.91
+RTT-007219,534444,2026-10-15,Labor,Drive tyres - labor 0.7hr,0.7,150.48,105.34
+RTT-007219,534444,2026-10-15,Parts,Drive tyres - part,1.0,245.3,245.3
+RTT-007219,534444,2026-10-15,Shop supplies,Shop supplies,1.0,8.53,8.53
+RTT-007219,534444,2026-10-15,Tax,Sales tax (IL),1.0,20.24,20.24
+RTT-007242,3068,2026-10-16,Labor,Annual DOT inspection - labor 0.8hr,0.8,150.48,120.38
+PSF-003866,4010,2026-10-16,Labor,Electrical - labor 1.0hr,1.0,134.64,134.64
+PSF-003866,4010,2026-10-16,Parts,Electrical - part,1.0,82.02,82.02
+PSF-003866,4010,2026-10-16,Shop supplies,Shop supplies,1.0,3.81,3.81
+PSF-003866,4010,2026-10-16,Tax,Sales tax (GA),1.0,6.56,6.56
+MTW-005553,3028,2026-10-17,Labor,Electrical - labor 2.0hr,2.0,120.12,240.24
+MTW-005553,3028,2026-10-17,Parts,Electrical - part,1.0,66.4,66.4
+MTW-005553,3028,2026-10-17,Parts,Electrical - part,1.0,152.51,152.51
+MTW-005553,3028,2026-10-17,Shop supplies,Shop supplies,1.0,7.12,7.12
+MTW-005553,3028,2026-10-17,Tax,Sales tax (IL),1.0,18.06,18.06
+RTT-007275,4007,2026-10-23,Labor,HVAC - labor 1.4hr,1.4,150.48,210.67
+RTT-007275,4007,2026-10-23,Parts,HVAC - part,1.0,31.71,31.71
+RTT-007275,4007,2026-10-23,Parts,HVAC - part,1.0,72.5,72.5
+RTT-007275,4007,2026-10-23,Parts,HVAC - part,1.0,87.43,87.43
+RTT-007275,4007,2026-10-23,Shop supplies,Shop supplies,1.0,6.71,6.71
+RTT-007275,4007,2026-10-23,Tax,Sales tax (IL),1.0,15.81,15.81
+RTT-007298,531062,2026-10-23,Labor,Side panel - labor 2.6hr,2.6,150.48,391.25
+RTT-007298,531062,2026-10-23,Parts,Side panel - part,1.0,202.29,202.29
+RTT-007298,531062,2026-10-23,Shop supplies,Shop supplies,1.0,6.4,6.4
+RTT-007298,531062,2026-10-23,Tax,Sales tax (IL),1.0,16.69,16.69
+IRA-001873,4001,2026-10-24,Labor,Tow & recovery - labor 2.3hr,2.3,187.44,431.11
+IRA-001873,4001,2026-10-24,Parts,Tow & recovery - part,1.0,267.82,267.82
+IRA-001873,4001,2026-10-24,Shop supplies,Shop supplies,1.0,11.57,11.57
+IRA-001873,4001,2026-10-24,Tax,Sales tax (IA),1.0,18.75,18.75
+LSD-002752,531053,2026-10-24,Labor,Suspension - labor 0.9hr,0.9,125.4,112.86
+LSD-002752,531053,2026-10-24,Parts,Suspension - part,1.0,38.1,38.1
+LSD-002752,531053,2026-10-24,Parts,Suspension - part,1.0,109.72,109.72
+LSD-002752,531053,2026-10-24,Shop supplies,Shop supplies,1.0,7.09,7.09
+LSD-002752,531053,2026-10-24,Tax,Sales tax (TX),1.0,12.2,12.2
+RTT-007339,3069,2026-10-26,Labor,Steer tyres - labor 0.5hr,0.5,150.48,75.24
+RTT-007339,3069,2026-10-26,Parts,Steer tyres - part,1.0,298.33,298.33
+RTT-007339,3069,2026-10-26,Parts,Steer tyres - part,1.0,284.86,284.86
+RTT-007339,3069,2026-10-26,Shop supplies,Shop supplies,1.0,27.78,27.78
+RTT-007339,3069,2026-10-26,Tax,Sales tax (IL),1.0,48.11,48.11
+RTT-007366,4002,2026-10-27,Labor,Air brake valves - labor 2.6hr,2.6,150.48,391.25
+RTT-007366,4002,2026-10-27,Parts,Air brake valves - part,1.0,162.89,162.89
+RTT-007366,4002,2026-10-27,Parts,Air brake valves - part,1.0,203.04,203.04
+RTT-007366,4002,2026-10-27,Shop supplies,Shop supplies,1.0,17.02,17.02
+RTT-007366,4002,2026-10-27,Tax,Sales tax (IL),1.0,30.19,30.19
+RTT-007390,533454,2026-10-27,Labor,Transmission - labor 1.3hr,1.3,150.48,195.62
+RTT-007390,533454,2026-10-27,Parts,Transmission - part,1.0,61.61,61.61
+RTT-007390,533454,2026-10-27,Parts,Transmission - part,1.0,117.34,117.34
+RTT-007390,533454,2026-10-27,Shop supplies,Shop supplies,1.0,7.81,7.81
+RTT-007390,533454,2026-10-27,Tax,Sales tax (IL),1.0,14.76,14.76
+LSD-002755,4002,2026-10-28,Labor,Drive tyres - labor 0.4hr,0.4,125.4,50.16
+LSD-002755,4002,2026-10-28,Parts,Drive tyres - part,1.0,272.0,272.0
+LSD-002755,4002,2026-10-28,Parts,Drive tyres - part,1.0,228.57,228.57
+LSD-002755,4002,2026-10-28,Parts,Drive tyres - part,1.0,236.57,236.57
+LSD-002755,4002,2026-10-28,Shop supplies,Shop supplies,1.0,24.06,24.06
+LSD-002755,4002,2026-10-28,Tax,Sales tax (TX),1.0,60.81,60.81
+CDR-002495,1150,2026-10-29,Labor,Annual DOT inspection - labor 1.0hr,1.0,122.76,122.76
+RTT-007421,4007,2026-10-31,Labor,PM B service - labor 1.4hr,1.4,150.48,210.67
+RTT-007421,4007,2026-10-31,Parts,PM B service - part,1.0,44.87,44.87
+RTT-007421,4007,2026-10-31,Parts,PM B service - part,1.0,34.19,34.19
+RTT-007421,4007,2026-10-31,Parts,PM B service - part,1.0,35.67,35.67
+RTT-007421,4007,2026-10-31,Shop supplies,Shop supplies,1.0,6.15,6.15
+RTT-007421,4007,2026-10-31,Tax,Sales tax (IL),1.0,9.47,9.47
+GLF-002984,4019,2026-10-31,Labor,Chassis lube & PM A - labor 1.6hr,1.6,128.04,204.86
+GLF-002984,4019,2026-10-31,Parts,Chassis lube & PM A - part,1.0,30.04,30.04
+GLF-002984,4019,2026-10-31,Parts,Chassis lube & PM A - part,1.0,36.95,36.95
+GLF-002984,4019,2026-10-31,Parts,Chassis lube & PM A - part,1.0,33.84,33.84
+GLF-002984,4019,2026-10-31,Shop supplies,Shop supplies,1.0,3.56,3.56
+GLF-002984,4019,2026-10-31,Tax,Sales tax (OH),1.0,7.31,7.31
+RTT-007434,3059,2026-11-01,Labor,Trailer tyres - labor 1.0hr,1.0,150.48,150.48
+RTT-007434,3059,2026-11-01,Parts,Trailer tyres - part,1.0,299.31,299.31
+RTT-007434,3059,2026-11-01,Shop supplies,Shop supplies,1.0,14.02,14.02
+RTT-007434,3059,2026-11-01,Tax,Sales tax (IL),1.0,24.69,24.69
+RTT-007465,533502,2026-11-01,Labor,Engine oil & filters - labor 1.0hr,1.0,150.48,150.48
+RTT-007465,533502,2026-11-01,Parts,Engine oil & filters - part,1.0,35.96,35.96
+RTT-007465,533502,2026-11-01,Parts,Engine oil & filters - part,1.0,30.87,30.87
+RTT-007465,533502,2026-11-01,Shop supplies,Shop supplies,1.0,2.68,2.68
+RTT-007465,533502,2026-11-01,Tax,Sales tax (IL),1.0,5.51,5.51
+GLF-003005,4019,2026-11-02,Labor,Electrical - labor 3.1hr,3.1,128.04,396.92
+GLF-003005,4019,2026-11-02,Parts,Electrical - part,1.0,214.93,214.93
+GLF-003005,4019,2026-11-02,Parts,Electrical - part,1.0,175.57,175.57
+GLF-003005,4019,2026-11-02,Parts,Electrical - part,1.0,212.8,212.8
+GLF-003005,4019,2026-11-02,Shop supplies,Shop supplies,1.0,23.85,23.85
+GLF-003005,4019,2026-11-02,Tax,Sales tax (OH),1.0,43.74,43.74
+RTT-007498,533448,2026-11-02,Labor,PM B service - labor 1.2hr,1.2,150.48,180.58
+RTT-007498,533448,2026-11-02,Parts,PM B service - part,1.0,38.07,38.07
+RTT-007498,533448,2026-11-02,Shop supplies,Shop supplies,1.0,1.66,1.66
+RTT-007498,533448,2026-11-02,Tax,Sales tax (IL),1.0,3.14,3.14
+RTT-007503,533454,2026-11-02,Labor,Transmission - labor 1.6hr,1.6,150.48,240.77
+RTT-007503,533454,2026-11-02,Parts,Transmission - part,1.0,62.64,62.64
+RTT-007503,533454,2026-11-02,Parts,Transmission - part,1.0,96.9,96.9
+RTT-007503,533454,2026-11-02,Shop supplies,Shop supplies,1.0,7.81,7.81
+RTT-007503,533454,2026-11-02,Tax,Sales tax (IL),1.0,13.16,13.16
+RTT-007528,534443,2026-11-02,Labor,Roof panel - labor 2.3hr,2.3,150.48,346.1
+RTT-007528,534443,2026-11-02,Parts,Roof panel - part,1.0,93.22,93.22
+RTT-007528,534443,2026-11-02,Parts,Roof panel - part,1.0,97.77,97.77
+RTT-007528,534443,2026-11-02,Shop supplies,Shop supplies,1.0,6.59,6.59
+RTT-007528,534443,2026-11-02,Tax,Sales tax (IL),1.0,15.76,15.76
+RTT-007533,1141,2026-11-03,Labor,Exhaust - labor 1.5hr,1.5,150.48,225.72
+RTT-007533,1141,2026-11-03,Parts,Exhaust - part,1.0,38.33,38.33
+RTT-007533,1141,2026-11-03,Parts,Exhaust - part,1.0,29.17,29.17
+RTT-007533,1141,2026-11-03,Parts,Exhaust - part,1.0,62.42,62.42
+RTT-007533,1141,2026-11-03,Shop supplies,Shop supplies,1.0,4.14,4.14
+RTT-007533,1141,2026-11-03,Tax,Sales tax (IL),1.0,10.72,10.72
+RTT-007544,4015,2026-11-03,Labor,Annual DOT inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-007552,1156,2026-11-04,Labor,Exhaust - labor 1.3hr,1.3,150.48,195.62
+RTT-007552,1156,2026-11-04,Parts,Exhaust - part,1.0,48.35,48.35
+RTT-007552,1156,2026-11-04,Shop supplies,Shop supplies,1.0,1.7,1.7
+RTT-007552,1156,2026-11-04,Tax,Sales tax (IL),1.0,3.99,3.99
+RTT-007587,1156,2026-11-05,Labor,Aftertreatment / DPF - labor 1.1hr,1.1,150.48,165.53
+RTT-007587,1156,2026-11-05,Parts,Aftertreatment / DPF - part,1.0,90.78,90.78
+RTT-007587,1156,2026-11-05,Parts,Aftertreatment / DPF - part,1.0,86.99,86.99
+RTT-007587,1156,2026-11-05,Parts,Aftertreatment / DPF - part,1.0,81.1,81.1
+RTT-007587,1156,2026-11-05,Shop supplies,Shop supplies,1.0,10.34,10.34
+RTT-007587,1156,2026-11-05,Tax,Sales tax (IL),1.0,21.36,21.36
+RTT-007609,1155,2026-11-08,Labor,PM B service - labor 1.0hr,1.0,150.48,150.48
+RTT-007609,1155,2026-11-08,Parts,PM B service - part,1.0,41.62,41.62
+RTT-007609,1155,2026-11-08,Parts,PM B service - part,1.0,38.09,38.09
+RTT-007609,1155,2026-11-08,Shop supplies,Shop supplies,1.0,2.66,2.66
+RTT-007609,1155,2026-11-08,Tax,Sales tax (IL),1.0,6.58,6.58
+RTT-007643,3028,2026-11-09,Labor,FHWA periodic inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-007643,3028,2026-11-09,Parts,FHWA periodic inspection - part,1.0,37.51,37.51
+RTT-007643,3028,2026-11-09,Shop supplies,Shop supplies,1.0,1.16,1.16
+RTT-007643,3028,2026-11-09,Tax,Sales tax (IL),1.0,3.09,3.09
+RTT-007658,3059,2026-11-09,Labor,Aftertreatment / DPF - labor 1.0hr,1.0,150.48,150.48
+RTT-007658,3059,2026-11-09,Parts,Aftertreatment / DPF - part,1.0,36.46,36.46
+RTT-007658,3059,2026-11-09,Parts,Aftertreatment / DPF - part,1.0,74.2,74.2
+RTT-007658,3059,2026-11-09,Parts,Aftertreatment / DPF - part,1.0,73.35,73.35
+RTT-007658,3059,2026-11-09,Shop supplies,Shop supplies,1.0,9.22,9.22
+RTT-007658,3059,2026-11-09,Tax,Sales tax (IL),1.0,15.18,15.18
+IRA-001877,4017,2026-11-09,Labor,Fuel system - labor 2.4hr,2.4,187.44,449.86
+IRA-001877,4017,2026-11-09,Parts,Fuel system - part,1.0,199.28,199.28
+IRA-001877,4017,2026-11-09,Shop supplies,Shop supplies,1.0,9.87,9.87
+IRA-001877,4017,2026-11-09,Tax,Sales tax (IA),1.0,13.95,13.95
+RTT-007678,530084,2026-11-11,Labor,Trailer tyres - labor 0.6hr,0.6,150.48,90.29
+RTT-007678,530084,2026-11-11,Parts,Trailer tyres - part,1.0,281.65,281.65
+RTT-007678,530084,2026-11-11,Shop supplies,Shop supplies,1.0,7.85,7.85
+RTT-007678,530084,2026-11-11,Tax,Sales tax (IL),1.0,23.24,23.24
+RTT-007710,530085,2026-11-12,Labor,Annual DOT inspection - labor 0.9hr,0.9,150.48,135.43
+RTT-007720,1140,2026-11-13,Labor,FHWA periodic inspection - labor 0.8hr,0.8,150.48,120.38
+MTW-005572,4004,2026-11-14,Labor,Steer tyres - labor 0.7hr,0.7,120.12,84.08
+MTW-005572,4004,2026-11-14,Parts,Steer tyres - part,1.0,270.58,270.58
+MTW-005572,4004,2026-11-14,Parts,Steer tyres - part,1.0,262.56,262.56
+MTW-005572,4004,2026-11-14,Parts,Steer tyres - part,1.0,259.37,259.37
+MTW-005572,4004,2026-11-14,Parts,Steer tyres - part,1.0,242.94,242.94
+MTW-005572,4004,2026-11-14,Shop supplies,Shop supplies,1.0,55.6,55.6
+MTW-005572,4004,2026-11-14,Tax,Sales tax (IL),1.0,85.42,85.42
+LSD-002772,3059,2026-11-17,Labor,Engine oil & filters - labor 1.5hr,1.5,125.4,188.1
+LSD-002772,3059,2026-11-17,Parts,Engine oil & filters - part,1.0,31.46,31.46
+LSD-002772,3059,2026-11-17,Parts,Engine oil & filters - part,1.0,33.69,33.69
+LSD-002772,3059,2026-11-17,Parts,Engine oil & filters - part,1.0,39.72,39.72
+LSD-002772,3059,2026-11-17,Shop supplies,Shop supplies,1.0,5.29,5.29
+LSD-002772,3059,2026-11-17,Tax,Sales tax (TX),1.0,8.65,8.65
+CDR-002525,3059,2026-11-18,Labor,Air system - labor 1.0hr,1.0,122.76,122.76
+CDR-002525,3059,2026-11-18,Parts,Air system - part,1.0,27.08,27.08
+CDR-002525,3059,2026-11-18,Shop supplies,Shop supplies,1.0,0.85,0.85
+CDR-002525,3059,2026-11-18,Tax,Sales tax (IL),1.0,2.23,2.23
+VTC-002500,533454,2026-11-18,Labor,Transmission - labor 2.1hr,2.1,129.36,271.66
+VTC-002500,533454,2026-11-18,Parts,Transmission - part,1.0,114.86,114.86
+VTC-002500,533454,2026-11-18,Shop supplies,Shop supplies,1.0,3.49,3.49
+VTC-002500,533454,2026-11-18,Tax,Sales tax (TN),1.0,10.91,10.91
+GCT-003240,1156,2026-11-19,Labor,Fuel system - labor 1.2hr,1.2,117.48,140.98
+GCT-003240,1156,2026-11-19,Parts,Fuel system - part,1.0,74.57,74.57
+GCT-003240,1156,2026-11-19,Parts,Fuel system - part,1.0,32.58,32.58
+GCT-003240,1156,2026-11-19,Parts,Fuel system - part,1.0,38.58,38.58
+GCT-003240,1156,2026-11-19,Shop supplies,Shop supplies,1.0,8.0,8.0
+GCT-003240,1156,2026-11-19,Tax,Sales tax (MO),1.0,11.08,11.08
+RTT-007732,4012,2026-11-20,Labor,PM B service - labor 1.5hr,1.5,150.48,225.72
+RTT-007732,4012,2026-11-20,Parts,PM B service - part,1.0,47.91,47.91
+RTT-007732,4012,2026-11-20,Parts,PM B service - part,1.0,32.33,32.33
+RTT-007732,4012,2026-11-20,Shop supplies,Shop supplies,1.0,3.72,3.72
+RTT-007732,4012,2026-11-20,Tax,Sales tax (IL),1.0,6.62,6.62
+RTT-007746,4018,2026-11-20,Labor,Chassis lube & PM A - labor 1.3hr,1.3,150.48,195.62
+RTT-007746,4018,2026-11-20,Parts,Chassis lube & PM A - part,1.0,47.89,47.89
+RTT-007746,4018,2026-11-20,Parts,Chassis lube & PM A - part,1.0,44.06,44.06
+RTT-007746,4018,2026-11-20,Parts,Chassis lube & PM A - part,1.0,47.73,47.73
+RTT-007746,4018,2026-11-20,Shop supplies,Shop supplies,1.0,6.13,6.13
+RTT-007746,4018,2026-11-20,Tax,Sales tax (IL),1.0,11.52,11.52
+RTT-007765,530080,2026-11-21,Labor,Electrical - labor 2.8hr,2.8,150.48,421.34
+RTT-007765,530080,2026-11-21,Parts,Electrical - part,1.0,243.13,243.13
+RTT-007765,530080,2026-11-21,Parts,Electrical - part,1.0,223.7,223.7
+RTT-007765,530080,2026-11-21,Shop supplies,Shop supplies,1.0,13.69,13.69
+RTT-007765,530080,2026-11-21,Tax,Sales tax (IL),1.0,38.51,38.51
+RTT-007782,534442,2026-11-21,Labor,Annual DOT inspection - labor 0.7hr,0.7,150.48,105.34
+RTT-007795,1156,2026-11-22,Labor,Lighting - labor 1.4hr,1.4,150.48,210.67
+RTT-007795,1156,2026-11-22,Parts,Lighting - part,1.0,89.81,89.81
+RTT-007795,1156,2026-11-22,Parts,Lighting - part,1.0,58.68,58.68
+RTT-007795,1156,2026-11-22,Shop supplies,Shop supplies,1.0,4.84,4.84
+RTT-007795,1156,2026-11-22,Tax,Sales tax (IL),1.0,12.25,12.25
+RTT-007804,4002,2026-11-22,Labor,Suspension - labor 1.3hr,1.3,150.48,195.62
+RTT-007804,4002,2026-11-22,Parts,Suspension - part,1.0,176.73,176.73
+RTT-007804,4002,2026-11-22,Parts,Suspension - part,1.0,236.53,236.53
+RTT-007804,4002,2026-11-22,Parts,Suspension - part,1.0,135.92,135.92
+RTT-007804,4002,2026-11-22,Shop supplies,Shop supplies,1.0,14.43,14.43
+RTT-007804,4002,2026-11-22,Tax,Sales tax (IL),1.0,45.31,45.31
+RTT-007819,4010,2026-11-23,Labor,Air system - labor 1.3hr,1.3,150.48,195.62
+RTT-007819,4010,2026-11-23,Parts,Air system - part,1.0,262.23,262.23
+RTT-007819,4010,2026-11-23,Parts,Air system - part,1.0,311.47,311.47
+RTT-007819,4010,2026-11-23,Parts,Air system - part,1.0,288.37,288.37
+RTT-007819,4010,2026-11-23,Shop supplies,Shop supplies,1.0,43.99,43.99
+RTT-007819,4010,2026-11-23,Tax,Sales tax (IL),1.0,71.12,71.12
+MTW-005595,534443,2026-11-23,Labor,Annual DOT inspection - labor 0.9hr,0.9,120.12,108.11
+MTW-005595,534443,2026-11-23,Parts,Annual DOT inspection - part,1.0,27.72,27.72
+MTW-005595,534443,2026-11-23,Shop supplies,Shop supplies,1.0,1.51,1.51
+MTW-005595,534443,2026-11-23,Tax,Sales tax (IL),1.0,2.29,2.29
+RTT-007842,4002,2026-11-24,Labor,PM B service - labor 1.5hr,1.5,150.48,225.72
+RTT-007842,4002,2026-11-24,Parts,PM B service - part,1.0,34.41,34.41
+RTT-007842,4002,2026-11-24,Parts,PM B service - part,1.0,40.19,40.19
+RTT-007842,4002,2026-11-24,Shop supplies,Shop supplies,1.0,2.3,2.3
+RTT-007842,4002,2026-11-24,Tax,Sales tax (IL),1.0,6.15,6.15
+SFO-002423,4018,2026-11-24,Labor,Electrical - labor 1.2hr,1.2,172.92,207.5
+SFO-002423,4018,2026-11-24,Parts,Electrical - part,1.0,70.85,70.85
+SFO-002423,4018,2026-11-24,Parts,Electrical - part,1.0,86.98,86.98
+SFO-002423,4018,2026-11-24,Parts,Electrical - part,1.0,67.95,67.95
+SFO-002423,4018,2026-11-24,Shop supplies,Shop supplies,1.0,6.88,6.88
+SFO-002423,4018,2026-11-24,Tax,Sales tax (IN),1.0,15.8,15.8
+RTT-007882,4012,2026-11-25,Labor,Exhaust - labor 0.8hr,0.8,150.48,120.38
+RTT-007882,4012,2026-11-25,Parts,Exhaust - part,1.0,71.36,71.36
+RTT-007882,4012,2026-11-25,Parts,Exhaust - part,1.0,30.82,30.82
+RTT-007882,4012,2026-11-25,Shop supplies,Shop supplies,1.0,2.64,2.64
+RTT-007882,4012,2026-11-25,Tax,Sales tax (IL),1.0,8.43,8.43
+RTT-007915,4015,2026-11-25,Labor,Chassis lube & PM A - labor 1.0hr,1.0,150.48,150.48
+RTT-007915,4015,2026-11-25,Parts,Chassis lube & PM A - part,1.0,39.02,39.02
+RTT-007915,4015,2026-11-25,Parts,Chassis lube & PM A - part,1.0,28.18,28.18
+RTT-007915,4015,2026-11-25,Shop supplies,Shop supplies,1.0,3.35,3.35
+RTT-007915,4015,2026-11-25,Tax,Sales tax (IL),1.0,5.54,5.54
+SFO-002449,1153,2026-11-28,Labor,Air system - labor 1.5hr,1.5,172.92,259.38
+SFO-002449,1153,2026-11-28,Parts,Air system - part,1.0,86.91,86.91
+SFO-002449,1153,2026-11-28,Parts,Air system - part,1.0,94.18,94.18
+SFO-002449,1153,2026-11-28,Parts,Air system - part,1.0,104.15,104.15
+SFO-002449,1153,2026-11-28,Shop supplies,Shop supplies,1.0,8.3,8.3
+SFO-002449,1153,2026-11-28,Tax,Sales tax (IN),1.0,19.97,19.97
+RTT-007942,1154,2026-11-28,Labor,Transmission - labor 2.1hr,2.1,150.48,316.01
+RTT-007942,1154,2026-11-28,Parts,Transmission - part,1.0,113.23,113.23
+RTT-007942,1154,2026-11-28,Shop supplies,Shop supplies,1.0,4.09,4.09
+RTT-007942,1154,2026-11-28,Tax,Sales tax (IL),1.0,9.34,9.34
+RTT-007963,4006,2026-11-28,Labor,Chassis lube & PM A - labor 1.6hr,1.6,150.48,240.77
+RTT-007963,4006,2026-11-28,Parts,Chassis lube & PM A - part,1.0,25.12,25.12
+RTT-007963,4006,2026-11-28,Parts,Chassis lube & PM A - part,1.0,35.77,35.77
+RTT-007963,4006,2026-11-28,Parts,Chassis lube & PM A - part,1.0,41.15,41.15
+RTT-007963,4006,2026-11-28,Shop supplies,Shop supplies,1.0,3.12,3.12
+RTT-007963,4006,2026-11-28,Tax,Sales tax (IL),1.0,8.42,8.42
+RTT-007981,1156,2026-11-29,Labor,PM B service - labor 1.4hr,1.4,150.48,210.67
+RTT-007981,1156,2026-11-29,Parts,PM B service - part,1.0,33.79,33.79
+RTT-007981,1156,2026-11-29,Parts,PM B service - part,1.0,39.85,39.85
+RTT-007981,1156,2026-11-29,Shop supplies,Shop supplies,1.0,2.82,2.82
+RTT-007981,1156,2026-11-29,Tax,Sales tax (IL),1.0,6.08,6.08
+CDR-002558,4018,2026-11-29,Labor,Transmission - labor 4.5hr,4.5,122.76,552.42
+CDR-002558,4018,2026-11-29,Parts,Transmission - part,1.0,363.49,363.49
+CDR-002558,4018,2026-11-29,Parts,Transmission - part,1.0,251.08,251.08
+CDR-002558,4018,2026-11-29,Shop supplies,Shop supplies,1.0,23.57,23.57
+CDR-002558,4018,2026-11-29,Tax,Sales tax (IL),1.0,50.7,50.7
+RTT-008020,3059,2026-11-30,Labor,Turbocharger - labor 2.8hr,2.8,150.48,421.34
+RTT-008020,3059,2026-11-30,Parts,Turbocharger - part,1.0,315.21,315.21
+RTT-008020,3059,2026-11-30,Parts,Turbocharger - part,1.0,190.03,190.03
+RTT-008020,3059,2026-11-30,Parts,Turbocharger - part,1.0,347.33,347.33
+RTT-008020,3059,2026-11-30,Shop supplies,Shop supplies,1.0,32.94,32.94
+RTT-008020,3059,2026-11-30,Tax,Sales tax (IL),1.0,70.34,70.34
+RTT-008036,4004,2026-11-30,Labor,Brake shoes & drums - labor 2.2hr,2.2,150.48,331.06
+RTT-008036,4004,2026-11-30,Parts,Brake shoes & drums - part,1.0,192.57,192.57
+RTT-008036,4004,2026-11-30,Parts,Brake shoes & drums - part,1.0,115.19,115.19
+RTT-008036,4004,2026-11-30,Shop supplies,Shop supplies,1.0,8.96,8.96
+RTT-008036,4004,2026-11-30,Tax,Sales tax (IL),1.0,25.39,25.39
+IRA-001885,4019,2026-11-30,Labor,Tow & recovery - labor 4.7hr,4.7,187.44,880.97
+IRA-001885,4019,2026-11-30,Parts,Tow & recovery - part,1.0,550.18,550.18
+IRA-001885,4019,2026-11-30,Parts,Tow & recovery - part,1.0,367.79,367.79
+IRA-001885,4019,2026-11-30,Parts,Tow & recovery - part,1.0,502.11,502.11
+IRA-001885,4019,2026-11-30,Shop supplies,Shop supplies,1.0,75.13,75.13
+IRA-001885,4019,2026-11-30,Tax,Sales tax (IA),1.0,99.41,99.41

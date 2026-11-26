@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FleetOps Analytics — 12 months of fleet operations</title>
+<meta name="description" content="End-to-end fleet data pipeline and cost analysis: four source systems, 29,700 warehouse rows, and the findings that came out of them.">
+<style>
+  :root{
+    color-scheme: light;
+    --surface:#ffffff; --plane:#f9f9f9; --ink:#191919; --ink2:#666666;
+    --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.10);
+    --s1:#257de0; --s2:#f47230; --deemph:#b8b8b8;
+    --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:where(:not([data-theme="light"])){
+      color-scheme: dark;
+      --surface:#191919; --plane:#0b0b0b; --ink:#efefef; --ink2:#9c9c9c;
+      --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+      --s1:#338ced; --s2:#e76624; --deemph:#5a5a5a;
+      --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d;
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --surface:#191919; --plane:#0b0b0b; --ink:#efefef; --ink2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+    --s1:#338ced; --s2:#e76624; --deemph:#5a5a5a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plane);color:var(--ink);
+    font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+  .wrap{max-width:1140px;margin:0 auto;padding:36px 20px 72px}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;
+    flex-wrap:wrap;margin-bottom:10px}
+  h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink2);font-size:14px;margin:0;max-width:70ch}
+  .toggle{background:var(--surface);border:1px solid var(--border);color:var(--ink2);
+    border-radius:999px;padding:7px 15px;font:inherit;font-size:13px;cursor:pointer}
+  .toggle:hover{color:var(--ink)}
+  .note{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:14px 16px;color:var(--ink2);font-size:13px;margin:22px 0}
+  .note b{color:var(--ink)}
+  h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);
+    margin:44px 0 14px;font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:12px}
+  .kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 18px}
+  .kpi .v{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.1;color:var(--s1)}
+  .kpi .l{font-size:12.5px;font-weight:600;margin-top:6px}
+  .kpi .n{font-size:11.5px;color:var(--ink2);margin-top:4px;line-height:1.4}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:20px 22px 16px;margin-bottom:16px}
+  .card h3{margin:0 0 3px;font-size:16.5px;letter-spacing:-.005em}
+  .card .cs{margin:0 0 14px;color:var(--ink2);font-size:12.8px}
+  .cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+  .tbtn{flex:none;background:none;border:1px solid var(--border);color:var(--ink2);
+    border-radius:6px;padding:4px 10px;font:inherit;font-size:11.5px;cursor:pointer}
+  .tbtn:hover{color:var(--ink)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .gl{stroke:var(--grid);stroke-width:1}
+  .ax{stroke:var(--axis);stroke-width:1}
+  .tk{fill:var(--ink2);font-size:11px}
+  .vl{fill:var(--ink);font-size:11.5px;font-weight:600}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--ink2)}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block;
+    margin-right:6px;vertical-align:-1px}
+  table{border-collapse:collapse;width:100%;font-size:12.6px;
+    font-variant-numeric:tabular-nums}
+  th{text-align:left;color:var(--ink2);font-weight:600;padding:7px 10px 7px 0;
+    border-bottom:1px solid var(--axis);white-space:nowrap}
+  td{padding:6px 10px 6px 0;border-bottom:1px solid var(--grid)}
+  td.n,th.n{text-align:right}
+  .tv{display:none;max-height:340px;overflow:auto;margin-top:6px}
+  .tv.on{display:block}
+  .hide{display:none}
+  .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;
+    border:1px solid var(--border);color:var(--ink2)}
+  .pill.ok{color:var(--good);border-color:var(--good)}
+  .pill.no{color:var(--crit);border-color:var(--crit)}
+  #tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .09s;
+    background:var(--surface);border:1px solid var(--border);border-radius:8px;
+    padding:8px 11px;font-size:12.4px;box-shadow:0 6px 22px rgba(0,0,0,.16);
+    z-index:50;max-width:260px;line-height:1.45}
+  #tip b{display:block;margin-bottom:3px}
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--border);
+    color:var(--ink2);font-size:12.6px}
+  footer a{color:var(--s1)}
+  code{background:var(--plane);border:1px solid var(--border);border-radius:5px;
+    padding:1px 5px;font-size:12px}
+</style>
+</head>
+<body>
+<div id="tip"></div>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>FleetOps Analytics</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <button class="toggle" id="themeBtn" type="button">Dark</button>
+  </header>
+
+  <div class="note" id="scope"></div>
+
+  <h2>The headline</h2>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Where the money goes</h2>
+  <div class="card" id="c-vendor"></div>
+  <div class="card" id="c-lfl"></div>
+
+  <h2>Planned against reactive</h2>
+  <div class="card" id="c-monthly"></div>
+
+  <h2>How the fleet spent its days</h2>
+  <div class="card" id="c-util"></div>
+  <div class="grid2">
+    <div class="card" id="c-idle"></div>
+    <div class="card" id="c-empty"></div>
+  </div>
+
+  <h2>Cost per asset</h2>
+  <div class="card" id="c-cpm"></div>
+
+  <h2>Could the data be trusted?</h2>
+  <div class="card" id="c-match"></div>
+  <div class="grid2">
+    <div class="card" id="c-checks"></div>
+    <div class="card" id="c-rules"></div>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('payload').textContent);
+const I = D.insights;
+
+/* ---------- theme ---------- */
+const btn = document.getElementById('themeBtn');
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+function isDark(){ const t=document.documentElement.getAttribute('data-theme');
+  return t==='dark' || (t!=='light' && mq.matches); }
+function syncBtn(){ btn.textContent = isDark() ? 'Light' : 'Dark'; }
+btn.addEventListener('click', ()=>{
+  document.documentElement.setAttribute('data-theme', isDark()?'light':'dark');
+  syncBtn(); drawAll();
+});
+mq.addEventListener('change', ()=>{ syncBtn(); drawAll(); });
+syncBtn();
+
+/* ---------- formatting ---------- */
+const money=(v,d=0)=>'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money3=v=>'$'+Number(v).toFixed(3);
+const pct=(v,d=1)=>Number(v).toFixed(d)+'%';
+const num=v=>Number(v).toLocaleString('en-US');
+const kmoney=v=>v>=1000?'$'+Math.round(v/1000)+'k':'$'+Math.round(v);
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* ---------- tooltip ---------- */
+const tip=document.getElementById('tip');
+function bindTip(el, html){
+  el.addEventListener('pointerenter',e=>{tip.innerHTML=html;tip.style.opacity=1;move(e);});
+  el.addEventListener('pointermove',move);
+  el.addEventListener('pointerleave',()=>{tip.style.opacity=0;});
+  function move(e){
+    const pad=14, w=tip.offsetWidth, h=tip.offsetHeight;
+    let x=e.clientX+pad, y=e.clientY+pad;
+    if(x+w>innerWidth-8) x=e.clientX-w-pad;
+    if(y+h>innerHeight-8) y=e.clientY-h-pad;
+    tip.style.left=x+'px'; tip.style.top=y+'px';
+  }
+}
+
+/* ---------- svg helpers ---------- */
+const NS='http://www.w3.org/2000/svg';
+function svgEl(tag, attrs){ const e=document.createElementNS(NS,tag);
+  for(const k in attrs) e.setAttribute(k,attrs[k]); return e; }
+
+function card(id, title, subtitle){
+  const el=document.getElementById(id);
+  el.innerHTML='';
+  const head=document.createElement('div'); head.className='cardhead';
+  const left=document.createElement('div');
+  left.innerHTML='<h3>'+title+'</h3><p class="cs">'+subtitle+'</p>';
+  const b=document.createElement('button'); b.className='tbtn'; b.type='button';
+  b.textContent='Table';
+  head.append(left,b); el.append(head);
+  const plot=document.createElement('div'); el.append(plot);
+  const tv=document.createElement('div'); tv.className='tv'; el.append(tv);
+  b.addEventListener('click',()=>{ const on=tv.classList.toggle('on');
+    plot.classList.toggle('hide',on); b.textContent=on?'Chart':'Table'; });
+  return {plot, tv};
+}
+
+function table(rows, cols){
+  const t=document.createElement('table');
+  t.innerHTML='<thead><tr>'+cols.map(c=>'<th class="'+(c.n?'n':'')+'">'+c.h+'</th>').join('')+'</tr></thead>';
+  const tb=document.createElement('tbody');
+  rows.forEach(r=>{ const tr=document.createElement('tr');
+    tr.innerHTML=cols.map(c=>'<td class="'+(c.n?'n':'')+'">'+c.f(r)+'</td>').join('');
+    tb.append(tr); });
+  t.append(tb); return t;
+}
+
+/* Horizontal bars. Data-end rounded, baseline square, 2px surface gap. */
+function hbar(mount, rows, o){
+  const n=rows.length, rowH=o.rowH||26, gap=6, padL=o.padL||130,
+        padR=o.padR||62, padT=10, padB=26,
+        W=720, H=padT+padB+n*rowH;
+  const max=Math.max(...rows.map(o.v))*1.02;
+  const w=W-padL-padR;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const x=v=>padL+(v/max)*w;
+  [0,.25,.5,.75,1].forEach(f=>{
+    svg.append(svgEl('line',{x1:x(max*f),x2:x(max*f),y1:padT,y2:H-padB,class:'gl'}));
+    const t=svgEl('text',{x:x(max*f),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.axisFmt(max*f); svg.append(t);
+  });
+  rows.forEach((r,i)=>{
+    const y=padT+i*rowH, bh=rowH-gap, val=o.v(r), bw=Math.max(x(val)-padL,2);
+    const colour=o.colour?o.colour(r):css('--s1');
+    const p=svgEl('path',{d:roundRight(padL,y,bw,bh,4),fill:colour});
+    svg.append(p);
+    const lab=svgEl('text',{x:padL-9,y:y+bh/2+4,class:'tk','text-anchor':'end'});
+    lab.textContent=o.label(r); svg.append(lab);
+    const vl=svgEl('text',{x:padL+bw+8,y:y+bh/2+4,class:'vl'});
+    vl.textContent=o.valueLabel(r); svg.append(vl);
+    const hit=svgEl('rect',{x:padL,y:y,width:W-padL-padR,height:rowH,
+      fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  if(o.ref!==undefined){
+    const rx=x(o.ref);
+    svg.append(svgEl('line',{x1:rx,x2:rx,y1:padT,y2:H-padB,
+      stroke:css('--ink2'),'stroke-width':1.2,'stroke-dasharray':'4 3'}));
+    const t=svgEl('text',{x:rx+6,y:padT+11,class:'tk'});
+    t.textContent=o.refLabel; svg.append(t);
+  }
+  mount.append(svg);
+}
+function roundRight(x,y,w,h,r){
+  r=Math.min(r,w,h/2);
+  return `M${x},${y} H${x+w-r} A${r},${r} 0 0 1 ${x+w},${y+r} V${y+h-r}`+
+         ` A${r},${r} 0 0 1 ${x+w-r},${y+h} H${x} Z`;
+}
+function roundTop(x,y,w,h,r){
+  r=Math.min(r,w/2,h);
+  return `M${x},${y+h} V${y+r} A${r},${r} 0 0 1 ${x+r},${y} H${x+w-r}`+
+         ` A${r},${r} 0 0 1 ${x+w},${y+r} V${y+h} Z`;
+}
+
+/* Stacked columns, two series. */
+function stacked(mount, rows, o){
+  const n=rows.length, W=720, H=250, padL=52, padR=10, padT=12, padB=30;
+  const w=W-padL-padR, h=H-padT-padB;
+  const max=Math.max(...rows.map(r=>o.a(r)+o.b(r)))*1.08;
+  const bw=Math.min(38, w/n-8), step=w/n;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const y=v=>padT+h-(v/max)*h;
+  for(let k=0;k<=4;k++){
+    const v=max*k/4;
+    svg.append(svgEl('line',{x1:padL,x2:W-padR,y1:y(v),y2:y(v),class:'gl'}));
+    const t=svgEl('text',{x:padL-8,y:y(v)+4,class:'tk','text-anchor':'end'});
+    t.textContent=kmoney(v); svg.append(t);
+  }
+  rows.forEach((r,i)=>{
+    const cx=padL+step*i+(step-bw)/2, A=o.a(r), B=o.b(r);
+    const hA=(A/max)*h, hB=(B/max)*h;
+    svg.append(svgEl('rect',{x:cx,y:y(A),width:bw,height:Math.max(hA,1),
+      fill:css('--s1')}));
+    svg.append(svgEl('path',{d:roundTop(cx,y(A+B),bw,Math.max(hB-2,1),4),
+      fill:css('--s2')}));
+    const t=svgEl('text',{x:cx+bw/2,y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.label(r); svg.append(t);
+    const hit=svgEl('rect',{x:padL+step*i,y:padT,width:step,height:h,fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+  const lg=document.createElement('div'); lg.className='legend';
+  lg.innerHTML=`<span><i style="background:${css('--s1')}"></i>${o.nameA}</span>`+
+               `<span><i style="background:${css('--s2')}"></i>${o.nameB}</span>`;
+  mount.append(lg);
+}
+
+/* Single-series line with crosshair. */
+function line(mount, rows, o){
+  const n=rows.length, W=720, H=210, padL=50, padR=16, padT=14, padB=30;
+  const w=W-padL-padR, h=H-padT-padB;
+  const vals=rows.map(o.v), lo=Math.min(...vals), hi=Math.max(...vals);
+  const pad=(hi-lo)*0.35||1, min=lo-pad, max=hi+pad;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const X=i=>padL+(n===1?w/2:(i/(n-1))*w);
+  const Y=v=>padT+h-((v-min)/(max-min))*h;
+  for(let k=0;k<=3;k++){
+    const v=min+(max-min)*k/3;
+    svg.append(svgEl('line',{x1:padL,x2:W-padR,y1:Y(v),y2:Y(v),class:'gl'}));
+    const t=svgEl('text',{x:padL-8,y:Y(v)+4,class:'tk','text-anchor':'end'});
+    t.textContent=o.axisFmt(v); svg.append(t);
+  }
+  const d=rows.map((r,i)=>(i?'L':'M')+X(i)+','+Y(o.v(r))).join(' ');
+  svg.append(svgEl('path',{d,fill:'none',stroke:css('--s1'),'stroke-width':2,
+    'stroke-linejoin':'round','stroke-linecap':'round'}));
+  const cross=svgEl('line',{x1:0,x2:0,y1:padT,y2:padT+h,stroke:css('--axis'),
+    'stroke-width':1,opacity:0});
+  svg.append(cross);
+  rows.forEach((r,i)=>{
+    svg.append(svgEl('circle',{cx:X(i),cy:Y(o.v(r)),r:4.2,fill:css('--s1'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    const t=svgEl('text',{x:X(i),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.label(r); svg.append(t);
+    const hit=svgEl('rect',{x:X(i)-w/(2*n),y:padT,width:w/n,height:h,fill:'transparent'});
+    hit.addEventListener('pointerenter',()=>{cross.setAttribute('x1',X(i));
+      cross.setAttribute('x2',X(i)); cross.setAttribute('opacity',1);});
+    hit.addEventListener('pointerleave',()=>cross.setAttribute('opacity',0));
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+}
+
+/* Dumbbell: two points per row, one hue, two shades. */
+function dumbbell(mount, rows, o){
+  const n=rows.length, rowH=38, W=720, padL=92, padR=78, padT=12, padB=28;
+  const H=padT+padB+n*rowH, w=W-padL-padR;
+  const max=Math.max(...rows.map(r=>Math.max(o.a(r),o.b(r))))*1.1;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const X=v=>padL+(v/max)*w;
+  [0,.25,.5,.75,1].forEach(f=>{
+    svg.append(svgEl('line',{x1:X(max*f),x2:X(max*f),y1:padT,y2:H-padB,class:'gl'}));
+    const t=svgEl('text',{x:X(max*f),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=money(max*f); svg.append(t);
+  });
+  rows.forEach((r,i)=>{
+    const y=padT+i*rowH+rowH/2;
+    svg.append(svgEl('line',{x1:X(o.a(r)),x2:X(o.b(r)),y1:y,y2:y,
+      stroke:css('--axis'),'stroke-width':2,'stroke-linecap':'round'}));
+    svg.append(svgEl('circle',{cx:X(o.a(r)),cy:y,r:6,fill:css('--deemph'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    svg.append(svgEl('circle',{cx:X(o.b(r)),cy:y,r:6,fill:css('--s1'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    const lab=svgEl('text',{x:padL-10,y:y+4,class:'tk','text-anchor':'end'});
+    lab.textContent=o.label(r); svg.append(lab);
+    const vl=svgEl('text',{x:X(o.b(r))+12,y:y+4,class:'vl'});
+    vl.textContent=o.valueLabel(r); svg.append(vl);
+    const hit=svgEl('rect',{x:padL,y:padT+i*rowH,width:w,height:rowH,fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+  const lg=document.createElement('div'); lg.className='legend';
+  lg.innerHTML=`<span><i style="background:${css('--deemph')}"></i>${o.nameA}</span>`+
+               `<span><i style="background:${css('--s1')}"></i>${o.nameB}</span>`;
+  mount.append(lg);
+}
+</script>
+<script src="dashboard.js"></script>
+</body>
+</html>

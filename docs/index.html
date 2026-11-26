@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FleetOps Analytics — 12 months of fleet operations</title>
+<meta name="description" content="End-to-end fleet data pipeline and cost analysis: four source systems, 29,700 warehouse rows, and the findings that came out of them.">
+<style>
+  :root{
+    color-scheme: light;
+    --surface:#ffffff; --plane:#f9f9f9; --ink:#191919; --ink2:#666666;
+    --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.10);
+    --s1:#257de0; --s2:#f47230; --deemph:#b8b8b8;
+    --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:where(:not([data-theme="light"])){
+      color-scheme: dark;
+      --surface:#191919; --plane:#0b0b0b; --ink:#efefef; --ink2:#9c9c9c;
+      --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+      --s1:#338ced; --s2:#e76624; --deemph:#5a5a5a;
+      --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d;
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --surface:#191919; --plane:#0b0b0b; --ink:#efefef; --ink2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+    --s1:#338ced; --s2:#e76624; --deemph:#5a5a5a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plane);color:var(--ink);
+    font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+  .wrap{max-width:1140px;margin:0 auto;padding:36px 20px 72px}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;
+    flex-wrap:wrap;margin-bottom:10px}
+  h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink2);font-size:14px;margin:0;max-width:70ch}
+  .toggle{background:var(--surface);border:1px solid var(--border);color:var(--ink2);
+    border-radius:999px;padding:7px 15px;font:inherit;font-size:13px;cursor:pointer}
+  .toggle:hover{color:var(--ink)}
+  .note{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:14px 16px;color:var(--ink2);font-size:13px;margin:22px 0}
+  .note b{color:var(--ink)}
+  h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);
+    margin:44px 0 14px;font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:12px}
+  .kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 18px}
+  .kpi .v{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.1;color:var(--s1)}
+  .kpi .l{font-size:12.5px;font-weight:600;margin-top:6px}
+  .kpi .n{font-size:11.5px;color:var(--ink2);margin-top:4px;line-height:1.4}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:20px 22px 16px;margin-bottom:16px}
+  .card h3{margin:0 0 3px;font-size:16.5px;letter-spacing:-.005em}
+  .card .cs{margin:0 0 14px;color:var(--ink2);font-size:12.8px}
+  .cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+  .tbtn{flex:none;background:none;border:1px solid var(--border);color:var(--ink2);
+    border-radius:6px;padding:4px 10px;font:inherit;font-size:11.5px;cursor:pointer}
+  .tbtn:hover{color:var(--ink)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .gl{stroke:var(--grid);stroke-width:1}
+  .ax{stroke:var(--axis);stroke-width:1}
+  .tk{fill:var(--ink2);font-size:11px}
+  .vl{fill:var(--ink);font-size:11.5px;font-weight:600}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--ink2)}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block;
+    margin-right:6px;vertical-align:-1px}
+  table{border-collapse:collapse;width:100%;font-size:12.6px;
+    font-variant-numeric:tabular-nums}
+  th{text-align:left;color:var(--ink2);font-weight:600;padding:7px 10px 7px 0;
+    border-bottom:1px solid var(--axis);white-space:nowrap}
+  td{padding:6px 10px 6px 0;border-bottom:1px solid var(--grid)}
+  td.n,th.n{text-align:right}
+  .tv{display:none;max-height:340px;overflow:auto;margin-top:6px}
+  .tv.on{display:block}
+  .hide{display:none}
+  .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;
+    border:1px solid var(--border);color:var(--ink2)}
+  .pill.ok{color:var(--good);border-color:var(--good)}
+  .pill.no{color:var(--crit);border-color:var(--crit)}
+  #tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .09s;
+    background:var(--surface);border:1px solid var(--border);border-radius:8px;
+    padding:8px 11px;font-size:12.4px;box-shadow:0 6px 22px rgba(0,0,0,.16);
+    z-index:50;max-width:260px;line-height:1.45}
+  #tip b{display:block;margin-bottom:3px}
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--border);
+    color:var(--ink2);font-size:12.6px}
+  footer a{color:var(--s1)}
+  code{background:var(--plane);border:1px solid var(--border);border-radius:5px;
+    padding:1px 5px;font-size:12px}
+</style>
+</head>
+<body>
+<div id="tip"></div>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>FleetOps Analytics</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <button class="toggle" id="themeBtn" type="button">Dark</button>
+  </header>
+
+  <div class="note" id="scope"></div>
+
+  <h2>The headline</h2>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Where the money goes</h2>
+  <div class="card" id="c-vendor"></div>
+  <div class="card" id="c-lfl"></div>
+
+  <h2>Planned against reactive</h2>
+  <div class="card" id="c-monthly"></div>
+
+  <h2>How the fleet spent its days</h2>
+  <div class="card" id="c-util"></div>
+  <div class="grid2">
+    <div class="card" id="c-idle"></div>
+    <div class="card" id="c-empty"></div>
+  </div>
+
+  <h2>Cost per asset</h2>
+  <div class="card" id="c-cpm"></div>
+
+  <h2>Could the data be trusted?</h2>
+  <div class="card" id="c-match"></div>
+  <div class="grid2">
+    <div class="card" id="c-checks"></div>
+    <div class="card" id="c-rules"></div>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+<script id="payload" type="application/json">{"insights":{"scope":{"period_start":"2025-12-01","period_end":"2026-11-30","tractors":27,"trailers":24,"assets":51,"warehouse_rows":29706,"sources":4,"source_files":45},"spend":{"total":197210.19,"invoices":451,"line_items":2154,"avg_invoice":437.27},"vendor_concentration":{"top_shop":"Ridgeline Truck & Trailer Service","top_shop_city":"Romeoville, IL","top_shop_pct":52.8,"top_shop_spend":104150.9,"top_shop_invoices":259,"top3_pct":69.6,"vendors":12,"avg_invoice_primary":402.13,"avg_invoice_others":561.0},"price_position":{"categories_compared":4,"categories_more_expensive":4,"worst_category":"Brakes","worst_category_premium_pct":21.9,"weighted_premium_pct":10.5,"annual_overspend_estimate":10140.79,"overspend_pct_of_total_spend":5.1,"by_category":[{"category":"Brakes","primary":812.77,"other":666.57,"pct":21.9},{"category":"Tires","primary":634.13,"other":523.38,"pct":21.2},{"category":"Repair","primary":467.53,"other":430.81,"pct":8.5},{"category":"PM check","primary":297.38,"other":276.77,"pct":7.4}]},"cost_per_asset":{"fleet_cost_per_mile":0.0722,"fleet_cost_per_mile_basis":"tractor invoices / tractor miles","all_asset_cost_per_mile":0.088,"all_asset_cost_per_mile_basis":"all maintenance invoices (tractors + trailers) / tractor miles","worst_unit":"4001","worst_cost_per_mile":0.1226,"best_cost_per_mile":0.0235,"spread_multiple":5.2,"top5_units":["4001","4019","1141","3068","3028"],"top5_share_pct":30.7,"total_miles":2241656},"repeat_repairs":{"cases":18,"value":8925.98,"same_shop":9,"median_days_between":12,"recoverable_estimate":5355.59,"recovery_rate_assumed":0.6},"utilisation":{"otr_pct":81.5,"downtime_pct":2.9,"off_pct":10.0,"yard_pct":5.6,"tractor_days":9396,"miles":2241656,"miles_per_otr_day":292.7,"best_month":"2026-06","worst_month":"2026-05","best_month_pct":86.2,"worst_month_pct":78.3},"idle_capacity":{"trailer_idle_days":2427,"trailer_idle_pct":29.4,"trailer_idle_basis":"idle days / days with a known status","trailers_unmeasurable":1,"unmeasurable_units":["530084"],"trailer_holding_cost_idle":27910.5,"worst_trailer":"533448","worst_trailer_idle_pct":63.8,"empty_otr_days":216,"empty_otr_pct":3.3,"margin_per_otr_day":196.11,"empty_margin_forgone":42359.56,"worst_empty_tractor":"4019","worst_empty_tractor_days":30},"maintenance_mix":{"pm_intervals_measured":64,"pm_intervals_overdue":2,"pm_compliance_pct":96.9,"planned_spend":38250.05,"unplanned_spend":158960.14,"unplanned_pct":80.6,"roadside_spend":17530.08,"roadside_pct":8.9,"worst_month":"2026-02","worst_month_pct":88.2},"tracker_reliability":{"blind_pct":6.7,"blind_days":586,"absent_days":496,"stale_days":112,"worst_vendor":"ILOCA","worst_vendor_blind_pct":3.1,"trailers_without_any_tracker":1,"by_vendor":{"ALL":93.3,"ORB":97.6,"ILOCA":96.9,"NONE":0.0}},"downtime":{"shop_days":276,"invoice_spend":161900.95,"margin_forgone":54126.08,"total_cost":216027.03,"worst_unit":"4001","worst_unit_cost":15238.24},"pipeline":{"cleaning_rules":7,"rows_corrected":4907,"validation_checks":16,"checks_failing":0,"duplicate_spend_recovered":2891.06},"matching":{"roster_accuracy":28.49,"engine_accuracy":94.69,"auto_accepted_accuracy":95.5,"high_confidence_accuracy":99.15,"improvement_multiple":3.3,"pairings":9396,"resolved_by_position":7022,"roster_disagreed":5168,"roster_disagreed_pct":73.6,"needs_confirmation":189,"needs_confirmation_pct":2.0},"opportunity":{"recoverable":{"shop_price_renegotiation":10140.79,"warranty_recovery":5355.59,"duplicate_invoices":2891.06},"recoverable_total":18387.44,"recoverable_pct_of_spend":9.3,"margin_exposure":{"empty_tractor_margin":42359.56,"idle_trailer_holding":27910.5,"downtime_margin":54126.08},"margin_exposure_note":"components overlap; not additive","margin_exposure_range":[54126.08,124396.14]}},"vendors":[{"shop_name":"Ridgeline Truck & Trailer Service","location":"Romeoville, IL","shop_kind":"primary","invoices":259,"total_spend":104150.9,"avg_invoice":402.13,"pct_of_spend":52.8,"cumulative_pct":52.8},{"shop_name":"Lone Star Diesel Center","location":"Dallas, TX","shop_kind":"regional","invoices":43,"total_spend":18571.39,"avg_invoice":431.89,"pct_of_spend":9.4,"cumulative_pct":62.2},{"shop_name":"I-80 Roadside Assist","location":"Des Moines, IA","shop_kind":"roadside","invoices":11,"total_spend":14540.06,"avg_invoice":1321.82,"pct_of_spend":7.4,"cumulative_pct":69.6},{"shop_name":"Crossroads Diesel Repair","location":"Joliet, IL","shop_kind":"regional","invoices":24,"total_spend":10813.48,"avg_invoice":450.56,"pct_of_spend":5.5,"cumulative_pct":75.1},{"shop_name":"Summit Freightliner of Indy","location":"Indianapolis, IN","shop_kind":"dealer","invoices":19,"total_spend":10020.39,"avg_invoice":527.39,"pct_of_spend":5.1,"cumulative_pct":80.2},{"shop_name":"Great Lakes Fleet Services","location":"Toledo, OH","shop_kind":"regional","invoices":22,"total_spend":8384.95,"avg_invoice":381.13,"pct_of_spend":4.3,"cumulative_pct":84.4},{"shop_name":"Midway Trailer Works","location":"Chicago, IL","shop_kind":"regional","invoices":18,"total_spend":6958.65,"avg_invoice":386.59,"pct_of_spend":3.5,"cumulative_pct":87.9},{"shop_name":"Gateway Commercial Tire","location":"St. Louis, MO","shop_kind":"regional","invoices":17,"total_spend":6454.91,"avg_invoice":379.7,"pct_of_spend":3.3,"cumulative_pct":91.2},{"shop_name":"Peach State Fleet Repair","location":"Atlanta, GA","shop_kind":"regional","invoices":13,"total_spend":5684.47,"avg_invoice":437.27,"pct_of_spend":2.9,"cumulative_pct":94.1},{"shop_name":"Volunteer Truck Care","location":"Nashville, TN","shop_kind":"regional","invoices":15,"total_spend":4941.23,"avg_invoice":329.42,"pct_of_spend":2.5,"cumulative_pct":96.6},{"shop_name":"Sunbelt Kenworth Service","location":"Phoenix, AZ","shop_kind":"dealer","invoices":7,"total_spend":3699.74,"avg_invoice":528.53,"pct_of_spend":1.9,"cumulative_pct":98.5},{"shop_name":"Twin Ports Mobile Repair","location":"Minneapolis, MN","shop_kind":"roadside","invoices":3,"total_spend":2990.02,"avg_invoice":996.67,"pct_of_spend":1.5,"cumulative_pct":100.0}],"price_like_for_like":[{"category":"Brakes","n_primary":12,"n_other":12,"avg_primary":812.77,"avg_other":666.57,"diff":146.2,"pct_vs_other":21.9},{"category":"Tires","n_primary":29,"n_other":30,"avg_primary":634.13,"avg_other":523.38,"diff":110.75,"pct_vs_other":21.2},{"category":"Repair","n_primary":105,"n_other":94,"avg_primary":467.53,"avg_other":430.81,"diff":36.72,"pct_vs_other":8.5},{"category":"PM check","n_primary":64,"n_other":40,"avg_primary":297.38,"avg_other":276.77,"diff":20.61,"pct_vs_other":7.4}],"monthly_spend":[{"year_month":"2025-12","invoices":41,"planned":2540.05,"unplanned":15120.52,"roadside":2327.2,"total":17660.57,"unplanned_pct":85.6},{"year_month":"2026-01","invoices":35,"planned":4135.9,"unplanned":9125.01,"roadside":0.0,"total":13260.91,"unplanned_pct":68.8},{"year_month":"2026-02","invoices":44,"planned":2403.82,"unplanned":17942.87,"roadside":3270.07,"total":20346.69,"unplanned_pct":88.2},{"year_month":"2026-03","invoices":34,"planned":3184.24,"unplanned":7215.03,"roadside":0.0,"total":10399.27,"unplanned_pct":69.4},{"year_month":"2026-04","invoices":37,"planned":3733.39,"unplanned":10098.38,"roadside":477.44,"total":13831.77,"unplanned_pct":73.0},{"year_month":"2026-05","invoices":39,"planned":2801.82,"unplanned":14461.54,"roadside":0.0,"total":17263.36,"unplanned_pct":83.8},{"year_month":"2026-06","invoices":39,"planned":3539.73,"unplanned":15006.48,"roadside":2680.24,"total":18546.21,"unplanned_pct":80.9},{"year_month":"2026-07","invoices":33,"planned":2967.91,"unplanned":9300.64,"roadside":633.6,"total":12268.55,"unplanned_pct":75.8},{"year_month":"2026-08","invoices":41,"planned":3913.19,"unplanned":16135.14,"roadside":879.56,"total":20048.33,"unplanned_pct":80.5},{"year_month":"2026-09","invoices":33,"planned":3003.65,"unplanned":13763.11,"roadside":3384.17,"total":16766.76,"unplanned_pct":82.1},{"year_month":"2026-10","invoices":33,"planned":2425.69,"unplanned":12856.75,"roadside":729.25,"total":15282.44,"unplanned_pct":84.1},{"year_month":"2026-11","invoices":42,"planned":3600.66,"unplanned":17934.67,"roadside":3148.55,"total":21535.33,"unplanned_pct":83.3}],"utilisation":[{"year_month":"2025-12","tractor_days":744,"otr":613,"yard":38,"maintenance":24,"off_duty":69,"utilisation_pct":82.4,"downtime_pct":3.2,"miles_run":170580.0},{"year_month":"2026-01","tractor_days":764,"otr":621,"yard":54,"maintenance":23,"off_duty":66,"utilisation_pct":81.3,"downtime_pct":3.0,"miles_run":191542.0},{"year_month":"2026-02","tractor_days":713,"otr":565,"yard":30,"maintenance":30,"off_duty":88,"utilisation_pct":79.2,"downtime_pct":4.2,"miles_run":164693.0},{"year_month":"2026-03","tractor_days":806,"otr":645,"yard":58,"maintenance":14,"off_duty":89,"utilisation_pct":80.0,"downtime_pct":1.7,"miles_run":176385.0},{"year_month":"2026-04","tractor_days":780,"otr":633,"yard":44,"maintenance":20,"off_duty":83,"utilisation_pct":81.2,"downtime_pct":2.6,"miles_run":187902.0},{"year_month":"2026-05","tractor_days":806,"otr":631,"yard":53,"maintenance":15,"off_duty":107,"utilisation_pct":78.3,"downtime_pct":1.9,"miles_run":186157.0},{"year_month":"2026-06","tractor_days":780,"otr":672,"yard":20,"maintenance":25,"off_duty":63,"utilisation_pct":86.2,"downtime_pct":3.2,"miles_run":195391.0},{"year_month":"2026-07","tractor_days":806,"otr":669,"yard":55,"maintenance":17,"off_duty":65,"utilisation_pct":83.0,"downtime_pct":2.1,"miles_run":200394.0},{"year_month":"2026-08","tractor_days":806,"otr":644,"yard":48,"maintenance":29,"off_duty":85,"utilisation_pct":79.9,"downtime_pct":3.6,"miles_run":190260.0},{"year_month":"2026-09","tractor_days":790,"otr":644,"yard":49,"maintenance":33,"off_duty":64,"utilisation_pct":81.5,"downtime_pct":4.2,"miles_run":196419.0},{"year_month":"2026-10","tractor_days":821,"otr":679,"yard":36,"maintenance":18,"off_duty":88,"utilisation_pct":82.7,"downtime_pct":2.2,"miles_run":200121.0},{"year_month":"2026-11","tractor_days":780,"otr":642,"yard":41,"maintenance":28,"off_duty":69,"utilisation_pct":82.3,"downtime_pct":3.6,"miles_run":181812.0}],"trailer_idle":[{"trailer_unit":"533448","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":132,"idle_days":233,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":63.8,"idle_holding_cost":2679.5},{"trailer_unit":"533409","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":144,"idle_days":221,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":60.5,"idle_holding_cost":2541.5},{"trailer_unit":"533390","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":158,"idle_days":207,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":56.7,"idle_holding_cost":2380.5},{"trailer_unit":"533454","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":217,"idle_days":148,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":40.5,"idle_holding_cost":1702.0},{"trailer_unit":"533450","authority":"AMG","tracker":"ILOCA","age_years":4,"days":365,"otr_days":235,"idle_days":128,"shop_days":2,"untracked_days":0,"measured_days":365,"idle_pct":35.1,"idle_holding_cost":1472.0},{"trailer_unit":"534443","authority":"AAA","tracker":"ILOCA","age_years":2,"days":365,"otr_days":239,"idle_days":126,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":34.5,"idle_holding_cost":1449.0},{"trailer_unit":"531062","authority":"AAA","tracker":"ILOCA","age_years":6,"days":365,"otr_days":252,"idle_days":109,"shop_days":4,"untracked_days":0,"measured_days":365,"idle_pct":29.9,"idle_holding_cost":1253.5},{"trailer_unit":"533408","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":257,"idle_days":108,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":29.6,"idle_holding_cost":1242.0},{"trailer_unit":"533502","authority":"AMG","tracker":"ILOCA","age_years":3,"days":365,"otr_days":255,"idle_days":108,"shop_days":2,"untracked_days":0,"measured_days":365,"idle_pct":29.6,"idle_holding_cost":1242.0},{"trailer_unit":"531054","authority":"AAA","tracker":"ILOCA","age_years":6,"days":365,"otr_days":267,"idle_days":97,"shop_days":1,"untracked_days":0,"measured_days":365,"idle_pct":26.6,"idle_holding_cost":1115.5},{"trailer_unit":"534445","authority":"AMG","tracker":"ORB","age_years":2,"days":365,"otr_days":270,"idle_days":95,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":26.0,"idle_holding_cost":1092.5},{"trailer_unit":"533248","authority":"AMG","tracker":"ORB","age_years":5,"days":365,"otr_days":272,"idle_days":93,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":25.5,"idle_holding_cost":1069.5},{"trailer_unit":"530080","authority":"AMG","tracker":"ORB","age_years":7,"days":365,"otr_days":274,"idle_days":91,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":24.9,"idle_holding_cost":1046.5},{"trailer_unit":"533496","authority":"AMG","tracker":"ORB","age_years":3,"days":365,"otr_days":278,"idle_days":87,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":23.8,"idle_holding_cost":1000.5},{"trailer_unit":"533280","authority":"AMG","tracker":"ORB","age_years":5,"days":365,"otr_days":186,"idle_days":48,"shop_days":0,"untracked_days":131,"measured_days":234,"idle_pct":20.5,"idle_holding_cost":552.0},{"trailer_unit":"530090","authority":"AMG","tracker":"ORB","age_years":6,"days":365,"otr_days":291,"idle_days":74,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":20.3,"idle_holding_cost":851.0},{"trailer_unit":"533292","authority":"AMG","tracker":"ORB","age_years":5,"days":365,"otr_days":292,"idle_days":73,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":20.0,"idle_holding_cost":839.5},{"trailer_unit":"534444","authority":"AAA","tracker":"ILOCA","age_years":2,"days":365,"otr_days":292,"idle_days":71,"shop_days":2,"untracked_days":0,"measured_days":365,"idle_pct":19.5,"idle_holding_cost":816.5},{"trailer_unit":"530079","authority":"AMG","tracker":"ORB","age_years":7,"days":365,"otr_days":295,"idle_days":70,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":19.2,"idle_holding_cost":805.0},{"trailer_unit":"534442","authority":"AAA","tracker":"ILOCA","age_years":2,"days":365,"otr_days":292,"idle_days":66,"shop_days":7,"untracked_days":0,"measured_days":365,"idle_pct":18.1,"idle_holding_cost":759.0},{"trailer_unit":"531053","authority":"AAA","tracker":"ILOCA","age_years":6,"days":365,"otr_days":297,"idle_days":64,"shop_days":4,"untracked_days":0,"measured_days":365,"idle_pct":17.5,"idle_holding_cost":736.0},{"trailer_unit":"530085","authority":"AMG","tracker":"ORB","age_years":7,"days":365,"otr_days":308,"idle_days":57,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":15.6,"idle_holding_cost":655.5},{"trailer_unit":"533423","authority":"AMG","tracker":"ORB","age_years":4,"days":365,"otr_days":312,"idle_days":53,"shop_days":0,"untracked_days":0,"measured_days":365,"idle_pct":14.5,"idle_holding_cost":609.5},{"trailer_unit":"530084","authority":"AMG","tracker":"NONE","age_years":7,"days":365,"otr_days":0,"idle_days":0,"shop_days":0,"untracked_days":365,"measured_days":0,"idle_pct":NaN,"idle_holding_cost":0.0}],"empty_tractors":[{"truck_unit":"4019","authority":"AMG","age_years":2,"otr_days":307,"otr_days_loaded":277,"otr_days_empty":30,"empty_pct":9.8,"margin_exposed":5883.27},{"truck_unit":"4005","authority":"AMG","age_years":3,"otr_days":293,"otr_days_loaded":273,"otr_days_empty":20,"empty_pct":6.8,"margin_exposed":3922.18},{"truck_unit":"4013","authority":"AAA","age_years":5,"otr_days":305,"otr_days_loaded":285,"otr_days_empty":20,"empty_pct":6.6,"margin_exposed":3922.18},{"truck_unit":"1155","authority":"AMG","age_years":3,"otr_days":299,"otr_days_loaded":281,"otr_days_empty":18,"empty_pct":6.0,"margin_exposed":3529.96},{"truck_unit":"4018","authority":"AMG","age_years":2,"otr_days":260,"otr_days_loaded":242,"otr_days_empty":18,"empty_pct":6.9,"margin_exposed":3529.96},{"truck_unit":"1141","authority":"AMG","age_years":6,"otr_days":284,"otr_days_loaded":270,"otr_days_empty":14,"empty_pct":4.9,"margin_exposed":2745.53},{"truck_unit":"4010","authority":"AMG","age_years":3,"otr_days":296,"otr_days_loaded":283,"otr_days_empty":13,"empty_pct":4.4,"margin_exposed":2549.42},{"truck_unit":"1154","authority":"AMG","age_years":3,"otr_days":252,"otr_days_loaded":240,"otr_days_empty":12,"empty_pct":4.8,"margin_exposed":2353.31},{"truck_unit":"4016","authority":"AMG","age_years":3,"otr_days":253,"otr_days_loaded":244,"otr_days_empty":9,"empty_pct":3.6,"margin_exposed":1764.98},{"truck_unit":"1150","authority":"AMG","age_years":5,"otr_days":314,"otr_days_loaded":307,"otr_days_empty":7,"empty_pct":2.2,"margin_exposed":1372.76},{"truck_unit":"3069","authority":"AAA","age_years":5,"otr_days":300,"otr_days_loaded":293,"otr_days_empty":7,"empty_pct":2.3,"margin_exposed":1372.76},{"truck_unit":"4017","authority":"AMG","age_years":2,"otr_days":292,"otr_days_loaded":285,"otr_days_empty":7,"empty_pct":2.4,"margin_exposed":1372.76},{"truck_unit":"4004","authority":"AMG","age_years":4,"otr_days":311,"otr_days_loaded":305,"otr_days_empty":6,"empty_pct":1.9,"margin_exposed":1176.65},{"truck_unit":"4012","authority":"AAA","age_years":5,"otr_days":301,"otr_days_loaded":295,"otr_days_empty":6,"empty_pct":2.0,"margin_exposed":1176.65},{"truck_unit":"1152","authority":"AMG","age_years":4,"otr_days":303,"otr_days_loaded":298,"otr_days_empty":5,"empty_pct":1.7,"margin_exposed":980.55},{"truck_unit":"4014","authority":"AMG","age_years":4,"otr_days":297,"otr_days_loaded":292,"otr_days_empty":5,"empty_pct":1.7,"margin_exposed":980.55},{"truck_unit":"3059","authority":"AAA","age_years":6,"otr_days":301,"otr_days_loaded":297,"otr_days_empty":4,"empty_pct":1.3,"margin_exposed":784.44},{"truck_unit":"4006","authority":"AMG","age_years":3,"otr_days":288,"otr_days_loaded":284,"otr_days_empty":4,"empty_pct":1.4,"margin_exposed":784.44},{"truck_unit":"1153","authority":"AMG","age_years":4,"otr_days":298,"otr_days_loaded":295,"otr_days_empty":3,"empty_pct":1.0,"margin_exposed":588.33},{"truck_unit":"1156","authority":"AMG","age_years":2,"otr_days":58,"otr_days_loaded":55,"otr_days_empty":3,"empty_pct":5.2,"margin_exposed":588.33},{"truck_unit":"3068","authority":"AAA","age_years":6,"otr_days":300,"otr_days_loaded":298,"otr_days_empty":2,"empty_pct":0.7,"margin_exposed":392.22},{"truck_unit":"4015","authority":"AMG","age_years":4,"otr_days":286,"otr_days_loaded":284,"otr_days_empty":2,"empty_pct":0.7,"margin_exposed":392.22},{"truck_unit":"4007","authority":"AMG","age_years":3,"otr_days":288,"otr_days_loaded":287,"otr_days_empty":1,"empty_pct":0.3,"margin_exposed":196.11}],"cost_per_mile":[{"truck_unit":"4001","authority":"AMG","age_years":4,"miles_run":87514.0,"total_spend":10727.73,"cost_per_mile":0.1226},{"truck_unit":"1141","authority":"AMG","age_years":6,"miles_run":84944.0,"total_spend":10358.44,"cost_per_mile":0.1219},{"truck_unit":"4019","authority":"AMG","age_years":2,"miles_run":90216.0,"total_spend":10462.24,"cost_per_mile":0.116},{"truck_unit":"3028","authority":"AAA","age_years":7,"miles_run":83712.0,"total_spend":8962.24,"cost_per_mile":0.1071},{"truck_unit":"3068","authority":"AAA","age_years":6,"miles_run":92597.0,"total_spend":9205.59,"cost_per_mile":0.0994},{"truck_unit":"1156","authority":"AMG","age_years":2,"miles_run":19339.0,"total_spend":1831.49,"cost_per_mile":0.0947},{"truck_unit":"4018","authority":"AMG","age_years":2,"miles_run":73310.0,"total_spend":6347.1,"cost_per_mile":0.0866},{"truck_unit":"3069","authority":"AAA","age_years":5,"miles_run":87802.0,"total_spend":7456.73,"cost_per_mile":0.0849},{"truck_unit":"4004","authority":"AMG","age_years":4,"miles_run":92186.0,"total_spend":7433.76,"cost_per_mile":0.0806},{"truck_unit":"4015","authority":"AMG","age_years":4,"miles_run":84239.0,"total_spend":6650.46,"cost_per_mile":0.0789},{"truck_unit":"1140","authority":"AMG","age_years":5,"miles_run":88513.0,"total_spend":6955.43,"cost_per_mile":0.0786},{"truck_unit":"3059","authority":"AAA","age_years":6,"miles_run":88354.0,"total_spend":6286.18,"cost_per_mile":0.0711},{"truck_unit":"4005","authority":"AMG","age_years":3,"miles_run":84223.0,"total_spend":5945.27,"cost_per_mile":0.0706},{"truck_unit":"4013","authority":"AAA","age_years":5,"miles_run":92275.0,"total_spend":6489.8,"cost_per_mile":0.0703},{"truck_unit":"1152","authority":"AMG","age_years":4,"miles_run":92847.0,"total_spend":6137.42,"cost_per_mile":0.0661},{"truck_unit":"4006","authority":"AMG","age_years":3,"miles_run":84151.0,"total_spend":5551.14,"cost_per_mile":0.066},{"truck_unit":"4002","authority":"AMG","age_years":4,"miles_run":85122.0,"total_spend":5500.64,"cost_per_mile":0.0646},{"truck_unit":"1155","authority":"AMG","age_years":3,"miles_run":87235.0,"total_spend":5539.7,"cost_per_mile":0.0635},{"truck_unit":"4007","authority":"AMG","age_years":3,"miles_run":84946.0,"total_spend":5000.18,"cost_per_mile":0.0589},{"truck_unit":"1150","authority":"AMG","age_years":5,"miles_run":91858.0,"total_spend":5210.18,"cost_per_mile":0.0567},{"truck_unit":"1154","authority":"AMG","age_years":3,"miles_run":75928.0,"total_spend":4279.15,"cost_per_mile":0.0564},{"truck_unit":"1153","authority":"AMG","age_years":4,"miles_run":70631.0,"total_spend":3843.92,"cost_per_mile":0.0544},{"truck_unit":"4010","authority":"AMG","age_years":3,"miles_run":82262.0,"total_spend":4147.31,"cost_per_mile":0.0504},{"truck_unit":"4014","authority":"AMG","age_years":4,"miles_run":87662.0,"total_spend":3688.98,"cost_per_mile":0.0421},{"truck_unit":"4012","authority":"AAA","age_years":5,"miles_run":89218.0,"total_spend":3624.18,"cost_per_mile":0.0406},{"truck_unit":"4017","authority":"AMG","age_years":2,"miles_run":87529.0,"total_spend":2549.29,"cost_per_mile":0.0291},{"truck_unit":"4016","authority":"AMG","age_years":3,"miles_run":73043.0,"total_spend":1716.4,"cost_per_mile":0.0235}],"tracker":[{"tracker":"ALL","trailers":24,"trailer_days":8760,"days_absent":496,"days_stale_3d":112,"days_unusable":586,"usable_pct":93.3,"blind_pct":6.7},{"tracker":"ORB","trailers":15,"trailer_days":5475,"days_absent":131,"days_stale_3d":0,"days_unusable":131,"usable_pct":97.6,"blind_pct":2.4},{"tracker":"ILOCA","trailers":8,"trailer_days":2920,"days_absent":0,"days_stale_3d":112,"days_unusable":90,"usable_pct":96.9,"blind_pct":3.1},{"tracker":"NONE","trailers":1,"trailer_days":365,"days_absent":365,"days_stale_3d":0,"days_unusable":365,"usable_pct":0.0,"blind_pct":100.0}],"flags":[{"entity":"invoice","issue":"payer contradicts operating authority","rows_affected":14},{"entity":"invoice","issue":"no unit number on the entry","rows_affected":9},{"entity":"pairing","issue":"resolved by position","rows_affected":7022},{"entity":"pairing","issue":"roster disagrees with position","rows_affected":5168},{"entity":"pairing","issue":"inferred: continuity","rows_affected":494},{"entity":"pairing","issue":"NEEDS DRIVER CONFIRMATION","rows_affected":189},{"entity":"pairing","issue":"ambiguous cluster (margin too thin)","rows_affected":135},{"entity":"pairing","issue":"inferred: elimination","rows_affected":36},{"entity":"tractor-day","issue":"yard claim rejected","rows_affected":84},{"entity":"tractor-day","issue":"no usable position","rows_affected":78},{"entity":"trailer-day","issue":"absent from both trackers","rows_affected":496},{"entity":"trailer-day","issue":"tracker frozen (reading over 14 days old)","rows_affected":90},{"entity":"trailer-day","issue":"yard claim rejected","rows_affected":27}],"repeat_repairs":[{"unit_no":"1140","component":"Trailer tyres","prior_date":"2026-04-23","repair_date":"2026-04-27","days_between":4,"prior_invoice":"RTT-004739","repeat_invoice":"RTT-004867","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":475.05,"repeat_amount":1123.92,"where_redone":"same shop"},{"unit_no":"1152","component":"Air brake valves","prior_date":"2026-06-06","repair_date":"2026-06-10","days_between":4,"prior_invoice":"RTT-005394","repeat_invoice":"RTT-005480","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":911.74,"repeat_amount":788.6,"where_redone":"same shop"},{"unit_no":"4004","component":"Air system","prior_date":"2025-12-11","repair_date":"2025-12-17","days_between":6,"prior_invoice":"RTT-002618","repeat_invoice":"RTT-002707","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":325.21,"repeat_amount":341.43,"where_redone":"same shop"},{"unit_no":"533454","component":"Transmission","prior_date":"2026-10-27","repair_date":"2026-11-02","days_between":6,"prior_invoice":"RTT-007390","repeat_invoice":"RTT-007503","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":397.14,"repeat_amount":421.28,"where_redone":"same shop"},{"unit_no":"1155","component":"Steer tyres","prior_date":"2025-12-18","repair_date":"2025-12-25","days_between":7,"prior_invoice":"CDR-002049","repeat_invoice":"VTC-002269","prior_shop":"Crossroads Diesel Repair","repeat_shop":"Volunteer Truck Care","first_amount":646.92,"repeat_amount":385.68,"where_redone":"different shop"},{"unit_no":"1152","component":"Air brake valves","prior_date":"2026-06-10","repair_date":"2026-06-18","days_between":8,"prior_invoice":"RTT-005480","repeat_invoice":"RTT-005620","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":788.6,"repeat_amount":593.15,"where_redone":"same shop"},{"unit_no":"533450","component":"Rear doors","prior_date":"2026-06-14","repair_date":"2026-06-22","days_between":8,"prior_invoice":"RTT-005538","repeat_invoice":"LSD-002423","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Lone Star Diesel Center","first_amount":782.79,"repeat_amount":285.01,"where_redone":"different shop"},{"unit_no":"4001","component":"Air system","prior_date":"2026-01-26","repair_date":"2026-02-04","days_between":9,"prior_invoice":"CDR-002104","repeat_invoice":"RTT-003456","prior_shop":"Crossroads Diesel Repair","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":985.85,"repeat_amount":298.2,"where_redone":"different shop"},{"unit_no":"533450","component":"Rear doors","prior_date":"2026-06-03","repair_date":"2026-06-14","days_between":11,"prior_invoice":"LSD-002324","repeat_invoice":"RTT-005538","prior_shop":"Lone Star Diesel Center","repeat_shop":"Ridgeline Truck & Trailer Service","first_amount":403.42,"repeat_amount":782.79,"where_redone":"different shop"},{"unit_no":"3028","component":"Electrical","prior_date":"2026-10-03","repair_date":"2026-10-17","days_between":14,"prior_invoice":"MTW-005519","repeat_invoice":"MTW-005553","prior_shop":"Midway Trailer Works","repeat_shop":"Midway Trailer Works","first_amount":734.58,"repeat_amount":484.33,"where_redone":"same shop"},{"unit_no":"533454","component":"Transmission","prior_date":"2026-11-02","repair_date":"2026-11-18","days_between":16,"prior_invoice":"RTT-007503","repeat_invoice":"VTC-002500","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Volunteer Truck Care","first_amount":421.28,"repeat_amount":400.92,"where_redone":"different shop"},{"unit_no":"4015","component":"Brake shoes & drums","prior_date":"2026-09-10","repair_date":"2026-09-28","days_between":18,"prior_invoice":"GCT-003177","repeat_invoice":"GCT-003204","prior_shop":"Gateway Commercial Tire","repeat_shop":"Gateway Commercial Tire","first_amount":756.07,"repeat_amount":563.88,"where_redone":"same shop"},{"unit_no":"3028","component":"Fuel system","prior_date":"2026-09-04","repair_date":"2026-09-23","days_between":19,"prior_invoice":"IRA-001840","repeat_invoice":"IRA-001860","prior_shop":"I-80 Roadside Assist","repeat_shop":"I-80 Roadside Assist","first_amount":2786.36,"repeat_amount":597.81,"where_redone":"same shop"},{"unit_no":"4007","component":"Suspension","prior_date":"2026-04-04","repair_date":"2026-04-24","days_between":20,"prior_invoice":"GLF-002848","repeat_invoice":"PSF-003693","prior_shop":"Great Lakes Fleet Services","repeat_shop":"Peach State Fleet Repair","first_amount":324.41,"repeat_amount":558.29,"where_redone":"different shop"},{"unit_no":"533496","component":"Roof panel","prior_date":"2026-02-14","repair_date":"2026-03-09","days_between":23,"prior_invoice":"GLF-002817","repeat_invoice":"GLF-002834","prior_shop":"Great Lakes Fleet Services","repeat_shop":"Great Lakes Fleet Services","first_amount":402.21,"repeat_amount":451.63,"where_redone":"same shop"},{"unit_no":"4001","component":"Air system","prior_date":"2026-02-04","repair_date":"2026-03-05","days_between":29,"prior_invoice":"RTT-003456","repeat_invoice":"CDR-002184","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Crossroads Diesel Repair","first_amount":298.2,"repeat_amount":262.19,"where_redone":"different shop"},{"unit_no":"4007","component":"HVAC","prior_date":"2026-06-24","repair_date":"2026-07-23","days_between":29,"prior_invoice":"RTT-005677","repeat_invoice":"LSD-002593","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Lone Star Diesel Center","first_amount":283.1,"repeat_amount":422.18,"where_redone":"different shop"},{"unit_no":"1140","component":"Fuel system","prior_date":"2026-02-25","repair_date":"2026-03-27","days_between":30,"prior_invoice":"RTT-003868","repeat_invoice":"LSD-002215","prior_shop":"Ridgeline Truck & Trailer Service","repeat_shop":"Lone Star Diesel Center","first_amount":152.9,"repeat_amount":164.69,"where_redone":"different shop"}],"validation":[{"check":"C01","entity":"truck_day","severity":"error","description":"every rostered tractor has a record on every day it was on the roster","checked":9396,"failed":0,"pass_rate":1.0},{"check":"C02","entity":"trailer_day","severity":"error","description":"every active trailer has a record on every day of the period","checked":8760,"failed":0,"pass_rate":1.0},{"check":"C03","entity":"truck_day","severity":"error","description":"one record per tractor per day","checked":9396,"failed":0,"pass_rate":1.0},{"check":"C04","entity":"trailer_day","severity":"error","description":"one record per trailer per day","checked":8760,"failed":0,"pass_rate":1.0},{"check":"C05","entity":"truck_day","severity":"error","description":"tractor status is one of Maintenance/OTR/Off/Yard","checked":9396,"failed":0,"pass_rate":1.0},{"check":"C06","entity":"trailer_day","severity":"error","description":"trailer status is a known value or explicitly untracked","checked":8760,"failed":0,"pass_rate":1.0},{"check":"C07","entity":"truck_day","severity":"error","description":"a tractor at Yard status is within 12mi of Romeoville","checked":526,"failed":0,"pass_rate":1.0},{"check":"C08","entity":"truck_day","severity":"error","description":"coordinates fall inside the continental US","checked":9318,"failed":0,"pass_rate":1.0},{"check":"C09","entity":"trailer_day","severity":"error","description":"coordinates fall inside the continental US","checked":8264,"failed":0,"pass_rate":1.0},{"check":"C10","entity":"truck_day","severity":"error","description":"tractor odometer never decreases","checked":8982,"failed":0,"pass_rate":1.0},{"check":"C11","entity":"truck_day","severity":"warning","description":"a tractor does not gain more than 900 miles in one day","checked":8982,"failed":0,"pass_rate":1.0},{"check":"C12","entity":"invoice","severity":"error","description":"invoice total equals the sum of its line items","checked":451,"failed":0,"pass_rate":1.0},{"check":"C13","entity":"invoice","severity":"error","description":"every invoice with a unit number names a fleet asset","checked":442,"failed":0,"pass_rate":1.0},{"check":"C14","entity":"invoice","severity":"error","description":"invoice is dated inside the period and carries a positive amount","checked":451,"failed":0,"pass_rate":1.0},{"check":"C15","entity":"assignment","severity":"error","description":"every pairing references a live tractor and a live trailer","checked":7556,"failed":0,"pass_rate":1.0},{"check":"C16","entity":"assignment","severity":"error","description":"a trailer is never assigned to two tractors on one day","checked":7556,"failed":0,"pass_rate":1.0}],"cleaning_rules":[{"rule":"R1","description":"ELD rows for off-roster tractors removed (3032, 1146, 1148)","affected":897},{"rule":"R1","description":"ELD rows with an unmapped status defaulted to OTR","affected":23},{"rule":"R2","description":"tractors reported 'At Yard' more than 12mi from Romeoville, reclassified OTR","affected":84},{"rule":"R4","description":"tractor-days with no usable position","affected":126},{"rule":"R5","description":"duplicate tractor-day rows collapsed","affected":48},{"rule":"R1","description":"blank driver names filled from the same tractor's other days","affected":64},{"rule":"R1","description":"tracker rows for decommissioned trailers removed (6 units)","affected":634},{"rule":"R1","description":"tracker rows for unknown trailer numbers removed","affected":0},{"rule":"R3","description":"ORB motion states resolved to an operating status using position","affected":2023},{"rule":"R2","description":"trailers reported at the yard from elsewhere, reclassified","affected":27},{"rule":"R4","description":"readings older than 14 days marked untrusted (frozen trackers)","affected":90},{"rule":"R5","description":"duplicate trailer-day rows collapsed","affected":365},{"rule":"R6","description":"trailer-days absent from both trackers, carried with a null position","affected":496},{"rule":"R7","description":"invoices with no unit number -- kept, flagged, and excluded from per-asset cost","affected":9},{"rule":"R7","description":"duplicate invoice entries removed, recovering $2,891.06 of overstated spend","affected":7},{"rule":"R7","description":"invoices whose payer contradicts the unit's operating authority -- flagged for review","affected":14},{"rule":"R7","description":"invoices where line items do not sum to the register total","affected":0}],"matcher_accuracy":[{"method":"Roster sheet only","scope":"all tractor-days","n":9396,"correct":2677,"accuracy":0.2849084716900809},{"method":"Location-based matcher","scope":"all tractor-days","n":9396,"correct":8897,"accuracy":0.946892294593444},{"method":"Location-based matcher","scope":"auto-accepted only (no human review)","n":9207,"correct":8793,"accuracy":0.9550342130987292},{"method":"  confidence = high","scope":"breakdown","n":4570,"correct":4531,"accuracy":0.9914660831509848},{"method":"  confidence = medium","scope":"breakdown","n":2824,"correct":2571,"accuracy":0.9104107648725211},{"method":"  confidence = low","scope":"breakdown","n":162,"correct":75,"accuracy":0.4629629629629629}]}</script>
+<script>
+const D = JSON.parse(document.getElementById('payload').textContent);
+const I = D.insights;
+
+/* ---------- theme ---------- */
+const btn = document.getElementById('themeBtn');
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+function isDark(){ const t=document.documentElement.getAttribute('data-theme');
+  return t==='dark' || (t!=='light' && mq.matches); }
+function syncBtn(){ btn.textContent = isDark() ? 'Light' : 'Dark'; }
+btn.addEventListener('click', ()=>{
+  document.documentElement.setAttribute('data-theme', isDark()?'light':'dark');
+  syncBtn(); drawAll();
+});
+mq.addEventListener('change', ()=>{ syncBtn(); drawAll(); });
+syncBtn();
+
+/* ---------- formatting ---------- */
+const money=(v,d=0)=>'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money3=v=>'$'+Number(v).toFixed(3);
+const pct=(v,d=1)=>Number(v).toFixed(d)+'%';
+const num=v=>Number(v).toLocaleString('en-US');
+const kmoney=v=>v>=1000?'$'+Math.round(v/1000)+'k':'$'+Math.round(v);
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* ---------- tooltip ---------- */
+const tip=document.getElementById('tip');
+function bindTip(el, html){
+  el.addEventListener('pointerenter',e=>{tip.innerHTML=html;tip.style.opacity=1;move(e);});
+  el.addEventListener('pointermove',move);
+  el.addEventListener('pointerleave',()=>{tip.style.opacity=0;});
+  function move(e){
+    const pad=14, w=tip.offsetWidth, h=tip.offsetHeight;
+    let x=e.clientX+pad, y=e.clientY+pad;
+    if(x+w>innerWidth-8) x=e.clientX-w-pad;
+    if(y+h>innerHeight-8) y=e.clientY-h-pad;
+    tip.style.left=x+'px'; tip.style.top=y+'px';
+  }
+}
+
+/* ---------- svg helpers ---------- */
+const NS='http://www.w3.org/2000/svg';
+function svgEl(tag, attrs){ const e=document.createElementNS(NS,tag);
+  for(const k in attrs) e.setAttribute(k,attrs[k]); return e; }
+
+function card(id, title, subtitle){
+  const el=document.getElementById(id);
+  el.innerHTML='';
+  const head=document.createElement('div'); head.className='cardhead';
+  const left=document.createElement('div');
+  left.innerHTML='<h3>'+title+'</h3><p class="cs">'+subtitle+'</p>';
+  const b=document.createElement('button'); b.className='tbtn'; b.type='button';
+  b.textContent='Table';
+  head.append(left,b); el.append(head);
+  const plot=document.createElement('div'); el.append(plot);
+  const tv=document.createElement('div'); tv.className='tv'; el.append(tv);
+  b.addEventListener('click',()=>{ const on=tv.classList.toggle('on');
+    plot.classList.toggle('hide',on); b.textContent=on?'Chart':'Table'; });
+  return {plot, tv};
+}
+
+function table(rows, cols){
+  const t=document.createElement('table');
+  t.innerHTML='<thead><tr>'+cols.map(c=>'<th class="'+(c.n?'n':'')+'">'+c.h+'</th>').join('')+'</tr></thead>';
+  const tb=document.createElement('tbody');
+  rows.forEach(r=>{ const tr=document.createElement('tr');
+    tr.innerHTML=cols.map(c=>'<td class="'+(c.n?'n':'')+'">'+c.f(r)+'</td>').join('');
+    tb.append(tr); });
+  t.append(tb); return t;
+}
+
+/* Horizontal bars. Data-end rounded, baseline square, 2px surface gap. */
+function hbar(mount, rows, o){
+  const n=rows.length, rowH=o.rowH||26, gap=6, padL=o.padL||130,
+        padR=o.padR||62, padT=10, padB=26,
+        W=720, H=padT+padB+n*rowH;
+  const max=Math.max(...rows.map(o.v))*1.02;
+  const w=W-padL-padR;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const x=v=>padL+(v/max)*w;
+  [0,.25,.5,.75,1].forEach(f=>{
+    svg.append(svgEl('line',{x1:x(max*f),x2:x(max*f),y1:padT,y2:H-padB,class:'gl'}));
+    const t=svgEl('text',{x:x(max*f),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.axisFmt(max*f); svg.append(t);
+  });
+  rows.forEach((r,i)=>{
+    const y=padT+i*rowH, bh=rowH-gap, val=o.v(r), bw=Math.max(x(val)-padL,2);
+    const colour=o.colour?o.colour(r):css('--s1');
+    const p=svgEl('path',{d:roundRight(padL,y,bw,bh,4),fill:colour});
+    svg.append(p);
+    const lab=svgEl('text',{x:padL-9,y:y+bh/2+4,class:'tk','text-anchor':'end'});
+    lab.textContent=o.label(r); svg.append(lab);
+    const vl=svgEl('text',{x:padL+bw+8,y:y+bh/2+4,class:'vl'});
+    vl.textContent=o.valueLabel(r); svg.append(vl);
+    const hit=svgEl('rect',{x:padL,y:y,width:W-padL-padR,height:rowH,
+      fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  if(o.ref!==undefined){
+    const rx=x(o.ref);
+    svg.append(svgEl('line',{x1:rx,x2:rx,y1:padT,y2:H-padB,
+      stroke:css('--ink2'),'stroke-width':1.2,'stroke-dasharray':'4 3'}));
+    const t=svgEl('text',{x:rx+6,y:padT+11,class:'tk'});
+    t.textContent=o.refLabel; svg.append(t);
+  }
+  mount.append(svg);
+}
+function roundRight(x,y,w,h,r){
+  r=Math.min(r,w,h/2);
+  return `M${x},${y} H${x+w-r} A${r},${r} 0 0 1 ${x+w},${y+r} V${y+h-r}`+
+         ` A${r},${r} 0 0 1 ${x+w-r},${y+h} H${x} Z`;
+}
+function roundTop(x,y,w,h,r){
+  r=Math.min(r,w/2,h);
+  return `M${x},${y+h} V${y+r} A${r},${r} 0 0 1 ${x+r},${y} H${x+w-r}`+
+         ` A${r},${r} 0 0 1 ${x+w},${y+r} V${y+h} Z`;
+}
+
+/* Stacked columns, two series. */
+function stacked(mount, rows, o){
+  const n=rows.length, W=720, H=250, padL=52, padR=10, padT=12, padB=30;
+  const w=W-padL-padR, h=H-padT-padB;
+  const max=Math.max(...rows.map(r=>o.a(r)+o.b(r)))*1.08;
+  const bw=Math.min(38, w/n-8), step=w/n;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const y=v=>padT+h-(v/max)*h;
+  for(let k=0;k<=4;k++){
+    const v=max*k/4;
+    svg.append(svgEl('line',{x1:padL,x2:W-padR,y1:y(v),y2:y(v),class:'gl'}));
+    const t=svgEl('text',{x:padL-8,y:y(v)+4,class:'tk','text-anchor':'end'});
+    t.textContent=kmoney(v); svg.append(t);
+  }
+  rows.forEach((r,i)=>{
+    const cx=padL+step*i+(step-bw)/2, A=o.a(r), B=o.b(r);
+    const hA=(A/max)*h, hB=(B/max)*h;
+    svg.append(svgEl('rect',{x:cx,y:y(A),width:bw,height:Math.max(hA,1),
+      fill:css('--s1')}));
+    svg.append(svgEl('path',{d:roundTop(cx,y(A+B),bw,Math.max(hB-2,1),4),
+      fill:css('--s2')}));
+    const t=svgEl('text',{x:cx+bw/2,y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.label(r); svg.append(t);
+    const hit=svgEl('rect',{x:padL+step*i,y:padT,width:step,height:h,fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+  const lg=document.createElement('div'); lg.className='legend';
+  lg.innerHTML=`<span><i style="background:${css('--s1')}"></i>${o.nameA}</span>`+
+               `<span><i style="background:${css('--s2')}"></i>${o.nameB}</span>`;
+  mount.append(lg);
+}
+
+/* Single-series line with crosshair. */
+function line(mount, rows, o){
+  const n=rows.length, W=720, H=210, padL=50, padR=16, padT=14, padB=30;
+  const w=W-padL-padR, h=H-padT-padB;
+  const vals=rows.map(o.v), lo=Math.min(...vals), hi=Math.max(...vals);
+  const pad=(hi-lo)*0.35||1, min=lo-pad, max=hi+pad;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const X=i=>padL+(n===1?w/2:(i/(n-1))*w);
+  const Y=v=>padT+h-((v-min)/(max-min))*h;
+  for(let k=0;k<=3;k++){
+    const v=min+(max-min)*k/3;
+    svg.append(svgEl('line',{x1:padL,x2:W-padR,y1:Y(v),y2:Y(v),class:'gl'}));
+    const t=svgEl('text',{x:padL-8,y:Y(v)+4,class:'tk','text-anchor':'end'});
+    t.textContent=o.axisFmt(v); svg.append(t);
+  }
+  const d=rows.map((r,i)=>(i?'L':'M')+X(i)+','+Y(o.v(r))).join(' ');
+  svg.append(svgEl('path',{d,fill:'none',stroke:css('--s1'),'stroke-width':2,
+    'stroke-linejoin':'round','stroke-linecap':'round'}));
+  const cross=svgEl('line',{x1:0,x2:0,y1:padT,y2:padT+h,stroke:css('--axis'),
+    'stroke-width':1,opacity:0});
+  svg.append(cross);
+  rows.forEach((r,i)=>{
+    svg.append(svgEl('circle',{cx:X(i),cy:Y(o.v(r)),r:4.2,fill:css('--s1'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    const t=svgEl('text',{x:X(i),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=o.label(r); svg.append(t);
+    const hit=svgEl('rect',{x:X(i)-w/(2*n),y:padT,width:w/n,height:h,fill:'transparent'});
+    hit.addEventListener('pointerenter',()=>{cross.setAttribute('x1',X(i));
+      cross.setAttribute('x2',X(i)); cross.setAttribute('opacity',1);});
+    hit.addEventListener('pointerleave',()=>cross.setAttribute('opacity',0));
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+}
+
+/* Dumbbell: two points per row, one hue, two shades. */
+function dumbbell(mount, rows, o){
+  const n=rows.length, rowH=38, W=720, padL=92, padR=78, padT=12, padB=28;
+  const H=padT+padB+n*rowH, w=W-padL-padR;
+  const max=Math.max(...rows.map(r=>Math.max(o.a(r),o.b(r))))*1.1;
+  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
+  const X=v=>padL+(v/max)*w;
+  [0,.25,.5,.75,1].forEach(f=>{
+    svg.append(svgEl('line',{x1:X(max*f),x2:X(max*f),y1:padT,y2:H-padB,class:'gl'}));
+    const t=svgEl('text',{x:X(max*f),y:H-padB+15,class:'tk','text-anchor':'middle'});
+    t.textContent=money(max*f); svg.append(t);
+  });
+  rows.forEach((r,i)=>{
+    const y=padT+i*rowH+rowH/2;
+    svg.append(svgEl('line',{x1:X(o.a(r)),x2:X(o.b(r)),y1:y,y2:y,
+      stroke:css('--axis'),'stroke-width':2,'stroke-linecap':'round'}));
+    svg.append(svgEl('circle',{cx:X(o.a(r)),cy:y,r:6,fill:css('--deemph'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    svg.append(svgEl('circle',{cx:X(o.b(r)),cy:y,r:6,fill:css('--s1'),
+      stroke:css('--surface'),'stroke-width':1.6}));
+    const lab=svgEl('text',{x:padL-10,y:y+4,class:'tk','text-anchor':'end'});
+    lab.textContent=o.label(r); svg.append(lab);
+    const vl=svgEl('text',{x:X(o.b(r))+12,y:y+4,class:'vl'});
+    vl.textContent=o.valueLabel(r); svg.append(vl);
+    const hit=svgEl('rect',{x:padL,y:padT+i*rowH,width:w,height:rowH,fill:'transparent'});
+    bindTip(hit,o.tip(r)); svg.append(hit);
+  });
+  mount.append(svg);
+  const lg=document.createElement('div'); lg.className='legend';
+  lg.innerHTML=`<span><i style="background:${css('--deemph')}"></i>${o.nameA}</span>`+
+               `<span><i style="background:${css('--s1')}"></i>${o.nameB}</span>`;
+  mount.append(lg);
+}
+</script>
+<script>
+/* Render every section. Each one states its finding in the card title, so the
+   page reads as an argument rather than a wall of charts. */
+function drawAll(){
+  const v = I.vendor_concentration, s = I.spend, p = I.price_position,
+        mm = I.maintenance_mix, u = I.utilisation, ic = I.idle_capacity,
+        m = I.matching, ca = I.cost_per_asset, rr = I.repeat_repairs,
+        dt = I.downtime, tr = I.tracker_reliability, op = I.opportunity,
+        sc = I.scope;
+
+  document.getElementById('subtitle').textContent =
+    `Twelve months of a ${sc.assets}-asset mixed fleet — ${sc.tractors} tractors, `+
+    `${sc.trailers} trailers — rebuilt from four source systems into one `+
+    `warehouse, then asked what it was costing.`;
+
+  document.getElementById('scope').innerHTML =
+    `<b>Read the cost figures this way.</b> They are shop maintenance and repair `+
+    `invoices only: ${num(s.invoices)} invoices, ${num(s.line_items)} line items, `+
+    `${money(s.total)} over ${sc.period_start} to ${sc.period_end}. Fuel, tolls, `+
+    `driver pay, insurance, tractor lease and warranty-covered work never enter `+
+    `this workflow and are not in the data. Margin figures rest on stated `+
+    `assumptions and are an order of magnitude, not a measured loss. `+
+    `The dataset is synthetic, generated to mirror a real operation's structure `+
+    `and failure modes.`;
+
+  /* ---------- KPI row ---------- */
+  document.getElementById('kpis').innerHTML = [
+    [money(s.total), 'Maintenance spend', `${num(s.invoices)} invoices across ${v.vendors} vendors`],
+    [pct(v.top_shop_pct,0), 'Concentrated in one shop', `top three vendors take ${pct(v.top3_pct,0)}`],
+    [pct(mm.unplanned_pct,0), 'Of spend is unplanned', `reactive work, not scheduled`],
+    [money(op.recoverable_total), 'Directly recoverable', `${pct(op.recoverable_pct_of_spend)} of spend, three findings`],
+  ].map(([val,lab,note])=>
+    `<div class="kpi"><div class="v">${val}</div><div class="l">${lab}</div>`+
+    `<div class="n">${note}</div></div>`).join('');
+
+  /* ---------- vendors ---------- */
+  let c = card('c-vendor',
+    `One shop takes ${pct(v.top_shop_pct,0)} of maintenance spend`,
+    `${money(s.total)} across ${v.vendors} vendors. The top three take `+
+    `${pct(v.top3_pct,0)} between them — there is no price benchmark and no `+
+    `fallback if the primary shop loses capacity.`);
+  const vend=[...D.vendors].sort((a,b)=>b.total_spend-a.total_spend);
+  hbar(c.plot, vend, {
+    v:r=>r.total_spend, label:r=>r.shop_name,
+    colour:r=>r.shop_kind==='primary'?css('--s1'):css('--deemph'),
+    valueLabel:r=>pct(r.pct_of_spend), axisFmt:kmoney, padL:188, rowH:25,
+    tip:r=>`<b>${r.shop_name}</b>${r.location} · ${r.shop_kind}<br>`+
+      `${money(r.total_spend)} over ${num(r.invoices)} invoices<br>`+
+      `average ${money(r.avg_invoice)} · ${pct(r.pct_of_spend)} of spend`});
+  c.tv.append(table(vend,[
+    {h:'Shop',f:r=>r.shop_name},{h:'Location',f:r=>r.location},
+    {h:'Type',f:r=>r.shop_kind},
+    {h:'Invoices',n:1,f:r=>num(r.invoices)},
+    {h:'Spend',n:1,f:r=>money(r.total_spend)},
+    {h:'Avg',n:1,f:r=>money(r.avg_invoice)},
+    {h:'Share',n:1,f:r=>pct(r.pct_of_spend)},
+    {h:'Cumulative',n:1,f:r=>pct(r.cumulative_pct)}]));
+
+  /* ---------- like for like ---------- */
+  c = card('c-lfl',
+    `Like for like, the primary shop is the dearest option`,
+    `Its overall average invoice is the lowest of any vendor — but that is a mix `+
+    `effect, because it does most of the small routine work. Within the same `+
+    `work category it is dearer every time: about `+
+    `${money(p.annual_overspend_estimate)} a year, `+
+    `${pct(p.overspend_pct_of_total_spend)} of total spend, at parity pricing.`);
+  const lfl=[...D.price_like_for_like].sort((a,b)=>b.pct_vs_other-a.pct_vs_other);
+  dumbbell(c.plot, lfl, {
+    a:r=>r.avg_other, b:r=>r.avg_primary, label:r=>r.category,
+    valueLabel:r=>'+'+pct(r.pct_vs_other,0), nameA:'Other shops', nameB:'Primary shop',
+    tip:r=>`<b>${r.category}</b>primary ${money(r.avg_primary)} `+
+      `(${num(r.n_primary)} invoices)<br>others ${money(r.avg_other)} `+
+      `(${num(r.n_other)} invoices)<br>difference ${money(r.diff)} `+
+      `· +${pct(r.pct_vs_other)}`});
+  c.tv.append(table(lfl,[
+    {h:'Category',f:r=>r.category},
+    {h:'At primary',n:1,f:r=>num(r.n_primary)},
+    {h:'Elsewhere',n:1,f:r=>num(r.n_other)},
+    {h:'Avg primary',n:1,f:r=>money(r.avg_primary)},
+    {h:'Avg other',n:1,f:r=>money(r.avg_other)},
+    {h:'Difference',n:1,f:r=>money(r.diff)},
+    {h:'vs other',n:1,f:r=>'+'+pct(r.pct_vs_other)}]));
+
+  /* ---------- planned vs unplanned ---------- */
+  c = card('c-monthly',
+    `${pct(mm.unplanned_pct,0)} of maintenance spend is unplanned`,
+    `Planned ${money(mm.planned_spend)} against unplanned `+
+    `${money(mm.unplanned_spend)}, of which ${money(mm.roadside_spend)} `+
+    `(${pct(mm.roadside_pct)}) was bought at roadside rates. PM adherence itself `+
+    `is sound — ${pct(mm.pm_compliance_pct)} of measured intervals on target — so `+
+    `the reactive share is a mix problem, not a discipline problem.`);
+  stacked(c.plot, D.monthly_spend, {
+    a:r=>r.planned, b:r=>r.unplanned, label:r=>r.year_month.slice(2),
+    nameA:'Planned — PM and inspection',
+    nameB:'Unplanned — repair, tyres, roadside',
+    tip:r=>`<b>${r.year_month}</b>planned ${money(r.planned)}<br>`+
+      `unplanned ${money(r.unplanned)}<br>roadside ${money(r.roadside)}<br>`+
+      `total ${money(r.total)} · ${pct(r.unplanned_pct)} unplanned`});
+  c.tv.append(table(D.monthly_spend,[
+    {h:'Month',f:r=>r.year_month},
+    {h:'Invoices',n:1,f:r=>num(r.invoices)},
+    {h:'Planned',n:1,f:r=>money(r.planned)},
+    {h:'Unplanned',n:1,f:r=>money(r.unplanned)},
+    {h:'Roadside',n:1,f:r=>money(r.roadside)},
+    {h:'Total',n:1,f:r=>money(r.total)},
+    {h:'Unplanned %',n:1,f:r=>pct(r.unplanned_pct)}]));
+
+  /* ---------- utilisation ---------- */
+  c = card('c-util',
+    `The fleet ran ${pct(u.otr_pct)} of available tractor-days`,
+    `${num(u.tractor_days)} tractor-days and ${num(u.miles)} miles over the year. `+
+    `${pct(u.downtime_pct)} of days were spent in a shop — `+
+    `${num(dt.shop_days)} tractor-days, about ${money(dt.margin_forgone)} of `+
+    `margin at the fleet's own contribution per mile.`);
+  line(c.plot, D.utilisation, {
+    v:r=>r.utilisation_pct, label:r=>r.year_month.slice(2),
+    axisFmt:x=>pct(x,0),
+    tip:r=>`<b>${r.year_month}</b>${pct(r.utilisation_pct)} running<br>`+
+      `${num(r.otr)} OTR · ${num(r.yard)} yard · ${num(r.maintenance)} shop `+
+      `· ${num(r.off_duty)} off<br>${num(r.miles_run)} miles`});
+  c.tv.append(table(D.utilisation,[
+    {h:'Month',f:r=>r.year_month},
+    {h:'Tractor-days',n:1,f:r=>num(r.tractor_days)},
+    {h:'OTR',n:1,f:r=>num(r.otr)},{h:'Yard',n:1,f:r=>num(r.yard)},
+    {h:'Shop',n:1,f:r=>num(r.maintenance)},{h:'Off',n:1,f:r=>num(r.off_duty)},
+    {h:'Utilisation',n:1,f:r=>pct(r.utilisation_pct)},
+    {h:'Miles',n:1,f:r=>num(r.miles_run)}]));
+
+  /* ---------- idle trailers ---------- */
+  c = card('c-idle',
+    `Trailers idle ${pct(ic.trailer_idle_pct,0)} of the year`,
+    `${num(ic.trailer_idle_days)} idle trailer-days — about `+
+    `${money(ic.trailer_holding_cost_idle)} of holding cost on capacity that `+
+    `earned nothing. Unit ${ic.worst_trailer} sat still `+
+    `${pct(ic.worst_trailer_idle_pct,0)} of its days. Share is of days with a `+
+    `known status: ${ic.trailers_unmeasurable} trailer has no working tracker, `+
+    `so its idle share is unknown rather than zero, and it is left out.`);
+  const idle=D.trailer_idle.filter(r=>r.idle_pct!==null)
+                           .sort((a,b)=>b.idle_pct-a.idle_pct);
+  hbar(c.plot, idle, {
+    v:r=>r.idle_pct, label:r=>r.trailer_unit, valueLabel:r=>pct(r.idle_pct,0),
+    axisFmt:x=>pct(x,0), padL:66, padR:52, rowH:21,
+    ref:ic.trailer_idle_pct, refLabel:'fleet average',
+    tip:r=>`<b>Trailer ${r.trailer_unit}</b>${r.authority} · tracker ${r.tracker} `+
+      `· ${r.age_years}yr<br>${num(r.idle_days)} idle of ${num(r.days)} days `+
+      `(${pct(r.idle_pct)})<br>holding cost ${money(r.idle_holding_cost)}`});
+  c.tv.append(table(D.trailer_idle,[
+    {h:'Trailer',f:r=>r.trailer_unit},{h:'Tracker',f:r=>r.tracker},
+    {h:'Days',n:1,f:r=>num(r.days)},
+    {h:'Measured',n:1,f:r=>num(r.measured_days)},
+    {h:'OTR',n:1,f:r=>num(r.otr_days)},
+    {h:'Idle',n:1,f:r=>num(r.idle_days)},
+    {h:'Idle %',n:1,f:r=>r.idle_pct===null?'not measurable':pct(r.idle_pct)},
+    {h:'Holding',n:1,f:r=>money(r.idle_holding_cost)}]));
+
+  /* ---------- empty tractors ---------- */
+  c = card('c-empty',
+    `${num(ic.empty_otr_days)} running days with nothing behind`,
+    `${pct(ic.empty_otr_pct)} of running tractor-days had no company trailer `+
+    `attached — about ${money(ic.empty_margin_forgone)} of margin exposed. `+
+    `Power-only tractors are excluded: they are meant to run that way.`);
+  const emp=[...D.empty_tractors].sort((a,b)=>b.otr_days_empty-a.otr_days_empty);
+  hbar(c.plot, emp, {
+    v:r=>r.otr_days_empty, label:r=>r.truck_unit,
+    valueLabel:r=>num(r.otr_days_empty), axisFmt:x=>num(Math.round(x)),
+    padL:66, padR:52, rowH:21,
+    tip:r=>`<b>Tractor ${r.truck_unit}</b>${r.authority} · ${r.age_years}yr<br>`+
+      `${num(r.otr_days_empty)} empty of ${num(r.otr_days)} running days `+
+      `(${pct(r.empty_pct)})<br>margin exposed ${money(r.margin_exposed)}`});
+  c.tv.append(table(emp,[
+    {h:'Tractor',f:r=>r.truck_unit},{h:'Authority',f:r=>r.authority},
+    {h:'OTR days',n:1,f:r=>num(r.otr_days)},
+    {h:'Empty',n:1,f:r=>num(r.otr_days_empty)},
+    {h:'Empty %',n:1,f:r=>pct(r.empty_pct)},
+    {h:'Margin',n:1,f:r=>money(r.margin_exposed)}]));
+
+  /* ---------- cost per mile ---------- */
+  c = card('c-cpm',
+    `Maintenance cost per mile varies ${ca.spread_multiple}× across the tractors`,
+    `Fleet average ${money3(ca.fleet_cost_per_mile)} per tractor-mile over `+
+    `${num(ca.total_miles)} miles. Five units — `+
+    `${ca.top5_units.join(', ')} — carry ${pct(ca.top5_share_pct,0)} of tractor `+
+    `maintenance spend between them.`);
+  const cpm=[...D.cost_per_mile].sort((a,b)=>b.cost_per_mile-a.cost_per_mile);
+  const top5=new Set(ca.top5_units);
+  hbar(c.plot, cpm, {
+    v:r=>r.cost_per_mile, label:r=>r.truck_unit,
+    colour:r=>top5.has(String(r.truck_unit))?css('--s1'):css('--deemph'),
+    valueLabel:r=>money3(r.cost_per_mile), axisFmt:x=>'$'+x.toFixed(2),
+    padL:66, padR:72, rowH:21,
+    ref:ca.fleet_cost_per_mile, refLabel:'fleet average',
+    tip:r=>`<b>Tractor ${r.truck_unit}</b>${r.authority} · ${r.age_years}yr<br>`+
+      `${money(r.total_spend)} over ${num(r.miles_run)} miles<br>`+
+      `${money3(r.cost_per_mile)} per mile`});
+  c.tv.append(table(cpm,[
+    {h:'Tractor',f:r=>r.truck_unit},{h:'Authority',f:r=>r.authority},
+    {h:'Age',n:1,f:r=>r.age_years},
+    {h:'Miles',n:1,f:r=>num(r.miles_run)},
+    {h:'Spend',n:1,f:r=>money(r.total_spend)},
+    {h:'$ / mile',n:1,f:r=>money3(r.cost_per_mile)}]));
+
+  /* ---------- matcher ---------- */
+  c = card('c-match',
+    `Inferring the pairings beat the roster sheet ${m.improvement_multiple}×`,
+    `Nothing in the source systems says which trailer a tractor is pulling. `+
+    `The roster sheet claims to and is right ${pct(m.roster_accuracy)} of the `+
+    `time; matching tractors to trailers on position is right `+
+    `${pct(m.engine_accuracy)}, scored against held-back ground truth. `+
+    `${pct(m.high_confidence_accuracy)} on the pairings it calls high `+
+    `confidence, and it asks a human about ${pct(m.needs_confirmation_pct)} `+
+    `rather than guessing.`);
+  const acc=[
+    {k:'Roster sheet alone', v:m.roster_accuracy, e:false},
+    {k:'Matcher — all pairings', v:m.engine_accuracy, e:true},
+    {k:'Matcher — auto-accepted', v:m.auto_accepted_accuracy, e:true},
+    {k:'Matcher — high confidence', v:m.high_confidence_accuracy, e:true}];
+  hbar(c.plot, acc, {
+    v:r=>r.v, label:r=>r.k, valueLabel:r=>pct(r.v),
+    colour:r=>r.e?css('--s1'):css('--deemph'),
+    axisFmt:x=>pct(x,0), padL:188, rowH:28,
+    tip:r=>`<b>${r.k}</b>${pct(r.v)} of ${num(m.pairings)} tractor-days correct`});
+  c.tv.append(table(D.matcher_accuracy,[
+    {h:'Method',f:r=>r.method},{h:'Scope',f:r=>r.scope},
+    {h:'Days',n:1,f:r=>num(r.n)},{h:'Correct',n:1,f:r=>num(r.correct)},
+    {h:'Accuracy',n:1,f:r=>pct(r.accuracy*100)}]));
+
+  /* ---------- validation ---------- */
+  c = card('c-checks',
+    `${I.pipeline.validation_checks} checks, all passing`,
+    `Each one is a statement that can fail, run against the cleaned data. `+
+    `On the raw feeds, five of them failed.`);
+  c.plot.append(table(D.validation,[
+    {h:'',f:r=>`<span class="pill ${r.failed>0?'no':'ok'}">${r.check}</span>`},
+    {h:'Check',f:r=>r.description},
+    {h:'Rows',n:1,f:r=>num(r.checked)},
+    {h:'Failed',n:1,f:r=>num(r.failed)}]));
+  c.tv.append(table(D.validation,[
+    {h:'ID',f:r=>r.check},{h:'Entity',f:r=>r.entity},
+    {h:'Severity',f:r=>r.severity},{h:'Check',f:r=>r.description},
+    {h:'Rows',n:1,f:r=>num(r.checked)},{h:'Failed',n:1,f:r=>num(r.failed)}]));
+
+  /* ---------- cleaning ---------- */
+  c = card('c-rules',
+    `${num(I.pipeline.rows_corrected)} rows corrected on the way in`,
+    `Seven rules, each recording what it changed on the row it changed, so any `+
+    `figure traces back to the rule that touched it.`);
+  const rules=[...D.cleaning_rules].filter(r=>r.affected>0)
+    .sort((a,b)=>b.affected-a.affected);
+  c.plot.append(table(rules,[
+    {h:'Rule',f:r=>`<span class="pill">${r.rule}</span>`},
+    {h:'What it did',f:r=>r.description},
+    {h:'Rows',n:1,f:r=>num(r.affected)}]));
+  c.tv.append(table(D.cleaning_rules,[
+    {h:'Rule',f:r=>r.rule},{h:'Description',f:r=>r.description},
+    {h:'Rows',n:1,f:r=>num(r.affected)}]));
+
+  /* ---------- footer ---------- */
+  document.getElementById('footer').innerHTML =
+    `<p><b>Findings, split by what they actually are.</b> Directly recoverable: `+
+    `${money(op.recoverable.shop_price_renegotiation)} on like-for-like shop `+
+    `pricing, ${money(op.recoverable.warranty_recovery)} of comeback repairs `+
+    `inside warranty (${num(rr.cases)} cases, ${num(rr.same_shop)} at the shop `+
+    `that did the original work), and ${money(op.recoverable.duplicate_invoices)} `+
+    `of duplicate invoices the pipeline removed — ${money(op.recoverable_total)} `+
+    `in all. Separately, between ${money(op.margin_exposure_range[0])} and `+
+    `${money(op.margin_exposure_range[1])} of margin is exposed through downtime, `+
+    `empty running and idle trailers; those three overlap, so they are a range `+
+    `rather than a total.</p>`+
+    `<p><b>Data quality.</b> ${pct(tr.blind_pct)} of trailer-days had no usable `+
+    `position: ${num(tr.absent_days)} absent from both tracker feeds and `+
+    `${num(tr.stale_days)} stale by more than three days. One trailer has no `+
+    `working tracker at all and is invisible every day of the year.</p>`+
+    `<p>Built with Python, SQL, Excel and Power BI. Full method, source code and `+
+    `the synthetic data generator: `+
+    `<a href="https://github.com/menna-shafik/fleetops-analytics">github.com/menna-shafik/fleetops-analytics</a>.</p>`;
+}
+drawAll();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+key,value,unit,note,source
+revenue_per_mile,2.05,USD/mi,Average dry-van linehaul revenue including fuel surcharge,Fleet's own 2026 rate assumption
+variable_cost_per_mile,1.38,USD/mi,"Fuel, driver pay, tolls, tyres and maintenance per mile",Fleet's own 2026 cost assumption
+contribution_per_mile,0.67,USD/mi,revenue_per_mile less variable_cost_per_mile,Derived
+pm_interval_miles,25000.0,mi,Target interval between PM services,OEM maintenance schedule
+pm_interval_tolerance,0.1,fraction,Interval overrun treated as still compliant,Fleet policy
+trailer_daily_holding_cost,11.5,USD/day,"Lease, insurance, registration and yard cost per trailer per day",Fleet's own trailer cost assumption
+warranty_recovery_rate,0.6,fraction,Share of a comeback repair typically recoverable from the shop under a parts-and-labour warranty,Conservative estimate

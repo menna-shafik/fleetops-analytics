@@ -1,0 +1,7 @@
+method,scope,n,correct,accuracy
+Roster sheet only,all tractor-days,9396,2677,0.2849084716900809
+Location-based matcher,all tractor-days,9396,8897,0.946892294593444
+Location-based matcher,auto-accepted only (no human review),9207,8793,0.9550342130987293
+  confidence = high,breakdown,4570,4531,0.9914660831509847
+  confidence = medium,breakdown,2824,2571,0.9104107648725213
+  confidence = low,breakdown,162,75,0.46296296296296297

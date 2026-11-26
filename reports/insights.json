@@ -1,0 +1,196 @@
+{
+  "scope": {
+    "period_start": "2025-12-01",
+    "period_end": "2026-11-30",
+    "tractors": 27,
+    "trailers": 24,
+    "assets": 51,
+    "warehouse_rows": 29706,
+    "sources": 4,
+    "source_files": 45
+  },
+  "spend": {
+    "total": 197210.19,
+    "invoices": 451,
+    "line_items": 2154,
+    "avg_invoice": 437.27
+  },
+  "vendor_concentration": {
+    "top_shop": "Ridgeline Truck & Trailer Service",
+    "top_shop_city": "Romeoville, IL",
+    "top_shop_pct": 52.8,
+    "top_shop_spend": 104150.9,
+    "top_shop_invoices": 259,
+    "top3_pct": 69.6,
+    "vendors": 12,
+    "avg_invoice_primary": 402.13,
+    "avg_invoice_others": 561.0
+  },
+  "price_position": {
+    "categories_compared": 4,
+    "categories_more_expensive": 4,
+    "worst_category": "Brakes",
+    "worst_category_premium_pct": 21.9,
+    "weighted_premium_pct": 10.5,
+    "annual_overspend_estimate": 10140.79,
+    "overspend_pct_of_total_spend": 5.1,
+    "by_category": [
+      {
+        "category": "Brakes",
+        "primary": 812.77,
+        "other": 666.57,
+        "pct": 21.9
+      },
+      {
+        "category": "Tires",
+        "primary": 634.13,
+        "other": 523.38,
+        "pct": 21.2
+      },
+      {
+        "category": "Repair",
+        "primary": 467.53,
+        "other": 430.81,
+        "pct": 8.5
+      },
+      {
+        "category": "PM check",
+        "primary": 297.38,
+        "other": 276.77,
+        "pct": 7.4
+      }
+    ]
+  },
+  "cost_per_asset": {
+    "fleet_cost_per_mile": 0.0722,
+    "fleet_cost_per_mile_basis": "tractor invoices / tractor miles",
+    "all_asset_cost_per_mile": 0.088,
+    "all_asset_cost_per_mile_basis": "all maintenance invoices (tractors + trailers) / tractor miles",
+    "worst_unit": "4001",
+    "worst_cost_per_mile": 0.1226,
+    "best_cost_per_mile": 0.0235,
+    "spread_multiple": 5.2,
+    "top5_units": [
+      "4001",
+      "4019",
+      "1141",
+      "3068",
+      "3028"
+    ],
+    "top5_share_pct": 30.7,
+    "total_miles": 2241656
+  },
+  "repeat_repairs": {
+    "cases": 18,
+    "value": 8925.98,
+    "same_shop": 9,
+    "median_days_between": 12,
+    "recoverable_estimate": 5355.59,
+    "recovery_rate_assumed": 0.6
+  },
+  "utilisation": {
+    "otr_pct": 81.5,
+    "downtime_pct": 2.9,
+    "off_pct": 10.0,
+    "yard_pct": 5.6,
+    "tractor_days": 9396,
+    "miles": 2241656,
+    "miles_per_otr_day": 292.7,
+    "best_month": "2026-06",
+    "worst_month": "2026-05",
+    "best_month_pct": 86.2,
+    "worst_month_pct": 78.3
+  },
+  "idle_capacity": {
+    "trailer_idle_days": 2427,
+    "trailer_idle_pct": 29.4,
+    "trailer_idle_basis": "idle days / days with a known status",
+    "trailers_unmeasurable": 1,
+    "unmeasurable_units": [
+      "530084"
+    ],
+    "trailer_holding_cost_idle": 27910.5,
+    "worst_trailer": "533448",
+    "worst_trailer_idle_pct": 63.8,
+    "empty_otr_days": 216,
+    "empty_otr_pct": 3.3,
+    "margin_per_otr_day": 196.11,
+    "empty_margin_forgone": 42359.56,
+    "worst_empty_tractor": "4019",
+    "worst_empty_tractor_days": 30
+  },
+  "maintenance_mix": {
+    "pm_intervals_measured": 64,
+    "pm_intervals_overdue": 2,
+    "pm_compliance_pct": 96.9,
+    "planned_spend": 38250.05,
+    "unplanned_spend": 158960.14,
+    "unplanned_pct": 80.6,
+    "roadside_spend": 17530.08,
+    "roadside_pct": 8.9,
+    "worst_month": "2026-02",
+    "worst_month_pct": 88.2
+  },
+  "tracker_reliability": {
+    "blind_pct": 6.7,
+    "blind_days": 586,
+    "absent_days": 496,
+    "stale_days": 112,
+    "worst_vendor": "ILOCA",
+    "worst_vendor_blind_pct": 3.1,
+    "trailers_without_any_tracker": 1,
+    "by_vendor": {
+      "ALL": 93.3,
+      "ORB": 97.6,
+      "ILOCA": 96.9,
+      "NONE": 0.0
+    }
+  },
+  "downtime": {
+    "shop_days": 276,
+    "invoice_spend": 161900.95,
+    "margin_forgone": 54126.08,
+    "total_cost": 216027.03,
+    "worst_unit": "4001",
+    "worst_unit_cost": 15238.24
+  },
+  "pipeline": {
+    "cleaning_rules": 7,
+    "rows_corrected": 4907,
+    "validation_checks": 16,
+    "checks_failing": 0,
+    "duplicate_spend_recovered": 2891.06
+  },
+  "matching": {
+    "roster_accuracy": 28.49,
+    "engine_accuracy": 94.69,
+    "auto_accepted_accuracy": 95.5,
+    "high_confidence_accuracy": 99.15,
+    "improvement_multiple": 3.3,
+    "pairings": 9396,
+    "resolved_by_position": 7022,
+    "roster_disagreed": 5168,
+    "roster_disagreed_pct": 73.6,
+    "needs_confirmation": 189,
+    "needs_confirmation_pct": 2.0
+  },
+  "opportunity": {
+    "recoverable": {
+      "shop_price_renegotiation": 10140.79,
+      "warranty_recovery": 5355.59,
+      "duplicate_invoices": 2891.06
+    },
+    "recoverable_total": 18387.44,
+    "recoverable_pct_of_spend": 9.3,
+    "margin_exposure": {
+      "empty_tractor_margin": 42359.56,
+      "idle_trailer_holding": 27910.5,
+      "downtime_margin": 54126.08
+    },
+    "margin_exposure_note": "components overlap; not additive",
+    "margin_exposure_range": [
+      54126.08,
+      124396.14
+    ]
+  }
+}

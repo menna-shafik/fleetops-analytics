@@ -1,0 +1,13 @@
+shop_key,shop_name,shop_city,shop_state,shop_kind
+1,Crossroads Diesel Repair,Joliet,IL,regional
+2,Gateway Commercial Tire,St. Louis,MO,regional
+3,Great Lakes Fleet Services,Toledo,OH,regional
+4,I-80 Roadside Assist,Des Moines,IA,roadside
+5,Lone Star Diesel Center,Dallas,TX,regional
+6,Midway Trailer Works,Chicago,IL,regional
+7,Peach State Fleet Repair,Atlanta,GA,regional
+8,Ridgeline Truck & Trailer Service,Romeoville,IL,primary
+9,Summit Freightliner of Indy,Indianapolis,IN,dealer
+10,Sunbelt Kenworth Service,Phoenix,AZ,dealer
+11,Twin Ports Mobile Repair,Minneapolis,MN,roadside
+12,Volunteer Truck Care,Nashville,TN,regional

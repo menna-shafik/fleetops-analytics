@@ -1,0 +1,19 @@
+unit_no,component,prior_date,repair_date,days_between,prior_invoice,repeat_invoice,prior_shop,repeat_shop,first_amount,repeat_amount,where_redone
+1140,Trailer tyres,2026-04-23,2026-04-27,4,RTT-004739,RTT-004867,Ridgeline Truck & Trailer Service,Ridgeline Truck & Trailer Service,475.05,1123.92,same shop
+1152,Air brake valves,2026-06-06,2026-06-10,4,RTT-005394,RTT-005480,Ridgeline Truck & Trailer Service,Ridgeline Truck & Trailer Service,911.74,788.6,same shop
+4004,Air system,2025-12-11,2025-12-17,6,RTT-002618,RTT-002707,Ridgeline Truck & Trailer Service,Ridgeline Truck & Trailer Service,325.21,341.43,same shop
+533454,Transmission,2026-10-27,2026-11-02,6,RTT-007390,RTT-007503,Ridgeline Truck & Trailer Service,Ridgeline Truck & Trailer Service,397.14,421.28,same shop
+1155,Steer tyres,2025-12-18,2025-12-25,7,CDR-002049,VTC-002269,Crossroads Diesel Repair,Volunteer Truck Care,646.92,385.68,different shop
+1152,Air brake valves,2026-06-10,2026-06-18,8,RTT-005480,RTT-005620,Ridgeline Truck & Trailer Service,Ridgeline Truck & Trailer Service,788.6,593.15,same shop
+533450,Rear doors,2026-06-14,2026-06-22,8,RTT-005538,LSD-002423,Ridgeline Truck & Trailer Service,Lone Star Diesel Center,782.79,285.01,different shop
+4001,Air system,2026-01-26,2026-02-04,9,CDR-002104,RTT-003456,Crossroads Diesel Repair,Ridgeline Truck & Trailer Service,985.85,298.2,different shop
+533450,Rear doors,2026-06-03,2026-06-14,11,LSD-002324,RTT-005538,Lone Star Diesel Center,Ridgeline Truck & Trailer Service,403.42,782.79,different shop
+3028,Electrical,2026-10-03,2026-10-17,14,MTW-005519,MTW-005553,Midway Trailer Works,Midway Trailer Works,734.58,484.33,same shop
+533454,Transmission,2026-11-02,2026-11-18,16,RTT-007503,VTC-002500,Ridgeline Truck & Trailer Service,Volunteer Truck Care,421.28,400.92,different shop
+4015,Brake shoes & drums,2026-09-10,2026-09-28,18,GCT-003177,GCT-003204,Gateway Commercial Tire,Gateway Commercial Tire,756.07,563.88,same shop
+3028,Fuel system,2026-09-04,2026-09-23,19,IRA-001840,IRA-001860,I-80 Roadside Assist,I-80 Roadside Assist,2786.36,597.81,same shop
+4007,Suspension,2026-04-04,2026-04-24,20,GLF-002848,PSF-003693,Great Lakes Fleet Services,Peach State Fleet Repair,324.41,558.29,different shop
+533496,Roof panel,2026-02-14,2026-03-09,23,GLF-002817,GLF-002834,Great Lakes Fleet Services,Great Lakes Fleet Services,402.21,451.63,same shop
+4001,Air system,2026-02-04,2026-03-05,29,RTT-003456,CDR-002184,Ridgeline Truck & Trailer Service,Crossroads Diesel Repair,298.2,262.19,different shop
+4007,HVAC,2026-06-24,2026-07-23,29,RTT-005677,LSD-002593,Ridgeline Truck & Trailer Service,Lone Star Diesel Center,283.1,422.18,different shop
+1140,Fuel system,2026-02-25,2026-03-27,30,RTT-003868,LSD-002215,Ridgeline Truck & Trailer Service,Lone Star Diesel Center,152.9,164.69,different shop

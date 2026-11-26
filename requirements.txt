@@ -1,0 +1,10 @@
+# Pinned to major versions; the pipeline is seeded and reproduces identically
+# on any of these.
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10          # linear_sum_assignment, for the matching engine
+openpyxl>=3.1        # Excel dashboard and the roster sheet
+matplotlib>=3.7      # report charts
+reportlab>=4.0       # sample invoice PDFs
+pypdf>=4.0           # reading them back
+pytest>=7.0          # test suite

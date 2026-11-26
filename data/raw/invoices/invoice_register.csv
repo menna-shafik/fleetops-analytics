@@ -1,0 +1,459 @@
+Invoice #,Date,Unit #,Asset Type,Shop,Shop Address,Classification,Component,Description,Odometer,Total Paid,Payer
+MTW-005191,2025-12-01,533496,trailer,Midway Trailer Works,"615 W 41st St, Chicago, IL",Tires,Trailer tyres,Trailer tyres - tires,,336.16,AMG
+RTT-002471,2025-12-01,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,453.45,AAA
+RTT-002487,2025-12-03,4014,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,432403.0,311.55,AMG
+RTT-002501,2025-12-04,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,330728.0,262.16,AMG
+VTC-002244,2025-12-05,1150,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Air system,Air system - service,,195.86,AMG
+RTT-002532,2025-12-06,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,252.42,AAA
+RTT-002561,2025-12-08,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Lighting,Lighting - service,,240.31,AMG
+GLF-002598,2025-12-09,4016,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Cooling system,Cooling system - service,,200.91,AMG
+RTT-002568,2025-12-11,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,183.53,AAA
+RTT-002605,2025-12-11,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,307.72,AMG
+RTT-002618,2025-12-11,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,325.21,AAA
+SFO-002051,2025-12-11,3068,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,715931.0,329.06,AAA
+SFO-002070,2025-12-11,4005,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Steer tyres,Steer tyres - tires,,558.29,AMG
+IRA-001721,2025-12-12,4015,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Tow & recovery,Tow & recovery - roadside,,2327.2,AMG
+SFO-002101,2025-12-12,,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,183524.0,351.25,AMG
+RTT-002630,2025-12-13,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,946.66,AAA
+RTT-002637,2025-12-14,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,155.08,AMG
+RTT-002673,2025-12-15,530084,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,105.34,AMG
+GLF-002626,2025-12-17,4007,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Cooling system,Cooling system - service,,256.38,AMG
+RTT-002707,2025-12-17,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,341.43,AMG
+CDR-002049,2025-12-18,1155,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Steer tyres,Steer tyres - tires,,646.92,AMG
+GCT-002774,2025-12-18,4005,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Lighting,Lighting - service,,156.0,AMG
+SFO-002129,2025-12-19,,trailer,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Trailer tyres,Trailer tyres - tires,,437.87,AMG
+GLF-002667,2025-12-20,4001,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Air system,Air system - repair,,1190.41,AMG
+RTT-002710,2025-12-20,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,662070.0,267.96,AMG
+RTT-002729,2025-12-20,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,943.05,AAA
+SFO-002152,2025-12-22,1155,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Drive tyres,Drive tyres - tires,,497.61,AMG
+GCT-002797,2025-12-23,531062,trailer,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Air system,Air system - repair,,327.22,AAA
+RTT-002734,2025-12-24,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,150.48,AAA
+RTT-002755,2025-12-24,531054,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - repair,,307.37,AMG
+GLF-002698,2025-12-25,3068,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,297.44,AAA
+PSF-003610,2025-12-25,3059,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Repair,Electrical,Electrical - repair,,1047.38,AAA
+RTT-002778,2025-12-25,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,231.35,AMG
+VTC-002269,2025-12-25,1155,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Tires,Steer tyres,Steer tyres - tires,,385.68,AMG
+RTT-002807,2025-12-26,533409,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,540.19,AMG
+RTT-002843,2025-12-27,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,149.75,AMG
+RTT-002868,2025-12-27,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,597211.0,270.96,AAA
+RTT-002909,2025-12-29,533292,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,186.46,AMG
+VTC-002301,2025-12-30,4007,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Suspension,Suspension - service,,237.94,AMG
+LSD-001989,2025-12-31,1141,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Trailer tyres,Trailer tyres - tires,,655.48,AMG
+RTT-002916,2025-12-31,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,293.08,AMG
+RTT-002924,2026-01-01,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - service,,422.96,AMG
+RTT-002942,2026-01-01,4016,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,316033.0,300.69,AMG
+RTT-002953,2026-01-02,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,190.98,AMG
+MTW-005205,2026-01-03,4010,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Starter / alternator,Starter / alternator - service,,296.69,AMG
+RTT-002982,2026-01-04,533423,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,,411.68,AMG
+GCT-002836,2026-01-05,4006,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Tires,Trailer tyres,Trailer tyres - tires,,373.52,AMG
+MTW-005225,2026-01-05,4007,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",PM check,PM B service,PM B service - pm check,355984.0,247.14,AMG
+LSD-002008,2026-01-06,4006,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,224.99,AMG
+GLF-002703,2026-01-07,3068,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Electrical,Electrical - service,,337.77,AAA
+MTW-005251,2026-01-09,4005,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,HVAC,HVAC - service,,155.12,AMG
+RTT-003009,2026-01-10,533502,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,195.17,AMG
+CDR-002064,2026-01-12,4004,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,PM B service,PM B service - pm check,456385.0,248.31,AMG
+RTT-003026,2026-01-12,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,434505.0,306.98,AMG
+RTT-003057,2026-01-12,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,408216.0,255.11,AMG
+SKS-007581,2026-01-12,531062,trailer,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",Repair,Engine,Engine - repair,,552.86,AAA
+RTT-003081,2026-01-16,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,944.64,AAA
+RTT-960145,2026-01-16,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,944.64,AAA
+RTT-003085,2026-01-17,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,815.98,AAA
+RTT-003126,2026-01-17,533496,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,285.96,AMG
+LSD-002035,2026-01-18,3068,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Fuel system,Fuel system - service,,140.7,AAA
+MTW-005272,2026-01-19,4006,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,322405.0,242.38,AMG
+RTT-003133,2026-01-19,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,199.7,AMG
+RTT-003136,2026-01-20,530080,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,105.34,AMG
+RTT-003144,2026-01-21,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - repair,,729.7,AAA
+RTT-003174,2026-01-21,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,495688.0,333.32,AMG
+RTT-003191,2026-01-22,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,386.76,AMG
+RTT-003218,2026-01-22,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,447.68,AMG
+RTT-003251,2026-01-23,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,320809.0,289.31,AMG
+RTT-003292,2026-01-25,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,154.49,AAA
+RTT-003296,2026-01-25,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,967.48,AMG
+SKS-007605,2026-01-25,3028,truck,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",PM check,PM B service,PM B service - pm check,830477.0,365.89,AAA
+CDR-002104,2026-01-26,4001,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Air system,Air system - repair,,985.85,AMG
+RTT-003311,2026-01-26,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,306.67,AAA
+RTT-003344,2026-01-27,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,323.6,AMG
+GLF-002736,2026-01-29,4019,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Engine oil & filters,Engine oil & filters - pm check,215177.0,289.41,AMG
+RTT-003363,2026-01-31,4014,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Steering,Steering - service,,426.08,AMG
+RTT-003391,2026-02-02,533408,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,162.2,AMG
+CDR-002124,2026-02-03,533292,trailer,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Drive tyres,Drive tyres - tires,,392.76,AAA
+RTT-003430,2026-02-03,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,383.09,AMG
+RTT-003434,2026-02-03,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,361.97,AAA
+RTT-003438,2026-02-03,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,165.53,AMG
+RTT-497684,2026-02-03,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,383.09,AMG
+GLF-002772,2026-02-04,4012,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Engine oil & filters,Engine oil & filters - pm check,611000.0,192.17,AAA
+GLF-593760,2026-02-04,4012,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Engine oil & filters,Engine oil & filters - pm check,611000.0,192.17,AAA
+MTW-005297,2026-02-04,4018,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Turbocharger,Turbocharger - repair,,638.37,AMG
+RTT-003446,2026-02-04,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,276.48,AMG
+RTT-003456,2026-02-04,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,298.2,AMG
+LSD-002040,2026-02-06,4001,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Brakes,Brake chambers,Brake chambers - brakes,,693.69,AMG
+RTT-003491,2026-02-06,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,679185.0,315.31,AMG
+SFO-002185,2026-02-06,3059,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Cooling system,Cooling system - service,,278.71,AAA
+LSD-002069,2026-02-07,4004,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Engine,Engine - repair,,617.06,AMG
+VTC-002325,2026-02-07,4006,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,HVAC,HVAC - service,,195.96,AAA
+RTT-003530,2026-02-09,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,864.38,AMG
+RTT-003561,2026-02-09,534443,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Differential,Differential - repair,,564.77,AAA
+RTT-003591,2026-02-10,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,393861.0,242.84,AMG
+RTT-003626,2026-02-10,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - repair,,870.42,AMG
+RTT-003656,2026-02-10,531054,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,150.48,AAA
+GLF-002800,2026-02-11,1152,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Starter / alternator,Starter / alternator - service,,260.42,AMG
+TPM-007271,2026-02-13,3068,truck,Twin Ports Mobile Repair,"4401 Grand Ave, Minneapolis, MN",Roadside,Tow & recovery,Tow & recovery - roadside,,1234.06,AAA
+GLF-002817,2026-02-14,533496,trailer,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Roof panel,Roof panel - structural,,402.21,AMG
+CDR-002137,2026-02-16,4015,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Drive tyres,Drive tyres - tires,,385.08,AMG
+LSD-002083,2026-02-16,4018,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Trailer tyres,Trailer tyres - tires,,653.14,AMG
+RTT-003670,2026-02-16,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,254.93,AMG
+RTT-003708,2026-02-16,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,491483.0,230.3,AMG
+SFO-002191,2026-02-16,533390,trailer,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Electrical,Electrical - repair,,552.5,AMG
+RTT-003748,2026-02-17,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Lighting,Lighting - service,,366.58,AMG
+RTT-003771,2026-02-19,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,247.77,AAA
+RTT-003803,2026-02-20,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,424.22,AMG
+SKS-007632,2026-02-21,3059,truck,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",PM check,PM B service,PM B service - pm check,609251.0,364.55,AAA
+IRA-001749,2026-02-22,1152,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Roadside tyre,Roadside tyre - roadside,,913.65,AMG
+LSD-002101,2026-02-22,3069,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Clutch,Clutch - repair,,1227.09,AAA
+RTT-003808,2026-02-22,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,151.76,AAA
+RTT-003827,2026-02-22,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,511.02,AAA
+CDR-002178,2026-02-24,1154,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,836.67,AMG
+RTT-003850,2026-02-24,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,414.48,AMG
+GCT-002869,2026-02-25,3069,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Tires,Drive tyres,Drive tyres - tires,,345.79,AAA
+RTT-003868,2026-02-25,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fuel system,Fuel system - service,,152.9,AMG
+RTT-003894,2026-02-25,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,212.77,AMG
+SKS-007665,2026-02-25,533448,trailer,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",Repair,Differential,Differential - repair,,627.76,AMG
+LSD-002115,2026-02-26,530080,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Transmission,Transmission - repair,,457.62,AMG
+RTT-003903,2026-02-26,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,473434.0,332.67,AMG
+TPM-007297,2026-02-27,4019,truck,Twin Ports Mobile Repair,"4401 Grand Ave, Minneapolis, MN",Roadside,Air line failure,Air line failure - roadside,,1122.36,AMG
+LSD-002133,2026-03-03,533248,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Cooling system,Cooling system - repair,,313.91,AMG
+SFO-002232,2026-03-03,4015,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Electrical,Electrical - service,,240.87,AMG
+RTT-003934,2026-03-04,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,457830.0,268.76,AMG
+CDR-002184,2026-03-05,4001,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Air system,Air system - service,,262.19,AMG
+RTT-003949,2026-03-05,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,306.68,AMG
+RTT-003973,2026-03-06,530090,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,197.21,AMG
+GLF-002831,2026-03-07,4005,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,353449.0,248.49,AMG
+LSD-002155,2026-03-07,4012,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Brakes,Brake chambers,Brake chambers - brakes,,557.14,AAA
+RTT-003978,2026-03-07,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,173.34,AMG
+VTC-002330,2026-03-07,533496,trailer,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Air system,Air system - repair,,214.88,AMG
+MTW-005308,2026-03-08,4013,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,606133.0,222.36,AAA
+RTT-003997,2026-03-08,4018,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - repair,,1240.22,AMG
+GLF-002834,2026-03-09,533496,trailer,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Roof panel,Roof panel - structural,,451.63,AMG
+LSD-002164,2026-03-09,4006,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Brakes,Air brake valves,Air brake valves - brakes,,651.76,AMG
+MTW-005325,2026-03-09,3068,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,326.96,AAA
+RTT-004030,2026-03-09,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,208.71,AMG
+RTT-004071,2026-03-10,1156,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,150.48,AMG
+RTT-004100,2026-03-10,,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,739040.0,309.34,AAA
+RTT-004117,2026-03-10,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,120.38,AMG
+RTT-004146,2026-03-11,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,234.89,AMG
+LSD-002189,2026-03-12,4019,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Exhaust,Exhaust - service,,351.08,AMG
+RTT-004156,2026-03-12,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,282.69,AMG
+RTT-004188,2026-03-12,4005,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,220.63,AMG
+RTT-004229,2026-03-12,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Steering,Steering - service,,286.36,AMG
+RTT-004240,2026-03-14,4014,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,150.48,AMG
+RTT-004267,2026-03-18,530079,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,128.89,AMG
+RTT-004294,2026-03-20,533409,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,135.43,AMG
+RTT-004334,2026-03-24,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,686693.0,325.56,AMG
+RTT-004372,2026-03-25,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,167.19,AAA
+GLF-002837,2026-03-26,1154,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Brakes,Brake chambers,Brake chambers - brakes,,498.64,AMG
+RTT-004375,2026-03-26,4017,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,207859.0,316.07,AMG
+LSD-002215,2026-03-27,1140,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Fuel system,Fuel system - service,,164.69,AMG
+RTT-004409,2026-03-27,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,195.89,AMG
+SKS-007706,2026-03-27,3068,truck,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",Tires,Steer tyres,Steer tyres - tires,,475.47,AAA
+RTT-004438,2026-04-01,4017,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,159.54,AMG
+RTT-004479,2026-04-01,534445,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,,164.44,AMG
+GCT-002899,2026-04-02,4014,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",PM check,Engine oil & filters,Engine oil & filters - pm check,455895.0,210.39,AMG
+GLF-002848,2026-04-04,4007,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Suspension,Suspension - service,,324.41,AMG
+PSF-003613,2026-04-05,1154,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",PM check,PM B service,PM B service - pm check,357673.0,299.61,AMG
+RTT-004497,2026-04-05,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fuel system,Fuel system - service,,261.12,AAA
+RTT-004513,2026-04-05,4018,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,156.32,AMG
+GLF-002859,2026-04-06,3069,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,621154.0,326.76,AAA
+RTT-004523,2026-04-06,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,783.18,AAA
+RTT-004546,2026-04-06,533409,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Engine,Engine - repair,,367.96,AMG
+RTT-004551,2026-04-07,530080,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,300.46,AMG
+LSD-002224,2026-04-10,1150,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Drive tyres,Drive tyres - tires,,397.66,AMG
+RTT-004567,2026-04-10,534443,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,493.73,AAA
+RTT-004574,2026-04-11,4016,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,340332.0,238.46,AMG
+GLF-002867,2026-04-13,1152,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Tires,Drive tyres,Drive tyres - tires,,414.41,AMG
+GLF-912153,2026-04-13,1152,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Tires,Drive tyres,Drive tyres - tires,,414.41,AMG
+RTT-004605,2026-04-13,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,426.39,AAA
+PSF-003646,2026-04-14,1155,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Tires,Drive tyres,Drive tyres - tires,,355.24,AMG
+RTT-004643,2026-04-14,1154,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,807.98,AMG
+RTT-004646,2026-04-16,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,302.09,AAA
+LSD-002229,2026-04-17,1141,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Steering,Steering - service,,243.18,AMG
+RTT-004675,2026-04-19,534445,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,135.43,AMG
+RTT-004697,2026-04-20,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,343173.0,271.72,AMG
+PSF-003662,2026-04-21,,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Tires,Steer tyres,Steer tyres - tires,,716.45,AAA
+RTT-004725,2026-04-22,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,480469.0,395.6,AMG
+PSF-003670,2026-04-23,4007,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",PM check,Engine oil & filters,Engine oil & filters - pm check,379238.0,284.47,AMG
+RTT-004739,2026-04-23,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,475.05,AMG
+RTT-004750,2026-04-23,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,395.99,AMG
+RTT-004791,2026-04-23,4016,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,228.68,AMG
+PSF-003693,2026-04-24,4007,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Repair,Suspension,Suspension - repair,,558.29,AMG
+RTT-004798,2026-04-24,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,497.68,AAA
+RTT-004830,2026-04-25,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,436309.0,316.59,AMG
+IRA-001768,2026-04-26,4001,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Jump start / batteries,Jump start / batteries - roadside,,477.44,AMG
+RTT-004839,2026-04-26,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,238980.0,270.13,AMG
+RTT-004867,2026-04-27,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,1123.92,AMG
+RTT-004873,2026-04-27,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,855402.0,275.25,AAA
+GLF-002874,2026-04-28,,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Air system,Air system - service,,175.03,AMG
+RTT-004882,2026-04-29,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,200.72,AMG
+RTT-334594,2026-04-29,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,200.72,AMG
+LSD-002235,2026-05-01,1154,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Air system,Air system - service,,182.11,AMG
+PSF-003701,2026-05-01,4012,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",PM check,Engine oil & filters,Engine oil & filters - pm check,634247.0,283.76,AAA
+RTT-004894,2026-05-02,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,335.48,AMG
+SFO-002236,2026-05-02,1155,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Suspension,Suspension - repair,,1502.21,AMG
+LSD-002245,2026-05-04,534445,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Clutch,Clutch - repair,,363.4,AMG
+RTT-004915,2026-05-06,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,521637.0,312.82,AMG
+RTT-004947,2026-05-06,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,764.93,AMG
+RTT-004965,2026-05-07,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,347719.0,337.48,AMG
+GCT-002938,2026-05-08,533496,trailer,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Clutch,Clutch - repair,,383.4,AMG
+RTT-004980,2026-05-10,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,700.81,AMG
+RTT-004988,2026-05-11,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fifth wheel,Fifth wheel - service,,266.37,AMG
+LSD-002260,2026-05-12,533496,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Transmission,Transmission - repair,,389.05,AMG
+GCT-002971,2026-05-13,4006,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Starter / alternator,Starter / alternator - service,,171.48,AMG
+RTT-005016,2026-05-15,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,457802.0,300.41,AMG
+RTT-005033,2026-05-17,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,811.1,AMG
+GCT-003000,2026-05-18,1155,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",PM check,Engine oil & filters,Engine oil & filters - pm check,416710.0,261.58,AMG
+RTT-005073,2026-05-18,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Clutch,Clutch - repair,,735.0,AMG
+CDR-002214,2026-05-19,4002,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Steer tyres,Steer tyres - tires,,357.74,AMG
+MTW-005360,2026-05-20,4018,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,221373.0,276.53,AMG
+RTT-005094,2026-05-20,530085,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - repair,,539.66,AMG
+GCT-003027,2026-05-21,530080,trailer,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Roof panel,Roof panel - structural,,492.55,AMG
+LSD-002267,2026-05-21,4001,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Starter / alternator,Starter / alternator - service,,285.26,AMG
+RTT-005104,2026-05-22,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,265.62,AMG
+RTT-005143,2026-05-22,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,308.06,AMG
+RTT-005174,2026-05-22,530090,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - repair,,379.97,AMG
+RTT-005200,2026-05-22,533450,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - repair,,888.49,AMG
+RTT-005205,2026-05-24,,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,160.1,AMG
+RTT-005238,2026-05-25,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - service,,213.08,AAA
+LSD-002301,2026-05-26,4014,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Brakes,Brake chambers,Brake chambers - brakes,,625.37,AMG
+RTT-005273,2026-05-27,533390,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,170.89,AMG
+LSD-002308,2026-05-28,1141,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,702963.0,275.64,AMG
+RTT-005296,2026-05-28,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,479.38,AMG
+SFO-002244,2026-05-28,4004,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Brakes,Brake chambers,Brake chambers - brakes,,751.13,AMG
+GCT-003053,2026-05-29,3068,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Engine,Engine - repair,,720.59,AAA
+GLF-002882,2026-05-29,4014,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,363.41,AMG
+LSD-002312,2026-05-29,1140,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Air system,Air system - service,,306.84,AMG
+RTT-005308,2026-05-30,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,763316.0,257.08,AAA
+RTT-005346,2026-05-30,533448,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,165.53,AMG
+SFO-002266,2026-05-31,534444,trailer,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Steer tyres,Steer tyres - tires,,879.05,AAA
+CDR-002232,2026-06-03,3059,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,632439.0,231.3,AAA
+LSD-002324,2026-06-03,533450,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Rear doors,Rear doors - structural,,403.42,AMG
+RTT-005354,2026-06-05,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,481237.0,331.68,AMG
+RTT-005358,2026-06-05,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,517533.0,251.81,AMG
+RTT-005382,2026-06-05,4014,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,385.1,AMG
+RTT-005394,2026-06-06,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,911.74,AMG
+RTT-005420,2026-06-07,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - repair,,1503.47,AMG
+RTT-005447,2026-06-08,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,434.34,AAA
+VTC-002352,2026-06-08,3069,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Brakes,Brake chambers,Brake chambers - brakes,,583.91,AAA
+RTT-005480,2026-06-10,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,788.6,AMG
+RTT-005485,2026-06-11,530079,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,,185.71,AMG
+RTT-005502,2026-06-12,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,498504.0,331.39,AMG
+SFO-002272,2026-06-12,530090,trailer,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Air system,Air system - repair,,542.65,AMG
+PSF-003735,2026-06-13,4012,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Repair,Steering,Steering - service,,258.82,AAA
+RTT-005529,2026-06-14,530084,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,467.61,AMG
+RTT-005538,2026-06-14,533450,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Rear doors,Rear doors - structural,,782.79,AMG
+RTT-005542,2026-06-14,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,468.32,AMG
+SFO-002310,2026-06-14,4013,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",PM check,PM B service,PM B service - pm check,632835.0,415.9,AAA
+LSD-002352,2026-06-15,4001,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Steering,Steering - service,,193.1,AMG
+RTT-005573,2026-06-15,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,709464.0,330.22,AMG
+RTT-005609,2026-06-15,533502,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,,167.53,AMG
+LSD-002371,2026-06-18,4018,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Fuel system,Fuel system - service,,306.83,AMG
+RTT-005620,2026-06-18,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,593.15,AMG
+LSD-002393,2026-06-21,4015,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Drive tyres,Drive tyres - tires,,357.05,AMG
+RTT-005661,2026-06-21,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,200.27,AMG
+RTT-005674,2026-06-21,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,313.75,AAA
+LSD-002423,2026-06-22,533450,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Rear doors,Rear doors - structural,,285.01,AMG
+PSF-003771,2026-06-22,4005,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",PM check,Engine oil & filters,Engine oil & filters - pm check,378448.0,302.54,AMG
+IRA-001773,2026-06-23,1141,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Air line failure,Air line failure - roadside,,1183.24,AMG
+RTT-005677,2026-06-24,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,283.1,AMG
+IRA-001790,2026-06-25,1141,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Roadside tyre,Roadside tyre - roadside,,1497.0,AMG
+RTT-005704,2026-06-25,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,1069.43,AMG
+RTT-005710,2026-06-25,1154,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,140.41,AMG
+LSD-002448,2026-06-26,,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,,243.14,AMG
+SFO-002345,2026-06-26,4002,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Trailer tyres,Trailer tyres - tires,,465.19,AMG
+LSD-002476,2026-06-27,1150,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Electrical,Electrical - repair,,629.47,AMG
+VTC-002357,2026-06-27,1141,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Cooling system,Cooling system - service,,299.39,AMG
+RTT-005739,2026-06-28,533280,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,164.42,AMG
+GCT-003084,2026-06-29,4014,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",PM check,Engine oil & filters,Engine oil & filters - pm check,481278.0,243.41,AMG
+GCT-003122,2026-07-02,4017,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",PM check,Engine oil & filters,Engine oil & filters - pm check,231745.0,229.15,AMG
+RTT-005751,2026-07-02,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - service,,356.7,AMG
+GCT-003140,2026-07-03,4014,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Engine,Engine - repair,,714.47,AMG
+MTW-005395,2026-07-03,4012,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Electrical,Electrical - service,,157.75,AAA
+RTT-005771,2026-07-03,534444,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,194.26,AAA
+GLF-002907,2026-07-05,1150,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,HVAC,HVAC - service,,215.6,AMG
+LSD-002486,2026-07-05,4001,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Electrical,Electrical - repair,,832.05,AMG
+SFO-002385,2026-07-05,4018,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Tires,Trailer tyres,Trailer tyres - tires,,527.61,AMG
+RTT-005800,2026-07-06,4016,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,362723.0,319.95,AMG
+RTT-005831,2026-07-07,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - service,,379.45,AMG
+CDR-002235,2026-07-08,1154,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,PM B service,PM B service - pm check,381234.0,196.54,AAA
+LSD-002498,2026-07-08,4012,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,HVAC,HVAC - service,,99.62,AAA
+RTT-005871,2026-07-11,4018,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Starter / alternator,Starter / alternator - service,,272.26,AMG
+RTT-005904,2026-07-11,530084,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - repair,,294.34,AMG
+RTT-005944,2026-07-11,531053,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,194.17,AAA
+LSD-002506,2026-07-12,4004,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,504452.0,297.9,AMG
+RTT-005959,2026-07-14,531054,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Side panel,Side panel - structural,,617.75,AAA
+RTT-005994,2026-07-18,533423,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,105.34,AMG
+VTC-002360,2026-07-19,4010,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,365302.0,293.27,AMG
+LSD-002541,2026-07-22,4004,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Brakes,Brake chambers,Brake chambers - brakes,,754.45,AMG
+LSD-002577,2026-07-23,4004,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,136.06,AMG
+LSD-002593,2026-07-23,4007,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,HVAC,HVAC - service,,422.18,AAA
+RTT-006008,2026-07-23,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,244.17,AMG
+VTC-002379,2026-07-24,3069,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Engine,Engine - repair,,724.83,AAA
+RTT-006033,2026-07-25,530080,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,1172.97,AMG
+PSF-003788,2026-07-26,4012,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",PM check,Engine oil & filters,Engine oil & filters - pm check,658821.0,249.0,AAA
+SFO-002398,2026-07-27,533409,trailer,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",PM check,PM B service,PM B service - pm check,,314.65,AMG
+MTW-005432,2026-07-28,4005,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,HVAC,HVAC - service,,245.95,AMG
+RTT-006045,2026-07-28,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,395.7,AAA
+TPM-007302,2026-07-28,1141,truck,Twin Ports Mobile Repair,"4401 Grand Ave, Minneapolis, MN",Roadside,Tow & recovery,Tow & recovery - roadside,,633.6,AMG
+RTT-006062,2026-07-29,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,643984.0,329.51,AAA
+VTC-002419,2026-07-29,4019,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Starter / alternator,Starter / alternator - service,,167.7,AMG
+VTC-002437,2026-07-31,1154,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Starter / alternator,Starter / alternator - service,,179.6,AMG
+RTT-006071,2026-08-01,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,878759.0,370.01,AAA
+RTT-006081,2026-08-02,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Steering,Steering - service,,358.53,AMG
+SKS-007743,2026-08-02,533280,trailer,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",Repair,Landing gear,Landing gear - structural,,890.85,AMG
+RTT-006100,2026-08-03,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,403029.0,316.03,AMG
+RTT-006125,2026-08-04,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,461310.0,320.41,AMG
+CDR-002270,2026-08-05,4019,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,263656.0,251.73,AMG
+RTT-006141,2026-08-06,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,546704.0,344.42,AMG
+RTT-006178,2026-08-08,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,439998.0,274.84,AMG
+RTT-006181,2026-08-08,4017,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,288.63,AMG
+LSD-002629,2026-08-09,530084,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Trailer tyres,Trailer tyres - tires,,676.92,AMG
+CDR-002277,2026-08-10,533390,trailer,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Electrical,Electrical - repair,,205.91,AMG
+GCT-003168,2026-08-10,4012,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,HVAC,HVAC - service,,199.62,AAA
+RTT-006199,2026-08-10,1150,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,852.29,AMG
+CDR-002293,2026-08-12,4006,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,PM B service,PM B service - pm check,370076.0,235.21,AMG
+RTT-006204,2026-08-14,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,187.55,AAA
+MTW-005436,2026-08-15,4013,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,709.63,AAA
+RTT-006239,2026-08-15,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,782.38,AMG
+RTT-006280,2026-08-16,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,823.7,AMG
+CDR-002303,2026-08-17,3069,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Cooling system,Cooling system - service,,287.58,AAA
+RTT-006289,2026-08-17,1154,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,385.53,AMG
+RTT-006323,2026-08-17,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Engine,Engine - repair,,897.9,AAA
+CDR-002329,2026-08-18,530085,trailer,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Steer tyres,Steer tyres - tires,,553.76,AMG
+RTT-006332,2026-08-19,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fuel system,Fuel system - service,,261.11,AMG
+RTT-006347,2026-08-19,531062,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Rear doors,Rear doors - structural,,928.11,AAA
+CDR-002346,2026-08-20,1141,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Transmission,Transmission - repair,,1455.25,AMG
+CDR-002370,2026-08-20,3069,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Air system,Air system - service,,211.99,AAA
+CDR-002392,2026-08-20,4018,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,245739.0,225.65,AMG
+RTT-006372,2026-08-22,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,135.43,AAA
+SFO-002402,2026-08-22,3069,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Exhaust,Exhaust - service,,346.99,AAA
+RTT-006411,2026-08-23,4019,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - repair,,912.22,AAA
+PSF-003817,2026-08-24,4005,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Brakes,Brake chambers,Brake chambers - brakes,,853.17,AMG
+RTT-006439,2026-08-25,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,397.01,AMG
+RTT-006446,2026-08-25,4017,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,268.02,AMG
+RTT-006457,2026-08-26,531062,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,211.24,AAA
+RTT-006464,2026-08-27,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,1196.8,AAA
+RTT-006471,2026-08-27,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,656422.0,370.85,AAA
+IRA-001807,2026-08-29,4005,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Roadside tyre,Roadside tyre - roadside,,879.56,AAA
+RTT-006497,2026-08-29,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,504431.0,303.46,AMG
+RTT-006506,2026-08-29,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,542262.0,233.75,AMG
+RTT-006541,2026-08-29,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,375508.0,320.16,AMG
+CDR-002408,2026-08-31,4005,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Drive tyres,Drive tyres - tires,,324.13,AMG
+RTT-006571,2026-09-03,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - service,,439.59,AMG
+IRA-001840,2026-09-04,3028,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Fuel system,Fuel system - roadside,,2786.36,AAA
+RTT-006596,2026-09-05,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,727778.0,242.43,AMG
+RTT-006600,2026-09-08,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,272.46,AMG
+RTT-006613,2026-09-09,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,481099.0,308.29,AMG
+GCT-003177,2026-09-10,4015,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,756.07,AMG
+CDR-002439,2026-09-11,3059,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Steer tyres,Steer tyres - tires,,323.05,AAA
+RTT-006640,2026-09-12,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,656915.0,363.54,AAA
+RTT-006672,2026-09-14,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,790054.0,358.28,AAA
+RTT-006689,2026-09-16,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Clutch,Clutch - repair,,1088.92,AAA
+RTT-006707,2026-09-17,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,195.04,AMG
+RTT-006715,2026-09-17,4016,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,427.71,AMG
+MTW-005449,2026-09-18,4017,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Fifth wheel,Fifth wheel - service,,192.56,AMG
+RTT-006732,2026-09-18,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,524879.0,324.97,AMG
+MTW-005486,2026-09-21,3068,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Steering,Steering - service,,291.96,AAA
+RTT-006744,2026-09-21,533409,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,395.69,AMG
+RTT-006766,2026-09-22,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,214.59,AMG
+GLF-002933,2026-09-23,1150,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,PM B service,PM B service - pm check,734198.0,254.76,AMG
+IRA-001860,2026-09-23,3028,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Fuel system,Fuel system - roadside,,597.81,AAA
+LSD-002664,2026-09-24,4014,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,Engine oil & filters,Engine oil & filters - pm check,506263.0,258.72,AMG
+RTT-006776,2026-09-24,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Differential,Differential - repair,,1521.35,AMG
+RTT-006815,2026-09-24,533248,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,105.34,AMG
+RTT-006831,2026-09-24,533450,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,165.53,AMG
+RTT-006871,2026-09-25,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,150.48,AMG
+RTT-006891,2026-09-25,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Differential,Differential - repair,,769.28,AAA
+RTT-006899,2026-09-26,1153,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,851.34,AMG
+LSD-002674,2026-09-27,533292,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Rear doors,Rear doors - structural,,683.96,AMG
+RTT-006928,2026-09-27,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,738.76,AMG
+RTT-006951,2026-09-27,1154,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,406731.0,309.39,AMG
+GCT-003204,2026-09-28,4015,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,563.88,AMG
+LSD-002697,2026-09-28,530090,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,PM B service,PM B service - pm check,,161.92,AMG
+RTT-006977,2026-09-28,1152,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - service,,404.02,AAA
+PSF-003856,2026-09-29,1141,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Repair,Fuel system,Fuel system - service,,248.71,AMG
+RTT-006998,2026-10-01,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,303.24,AAA
+GLF-002965,2026-10-03,4005,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,404741.0,300.32,AMG
+MTW-005519,2026-10-03,3028,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Electrical,Electrical - repair,,734.58,AAA
+RTT-007008,2026-10-03,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Cooling system,Cooling system - repair,,565.93,AAA
+RTT-007020,2026-10-04,4013,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,712.46,AAA
+VTC-002444,2026-10-04,4002,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Tires,Trailer tyres,Trailer tyres - tires,,397.81,AMG
+LSD-002722,2026-10-08,533408,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Floor repair,Floor repair - structural,,593.68,AMG
+RTT-007034,2026-10-08,4001,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,1088.97,AMG
+RTT-007068,2026-10-08,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,529728.0,305.4,AMG
+SKS-007753,2026-10-08,4017,truck,Sunbelt Kenworth Service,"7412 E Washington St, Phoenix, AZ",PM check,Engine oil & filters,Engine oil & filters - pm check,256379.0,422.36,AMG
+RTT-007091,2026-10-09,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,668097.0,346.41,AAA
+RTT-007097,2026-10-10,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,150.48,AMG
+RTT-007130,2026-10-10,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - repair,,542.49,AMG
+VTC-002478,2026-10-10,4004,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Cooling system,Cooling system - service,,187.67,AMG
+RTT-007162,2026-10-12,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Fuel system,Fuel system - service,,424.41,AAA
+CDR-002474,2026-10-13,4001,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Tires,Drive tyres,Drive tyres - tires,,678.92,AMG
+RTT-007179,2026-10-13,531054,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - repair,,201.31,AAA
+RTT-007219,2026-10-15,534444,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Drive tyres,Drive tyres - tires,,379.41,AAA
+VTC-002485,2026-10-15,4004,truck,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Air system,Air system - repair,,475.81,AMG
+PSF-003866,2026-10-16,4010,truck,Peach State Fleet Repair,"5125 Fulton Industrial Blvd, Atlanta, GA",Repair,Electrical,Electrical - service,,227.03,AMG
+RTT-007242,2026-10-16,3068,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,120.38,AAA
+MTW-005553,2026-10-17,3028,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Repair,Electrical,Electrical - repair,,484.33,AAA
+RTT-007275,2026-10-23,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,HVAC,HVAC - service,,424.83,AMG
+RTT-007298,2026-10-23,531062,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Side panel,Side panel - structural,,616.63,AAA
+IRA-001873,2026-10-24,4001,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Tow & recovery,Tow & recovery - roadside,,729.25,AMG
+LSD-002752,2026-10-24,531053,trailer,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Repair,Suspension,Suspension - repair,,279.97,AAA
+RTT-007339,2026-10-26,3069,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Steer tyres,Steer tyres - tires,,734.32,AAA
+RTT-007366,2026-10-27,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Air brake valves,Air brake valves - brakes,,804.39,AMG
+RTT-007390,2026-10-27,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,397.14,AMG
+RTT-961260,2026-10-27,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,397.14,AMG
+LSD-002755,2026-10-28,4002,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",Tires,Drive tyres,Drive tyres - tires,,872.17,AMG
+CDR-002495,2026-10-29,1150,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,122.76,AMG
+GLF-002984,2026-10-31,,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,287151.0,316.56,AMG
+RTT-007421,2026-10-31,4007,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,428886.0,341.02,AMG
+RTT-007434,2026-11-01,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,488.5,AAA
+RTT-007465,2026-11-01,533502,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Engine oil & filters,Engine oil & filters - pm check,,225.5,AMG
+GLF-003005,2026-11-02,4019,truck,Great Lakes Fleet Services,"2210 Enterprise Dr, Toledo, OH",Repair,Electrical,Electrical - repair,,1067.81,AMG
+RTT-007498,2026-11-02,533448,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,,223.45,AMG
+RTT-007503,2026-11-02,533454,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,421.28,AMG
+RTT-007528,2026-11-02,534443,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Roof panel,Roof panel - structural,,559.44,AAA
+RTT-007533,2026-11-03,1141,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,370.5,AMG
+RTT-007544,2026-11-03,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,105.34,AMG
+RTT-007552,2026-11-04,1156,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,249.66,AMG
+RTT-007587,2026-11-05,1156,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,456.1,AMG
+RTT-007609,2026-11-08,1155,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,465925.0,239.43,AMG
+IRA-001877,2026-11-09,4017,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Fuel system,Fuel system - roadside,,672.96,AAA
+RTT-007643,2026-11-09,3028,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,147.1,AAA
+RTT-007658,2026-11-09,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,358.89,AAA
+RTT-835121,2026-11-09,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Aftertreatment / DPF,Aftertreatment / DPF - service,,358.89,AAA
+RTT-007678,2026-11-11,530084,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Tires,Trailer tyres,Trailer tyres - tires,,403.03,AMG
+RTT-007710,2026-11-12,530085,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,135.43,AMG
+RTT-007720,2026-11-13,1140,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,FHWA periodic inspection,FHWA periodic inspection - inspection,,120.38,AMG
+MTW-005572,2026-11-14,4004,truck,Midway Trailer Works,"615 W 41st St, Chicago, IL",Tires,Steer tyres,Steer tyres - tires,,1260.55,AMG
+LSD-002772,2026-11-17,3059,truck,Lone Star Diesel Center,"3300 S Lamar Blvd, Dallas, TX",PM check,Engine oil & filters,Engine oil & filters - pm check,678802.0,306.91,AAA
+CDR-002525,2026-11-18,3059,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Air system,Air system - service,,152.92,AAA
+VTC-002500,2026-11-18,533454,trailer,Volunteer Truck Care,"1820 Brick Church Pike, Nashville, TN",Repair,Transmission,Transmission - repair,,400.92,AMG
+GCT-003240,2026-11-19,1156,truck,Gateway Commercial Tire,"7100 N Broadway, St. Louis, MO",Repair,Fuel system,Fuel system - service,,305.79,AMG
+RTT-007732,2026-11-20,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,684901.0,316.3,AAA
+RTT-007746,2026-11-20,4018,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,270981.0,352.95,AMG
+RTT-007765,2026-11-21,530080,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Electrical,Electrical - repair,,940.37,AMG
+RTT-007782,2026-11-21,534442,trailer,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,105.34,AAA
+RTT-007795,2026-11-22,1156,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Lighting,Lighting - service,,376.25,AMG
+RTT-007804,2026-11-22,4002,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Suspension,Suspension - repair,,804.54,AMG
+MTW-005595,2026-11-23,534443,trailer,Midway Trailer Works,"615 W 41st St, Chicago, IL",Inspection,Annual DOT inspection,Annual DOT inspection - inspection,,139.63,AAA
+RTT-007819,2026-11-23,4010,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Air system,Air system - repair,,1172.8,AMG
+RTT-007842,2026-11-24,,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,571741.0,308.77,AMG
+SFO-002423,2026-11-24,4018,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Electrical,Electrical - service,,455.96,AMG
+RTT-007882,2026-11-25,4012,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Exhaust,Exhaust - service,,233.63,AAA
+RTT-007915,2026-11-25,4015,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,485060.0,226.57,AMG
+RTT-007942,2026-11-28,1154,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Transmission,Transmission - repair,,442.67,AMG
+RTT-007963,2026-11-28,4006,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,Chassis lube & PM A,Chassis lube & PM A - pm check,393920.0,354.35,AMG
+SFO-002449,2026-11-28,1153,truck,Summit Freightliner of Indy,"4420 W Morris St, Indianapolis, IN",Repair,Air system,Air system - service,,572.89,AMG
+CDR-002558,2026-11-29,4018,truck,Crossroads Diesel Repair,"908 S Larkin Ave, Joliet, IL",Repair,Transmission,Transmission - repair,,1241.26,AMG
+RTT-007981,2026-11-29,1156,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",PM check,PM B service,PM B service - pm check,305080.0,293.21,AMG
+IRA-001885,2026-11-30,4019,truck,I-80 Roadside Assist,"Mile 284 I-80, Des Moines, IA",Roadside,Tow & recovery,Tow & recovery - roadside,,2475.59,AMG
+RTT-008020,2026-11-30,3059,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Repair,Turbocharger,Turbocharger - repair,,1377.19,AAA
+RTT-008036,2026-11-30,4004,truck,Ridgeline Truck & Trailer Service,"1471 Normantown Rd, Romeoville, IL",Brakes,Brake shoes & drums,Brake shoes & drums - brakes,,673.17,AMG

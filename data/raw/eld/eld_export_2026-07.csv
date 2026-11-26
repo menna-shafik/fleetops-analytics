@@ -1,0 +1,890 @@
+Vehicle,Authority,Driver Name,Status,Location,Last Updated,Odometer
+3028,AAA,Mateo Alonzo,Off Duty,"Memphis, TN",07/01/2026 05:03,868640
+1150,AMG,Sarkis Yousef,In Transit,"57mi NW of Nashville, TN",07/01/2026 05:51,712701
+4012,AAA,Bashar Odisho,In Transit,"34mi NNE of Little Rock, AR",07/01/2026 06:38,651444
+4007,AMG,Ilyas Wardah,In Transit,"Harrisburg, PA",07/01/2026 07:32,394799
+4004,AMG,AHMAD BAWI,In Transit,"50mi WSW of Bloomington, IL",07/01/2026 07:41,501478
+4015,AMG,Bahaa Zain,In Transit,"68mi SSE of Little Rock, AR",07/01/2026 08:50,451400
+3068,AAA,Adel Fouad,In Transit,"Denver, CO",07/01/2026 09:01,772273
+3059,AAA,Amir Tamimi,In Transit,"54mi WNW of Louisville, KY",07/01/2026 09:20,641222
+1152,AMG,Milan Khoury,In Transit,"54mi NNE of Columbus, OH",07/01/2026 10:15,489021
+1155,AMG,Terrence Whitfield,In Transit,"67mi SW of Bloomington, IL",07/01/2026 10:59,430232
+4016,AMG,Hadi Jasem,In Transit,"Romeoville, IL",07/01/2026 11:08,361557
+1141,AMG,Grigor Kavanagh,In Transit,"Houston, TX",07/01/2026 11:18,711794
+1140,AMG,Dwayne Carlisle,In Transit,"57mi NNW of Wichita, KS",07/01/2026 11:24,503044
+3069,AAA,Ayouba Yerima,Off Duty,"Dallas, TX",07/01/2026 12:03,639883
+1154,AMG,Samuel Mattei,In Transit,"Harrisburg, PA",07/01/2026 12:41,379777
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/01/2026 13:19,468896
+4010,AMG,Rodney Marimon,In Transit,"Gary, IN",07/01/2026 13:23,361712
+4001,AMG,MARCUS BRAMLEY,In Transit,"Atlanta, GA",07/01/2026 13:26,526273
+4017,AMG,Fadi Yacoub,In Transit,"Denver, CO",07/01/2026 13:32,231745
+4019,AMG,Abdullah  Gburi,Off Duty,"Dallas, TX",07/01/2026 14:19,255535
+4014,AMG,Nawar Jammal,In Shop,"St. Louis, MO",07/01/2026 18:10,481559
+4018,AMG,  Haydar Khatib ,In Transit,"Little Rock, AR",07/01/2026 18:15,234475
+4006,AMG,Daniel Moss,In Transit,"Louisville, KY",07/01/2026 18:39,360145
+4013,AAA,Oscar Fontaine,In Transit,"71mi NNW of Knoxville, TN",07/01/2026 19:00,635899
+4002,AMG,Antonio Jimenez,In Transit,"Des Moines, IA",07/01/2026 22:00,537232
+4005,AMG,Yoan Castellanos,In Transit,"Memphis, TN",07/01/2026 22:26,381512
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/02/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/02/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/02/2026 06:00,
+4010,AMG,Rodney Marimon,In Transit,"40mi S of Louisville, KY",07/02/2026 06:33,362045
+1155,AMG,Terrence Whitfield,In Transit,"Grand Rapids, MI",07/02/2026 06:49,430597
+4001,AMG,Marcus  Bramley,In Transit,"Birmingham, AL",07/02/2026 08:42,526439
+1154,AMG,Samuel Mattei,In Transit,"Harrisburg, PA",07/02/2026 08:48,379777
+3069,AAA,Ayouba Yerima,Off Duty,"Dallas, TX",07/02/2026 09:24,639883
+4006,AMG,DANIEL MOSS,In Transit,"115mi WNW of St. Louis, MO",07/02/2026 09:38,360557
+4012,AAA,Bashar Odisho,At Yard,"46mi ESE of Effingham, IL",07/02/2026 10:42,651851
+4018,AMG,  Haydar Khatib ,In Transit,"Houston, TX",07/02/2026 10:47,234934
+3028,AAA,Mateo Alonzo,In Transit,"112mi SSW of Davenport, IA",07/02/2026 11:48,869053
+4016,AMG,Hadi Jasem,In Transit,"Romeoville, IL",07/02/2026 12:18,361557
+4014,AMG,Nawar Jammal,In Shop,"St. Louis, MO",07/02/2026 13:28,481559
+4007,AMG,Ilyas Wardah,In Transit,"Harrisburg, PA",07/02/2026 14:58,394799
+1150,AMG,Sarkis Yousef,In Transit,"98mi SSE of Columbus, OH",07/02/2026 15:15,713065
+4013,AAA,Oscar Fontaine,In Transit,"Romeoville, IL",07/02/2026 15:50,636350
+4019,AMG,Abdullah Gburi,Off Duty,"Dallas, TX",07/02/2026 15:58,255535
+4005,AMG,Yoan Castellanos,In Transit,"2mi ESE of Wichita, KS",07/02/2026 16:17,382029
+4002,AMG,Antonio Jimenez,In Transit,"Des Moines, IA",07/02/2026 16:52,537232
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/02/2026 17:11,
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Houston, TX",07/02/2026 17:21,451815
+1140,AMG,  Dwayne Carlisle ,In Transit,"50mi WSW of Bloomington, IL",07/02/2026 19:10,503559
+4004,AMG,Ahmad Bawi,In Transit,"Cleveland, OH",07/02/2026 20:03,501993
+3068,AAA,Adel Fouad,In Transit,"177mi WSW of Omaha, NE",07/02/2026 20:05,772640
+1141,AMG,Grigor Kavanagh,In Transit,"59mi SSW of Memphis, TN",07/02/2026 20:10,712300
+3059,AAA,Amir  Tamimi,In Transit,"Atlanta, GA",07/02/2026 22:15,641634
+1152,AMG,Milan Khoury,In Transit,"Buffalo, NY",07/02/2026 22:28,489305
+4017,AMG,Fadi Yacoub,In Shop,"St. Louis, MO",07/02/2026 22:48,231745
+4010,AMG,Rodney Marimon,In Transit,,07/03/2026 02:05,362379
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/03/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/03/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/03/2026 06:00,
+4016,AMG,Hadi Jasem,In Transit,"71mi NNW of Knoxville, TN",07/03/2026 06:14,362008
+4007,AMG,Ilyas Wardah,In Transit,"31mi ENE of Lexington, KY",07/03/2026 07:31,395278
+4004,AMG,Ahmad Bawi,In Transit,"Cleveland, OH",07/03/2026 08:03,501993
+3069,AAA,Ayouba Yerima,Off Duty,"Dallas, TX",07/03/2026 08:15,639883
+4018,AMG,Haydar Khatib,In Transit,"Little Rock, AR",07/03/2026 08:50,235392
+1152,AMG,Milan Khoury,In Transit,"Buffalo, NY",07/03/2026 09:48,489305
+4006,AMG,Daniel Moss,In Transit,"155mi WSW of Omaha, NE",07/03/2026 10:22,360970
+1154,AMG,Samuel Mattei,At Yard,"Romeoville, IL",07/03/2026 10:43,379777
+1141,AMG,Grigor Kavanagh,In Transit,"36mi SW of Cincinnati, OH",07/03/2026 13:48,712806
+4014,AMG,Nawar Jammal,In Shop,"St. Louis, MO",07/03/2026 15:33,481559
+4015,AMG,Bahaa Zainulabedeen,In Transit,"34mi NE of Jackson, MS",07/03/2026 16:23,452272
+4017,AMG,Fadi Yacoub,In Transit,"Louisville, KY",07/03/2026 17:19,232030
+4012,AAA,Bashar Odisho,In Transit,"Detroit, MI",07/03/2026 17:46,652259
+1155,AMG,Terrence Whitfield,In Transit,"Madison, WI",07/03/2026 17:52,430820
+4005,AMG,Yoan Castellanos,In Transit,"Denver, CO",07/03/2026 18:16,382547
+4001,AMG,Marcus Bramley,In Shop,"Dallas, TX",07/03/2026 18:32,526439
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/03/2026 18:33,469265
+3028,AAA,Mateo Alonzo,In Transit,"Minneapolis, MN",07/03/2026 18:44,869466
+4019,AMG,Abdullah Gburi,In Transit,"33mi E of Springfield, MO",07/03/2026 18:59,255994
+1150,AMG,Sarkis Yousef,In Transit,"Harrisburg, PA",07/03/2026 19:38,713429
+4013,AAA,Oscar Fontaine,In Transit,"Romeoville, IL",07/03/2026 20:21,636350
+1140,AMG,Dwayne Carlisle,In Transit,"Cleveland, OH",07/03/2026 20:31,504074
+3068,AAA,Adel Fouad,In Transit,"26mi SE of Des Moines, IA",07/03/2026 21:13,773007
+4010,AMG,Rodney Marimon,In Transit,"Atlanta, GA",07/03/2026 21:37,362379
+4002,AMG,Antonio Jimenez,In Transit,"24mi WSW of Springfield, MO",07/03/2026 22:22,537601
+3059,AAA,Amir Tamimi,In Transit,"Atlanta, GA",07/03/2026 22:24,641634
+4012,AAA,Bashar Odisho,In Transit,"Detroit, MI",07/04/2026 05:33,652259
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/04/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/04/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/04/2026 06:00,
+4013,AAA,Oscar Fontaine,In Transit,"Kansas City, MO",07/04/2026 07:33,636804
+3068,AAA,Adel Fouad,In Transit,"Gary, IN",07/04/2026 07:43,773373
+4001,AMG,Marcus Bramley,In Shop,"Dallas, TX",07/04/2026 07:51,526439
+4018,AMG,Haydar Khatib,In Transit,"73mi S of Nashville, TN",07/04/2026 09:03,235775
+4014,AMG,Nawar Jammal,Off Duty,"St. Louis, MO",07/04/2026 09:07,481559
+4017,AMG,Fadi Yacoub,In Transit,"Louisville, KY",07/04/2026 10:04,232030
+4016,AMG,Hadi Jasem,In Transit,"Savannah, GA",07/04/2026 10:59,362460
+4007,AMG,Ilyas Wardah,At Yard,"45mi NW of Memphis, TN",07/04/2026 11:26,395756
+3028,AAA,Mateo Alonzo,In Transit,"Minneapolis, MN",07/04/2026 11:55,869466
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/04/2026 12:26,469635
+4002,AMG,Antonio Jimenez,In Transit,"Shreveport, LA",07/04/2026 12:54,537971
+1141,AMG,Grigor Kavanagh,In Transit,"Buffalo, NY",07/04/2026 14:52,713311
+4019,AMG,Abdullah Gburi,In Transit,"Romeoville, IL",07/04/2026 15:11,256452
+3059,AAA,Amir Tamimi,In Transit,"43mi SSW of Louisville, KY",07/04/2026 15:31,641977
+1154,AMG,Samuel Mattei,At Yard,"Romeoville, IL",07/04/2026 15:43,379777
+4010,AMG,Rodney Marimon,In Transit,"Atlanta, GA",07/04/2026 15:47,362379
+1150,AMG,SARKIS YOUSEF,In Transit,"Harrisburg, PA",07/04/2026 16:08,713429
+4005,AMG,Yoan Castellanos,In Transit,"Denver, CO",07/04/2026 16:08,382547
+4004,AMG,Ahmad Bawi,In Transit,"Milwaukee, WI",07/04/2026 17:11,502388
+3069,AAA,Ayouba Yerima,At Yard,"Romeoville, IL",07/04/2026 18:34,
+4015,AMG,Bahaa Zain,In Transit,"50mi S of Knoxville, TN",07/04/2026 19:05,452728
+1140,AMG,Dwayne Carlisle,In Transit,"48mi SSE of Terre Haute, IN",07/04/2026 19:36,504477
+1152,AMG,Milan Khoury,In Transit,"10mi SW of Dayton, OH",07/04/2026 21:54,489730
+1155,AMG,Terrence Whitfield,In Transit,"76mi WNW of Kansas City, MO",07/04/2026 22:05,431326
+4006,AMG,Daniel Moss,In Transit,"67mi N of Denver, CO",07/04/2026 22:54,361383
+4010,AMG,Rodney Marimon,In Transit,"43mi SSW of Louisville, KY",07/05/2026 05:57,362722
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/05/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/05/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/05/2026 06:00,
+3028,AAA,Mateo Alonzo,In Transit,"37mi NNW of Effingham, IL",07/05/2026 06:54,869981
+4005,AMG,Yoan Castellanos,In Transit,"189mi WSW of Omaha, NE",07/05/2026 06:55,382898
+1152,AMG,Milan Khoury,In Transit,"72mi SSW of Paducah, KY",07/05/2026 07:56,490155
+4013,AAA,OSCAR FONTAINE,In Transit,"39mi E of Bloomington, IL",07/05/2026 08:06,637216
+4002,AMG,Antonio Jimenez,In Transit,"115mi SSW of St. Louis, MO",07/05/2026 08:09,538385
+4017,AMG,Fadi Yacoub,In Transit,"Cleveland, OH",07/05/2026 08:20,232397
+4014,AMG,Nawar Jammal,Off Duty,"St. Louis, MO",07/05/2026 08:52,481559
+1154,AMG,Samuel Mattei,In Transit,"45mi N of Omaha, NE",07/05/2026 09:56,380263
+4004,AMG,Ahmad Bawi,At Yard,"Romeoville, IL",07/05/2026 10:14,502388
+4019,AMG,Abdullah Gburi,In Transit,"Romeoville, IL",07/05/2026 11:13,256452
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/05/2026 13:45,469635
+1155,AMG,Terrence Whitfield,In Transit,"Amarillo, TX",07/05/2026 14:05,431832
+3059,AAA,Amir Tamimi,In Transit,"Romeoville, IL",07/05/2026 14:39,642320
+4007,AMG,Ilyas Wardah,In Transit,"Dallas, TX",07/05/2026 17:38,396235
+4015,AMG,BAHAA ZAINULABEDEEN,In Transit,"Richmond, VA",07/05/2026 17:52,453184
+4006,AMG,Daniel Moss,In Transit,"Salt Lake City, UT",07/05/2026 18:06,361795
+4001,AMG,,In Shop,"Dallas, TX",07/05/2026 18:58,526439
+3068,AAA,Adel Fouad,In Transit,"31mi S of Avon Lake, OH",07/05/2026 19:34,773699
+1140,AMG,Dwayne Carlisle,In Transit,"79mi N of Little Rock, AR",07/05/2026 19:52,504880
+1150,AMG,SARKIS YOUSEF,In Transit,"35mi SW of Avon Lake, OH",07/05/2026 20:04,713778
+4018,AMG,Haydar Khatib,In Transit,"Charlotte, NC",07/05/2026 20:32,236157
+4016,AMG,Hadi Jasem,In Transit,"Atlanta, GA",07/05/2026 20:35,362723
+1141,AMG,Grigor Kavanagh,In Transit,"Buffalo, NY",07/05/2026 20:48,713311
+3069,AAA,Ayouba Yerima,Off Duty,"Romeoville, IL",07/05/2026 21:44,639883
+4012,AAA,Bashar  Odisho,In Transit,"57mi WSW of Madison, WI",07/05/2026 21:50,652698
+4005,AMG,Yoan Castellanos,In Transit,"23mi SSW of Des Moines, IA",07/06/2026 05:48,383250
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/06/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/06/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/06/2026 06:00,
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Richmond, VA",07/06/2026 06:28,453184
+4001,AMG,Marcus Bramley,At Yard,"Romeoville, IL",07/06/2026 07:01,526439
+4018,AMG,Haydar Khatib,In Transit,"62mi ENE of Paducah, KY",07/06/2026 07:04,236630
+4012,AAA,Bashar Odisho,In Transit,"88mi SSW of Sioux Falls, SD",07/06/2026 07:08,653137
+4013,AAA,OSCAR FONTAINE,In Transit,"Cleveland, OH",07/06/2026 07:55,637627
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/06/2026 08:52,470005
+4002,AMG,Antonio Jimenez,In Transit,"Romeoville, IL",07/06/2026 09:32,538800
+1155,AMG,Terrence Whitfield,In Transit,"Amarillo, TX",07/06/2026 10:26,431832
+4007,AMG,ILYAS WARDAH,At Yard,"Romeoville, IL",07/06/2026 10:37,396235
+3028,AAA,Mateo Alonzo,In Transit,"36mi NW of Atlanta, GA",07/06/2026 11:03,870496
+4004,AMG,Ahmad Bawi,In Transit,"Columbus, OH",07/06/2026 12:20,502731
+4006,AMG,Daniel Moss,At Yard,"Romeoville, IL",07/06/2026 12:21,361795
+4016,AMG,Hadi Jasem,In Shop,"Romeoville, IL",07/06/2026 12:27,362723
+3069,AAA,  Ayouba Yerima ,Off Duty,"Romeoville, IL",07/06/2026 12:55,639883
+3068,AAA,Adel Fouad,In Transit,"Harrisburg, PA",07/06/2026 12:59,774026
+3059,AAA,Amir Tamimi,In Transit,"Romeoville, IL",07/06/2026 13:00,642320
+4014,AMG,Nawar Jammal,In Transit,"102mi NW of Little Rock, AR",07/06/2026 14:12,481882
+4019,AMG,Abdullah Gburi,At Yard,"Romeoville, IL",07/06/2026 16:21,256452
+4017,AMG,Fadi Yacoub,In Transit,"48mi SSE of Terre Haute, IN",07/06/2026 17:08,232800
+1140,AMG,Dwayne Carlisle,In Transit,"Dallas, TX",07/06/2026 17:45,505283
+4010,AMG,Rodney Marimon,In Transit,"Romeoville, IL",07/06/2026 18:23,363066
+1152,AMG,Milan Khoury,In Transit,,07/06/2026 18:56,490580
+1150,AMG,Sarkis Yousef,In Transit,"Romeoville, IL",07/06/2026 20:04,714127
+1141,AMG,Grigor Kavanagh,In Transit,"Richmond, VA",07/06/2026 20:51,713756
+1154,AMG,Samuel Mattei,In Transit,"138mi NNE of Denver, CO",07/06/2026 22:50,380748
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/07/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/07/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/07/2026 06:00,
+4005,AMG,Yoan Castellanos,In Transit,"Romeoville, IL",07/07/2026 06:36,383602
+4006,AMG,Daniel Moss,At Yard,"Romeoville, IL",07/07/2026 06:50,361795
+4002,AMG,Antonio Jimenez,In Transit,"Romeoville, IL",07/07/2026 07:23,538800
+1154,AMG,Samuel Mattei,In Transit,"Salt Lake City, UT",07/07/2026 08:02,381234
+1155,AMG,Terrence Whitfield,In Transit,"41mi WNW of Tulsa, OK",07/07/2026 09:12,432191
+1152,AMG,Milan Khoury,In Transit,"Shreveport, LA",07/07/2026 09:24,490580
+4004,AMG,Ahmad Bawi,In Transit,"41mi NNW of Effingham, IL",07/07/2026 09:53,503096
+3028,AAA,  Mateo Alonzo ,In Transit,"Orlando, FL",07/07/2026 11:14,871011
+4014,AMG,Nawar Jammal,In Transit,"Dallas, TX",07/07/2026 11:15,482205
+3059,AAA,Amir  Tamimi,In Transit,"49mi SW of Kansas City, MO",07/07/2026 11:42,642831
+3068,AAA,Adel Fouad,In Transit,"35mi SW of Avon Lake, OH",07/07/2026 13:21,774375
+1141,AMG,Grigor Kavanagh,In Transit,"58mi SSE of Lexington, KY",07/07/2026 14:33,714198
+4017,AMG,Fadi Yacoub,In Transit,"79mi N of Little Rock, AR",07/07/2026 14:45,233203
+4007,AMG,Ilyas  Wardah,At Yard,"Romeoville, IL",07/07/2026 14:57,396235
+1153,AMG,  Samir Polat ,In Transit,"Avon Lake, OH",07/07/2026 16:59,470005
+1140,AMG,Dwayne Carlisle,In Transit,"85mi WNW of Jackson, MS",07/07/2026 18:15,505644
+4013,AAA,Oscar Fontaine,In Transit,"32mi N of Effingham, IL",07/07/2026 18:20,638077
+4010,AMG,Rodney Marimon,In Transit,"Romeoville, IL",07/07/2026 18:50,363066
+4019,AMG,Abdullah Gburi,At Yard,"Romeoville, IL",07/07/2026 18:51,256452
+4016,AMG,Hadi Jasem,In Transit,"Omaha, NE",07/07/2026 19:12,363203
+4018,AMG,Haydar Khatib,In Transit,"Kansas City, MO",07/07/2026 19:51,237103
+4015,AMG,  Bahaa Zain ,At Yard,"Romeoville, IL",07/07/2026 20:33,453184
+3069,AAA,Ayouba  Yerima,In Transit,"35mi SW of Avon Lake, OH",07/07/2026 20:49,640232
+4001,AMG,Marcus Bramley,In Transit,"Louisville, KY",07/07/2026 21:02,526751
+1150,AMG,Sarkis Yousef,In Transit,"13mi WNW of Mount Vernon, IL",07/07/2026 22:38,714399
+4012,AAA,Bashar Odisho,At Yard,"145mi N of Denver, CO",07/07/2026 22:49,653576
+4007,AMG,Ilyas Wardah,At Yard,,07/08/2026 02:05,396235
+4013,AAA,Oscar Fontaine,In Transit,"88mi W of Springfield, MO",07/08/2026 07:06,638526
+1150,AMG,Sarkis Yousef,In Transit,"Memphis, TN",07/08/2026 07:10,714671
+4005,AMG,Yoan Castellanos,In Transit,"Romeoville, IL",07/08/2026 07:30,383602
+3028,AAA,Mateo Alonzo,In Transit,"Orlando, FL",07/08/2026 07:33,871011
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/08/2026 07:54,470375
+1155,AMG,TERRENCE WHITFIELD,In Transit,"97mi SW of St. Louis, MO",07/08/2026 07:59,432550
+4004,AMG,AHMAD BAWI,In Transit,"Kansas City, MO",07/08/2026 08:32,503462
+3069,AAA,Ayouba  Yerima,In Transit,"Harrisburg, PA",07/08/2026 08:40,640581
+3059,AAA,Amir Tamimi,In Transit,"Amarillo, TX",07/08/2026 08:59,643341
+1141,AMG,Grigor Kavanagh,In Transit,"108mi NNW of Memphis, TN",07/08/2026 10:01,714639
+4001,AMG,Marcus Bramley,In Transit,"77mi NE of Little Rock, AR",07/08/2026 10:20,527180
+1152,AMG,  Milan Khoury ,At Yard,"Romeoville, IL",07/08/2026 10:26,490580
+4017,AMG,Fadi Yacoub,In Transit,"Dallas, TX",07/08/2026 12:05,233606
+4002,AMG,Antonio Jimenez,In Transit,"27mi SE of Columbus, OH",07/08/2026 12:32,
+4007,AMG,Ilyas Wardah,At Yard,"Romeoville, IL",07/08/2026 12:58,396235
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/08/2026 14:20,363066
+4018,AMG,Haydar Khatib,In Transit,"Kansas City, MO",07/08/2026 14:52,237103
+4019,AMG,Abdullah Gburi,At Yard,"Romeoville, IL",07/08/2026 14:55,256452
+4015,AMG,Bahaa Zainulabedeen,At Yard,"Romeoville, IL",07/08/2026 16:33,453184
+4016,AMG,Hadi Jasem,In Transit,"Omaha, NE",07/08/2026 19:30,363203
+4006,AMG,Daniel Moss,In Transit,"Omaha, NE",07/08/2026 20:08,362276
+4014,AMG,Nawar Jammal,At Yard,"Romeoville, IL",07/08/2026 20:13,482205
+1140,AMG,  Dwayne Carlisle ,In Transit,"75mi SSE of Birmingham, AL",07/08/2026 21:12,506004
+4012,AAA,Bashar Odisho,In Transit,"Salt Lake City, UT",07/08/2026 21:13,654015
+1154,AMG,Samuel Mattei,In Shop,"Joliet, IL",07/08/2026 21:50,381234
+3068,AAA,Adel Fouad,In Transit,"Romeoville, IL",07/08/2026 22:13,774724
+1152,AMG,Milan Khoury,In Transit,"43mi SSW of Louisville, KY",07/09/2026 05:37,490924
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/09/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/09/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/09/2026 06:00,
+1140,AMG,Dwayne Carlisle,In Transit,"Savannah, GA",07/09/2026 06:34,506365
+1154,AMG,Samuel Mattei,In Transit,"Columbus, OH",07/09/2026 07:17,381573
+4014,AMG,Nawar  Jammal,In Transit,"43mi SSW of Louisville, KY",07/09/2026 08:41,482549
+1150,AMG,Sarkis Yousef,In Transit,"Memphis, TN",07/09/2026 09:50,714671
+4019,AMG,Abdullah Gburi,In Transit,"Toledo, OH",07/09/2026 10:18,
+3068,AAA,Adel Fouad,In Transit,"Romeoville, IL",07/09/2026 10:53,774724
+4004,AMG,Ahmad Bawi,In Transit,"63mi ENE of Amarillo, TX",07/09/2026 11:33,503957
+3069,AAA,Ayouba Yerima,Off Duty,"Harrisburg, PA",07/09/2026 11:34,640581
+4012,AAA,Bashar Odisho,In Transit,"Salt Lake City, UT",07/09/2026 11:41,654015
+3028,AAA,Mateo Alonzo,In Transit,"Atlanta, GA",07/09/2026 13:01,871484
+4002,AMG,Antonio Jimenez,In Transit,"Richmond, VA",07/09/2026 13:14,539548
+4006,AMG,Daniel  Moss,In Transit,"Omaha, NE",07/09/2026 13:45,362276
+3059,AAA,Amir  Tamimi,In Transit,"75mi ENE of Wichita, KS",07/09/2026 14:46,643782
+4001,AMG,Marcus Bramley,In Transit,"Dallas, TX",07/09/2026 15:45,527608
+4005,AMG,YOAN CASTELLANOS,In Transit,"45mi N of Omaha, NE",07/09/2026 18:42,384087
+4018,AMG,Haydar Khatib,In Transit,"Little Rock, AR",07/09/2026 19:14,237488
+1155,AMG,Terrence Whitfield,In Transit,"Louisville, KY",07/09/2026 19:18,432909
+4015,AMG,Bahaa Zainulabedeen,In Transit,"25mi W of Detroit, MI",07/09/2026 19:32,453467
+4017,AMG,Fadi Yacoub,In Transit,"85mi S of Lubbock, TX",07/09/2026 19:45,233942
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/09/2026 20:28,470375
+4016,AMG,Hadi Jasem,In Transit,"98mi N of Amarillo, TX",07/09/2026 21:24,363721
+4013,AAA,Oscar Fontaine,In Transit,"67mi SE of Amarillo, TX",07/09/2026 21:25,638975
+4007,AMG,Ilyas Wardah,In Transit,"65mi S of Louisville, KY",07/09/2026 21:41,396621
+1141,AMG,Grigor Kavanagh,In Transit,"Oklahoma City, OK",07/09/2026 22:14,715081
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/09/2026 22:29,363066
+1155,AMG,Terrence Whitfield,In Transit,"Louisville, KY",07/10/2026 05:51,432909
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/10/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/10/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/10/2026 06:00,
+4006,AMG,DANIEL MOSS,In Transit,"Oklahoma City, OK",07/10/2026 06:10,362758
+3069,AAA,Ayouba Yerima,UNKNOWN,"Harrisburg, PA",07/10/2026 06:14,640581
+1153,AMG,SAMIR POLAT,In Transit,"Avon Lake, OH",07/10/2026 06:35,470745
+4017,AMG,Fadi  Yacoub,In Transit,"El Paso, TX",07/10/2026 07:18,234279
+4018,AMG,Haydar Khatib,In Transit,"29mi S of St. Louis, MO",07/10/2026 07:30,237800
+4012,AAA,Bashar  Odisho,In Transit,"145mi SW of Denver, CO",07/10/2026 08:22,654409
+4014,AMG,Nawar Jammal,In Transit,"Atlanta, GA",07/10/2026 08:45,482892
+4013,AAA,Oscar Fontaine,In Transit,"El Paso, TX",07/10/2026 10:39,639424
+4019,AMG,Abdullah Gburi,In Transit,"Toledo, OH",07/10/2026 10:44,256729
+1150,AMG,Sarkis Yousef,In Transit,"Little Rock, AR",07/10/2026 10:53,714825
+1141,AMG,  Grigor Kavanagh ,In Transit,"Oklahoma City, OK",07/10/2026 13:35,715081
+4005,AMG,Yoan Castellanos,In Transit,"138mi NNE of Denver, CO",07/10/2026 13:38,384573
+1140,AMG,Dwayne Carlisle,In Transit,"Savannah, GA",07/10/2026 13:44,506365
+4015,AMG,BAHAA ZAIN,In Transit,"Buffalo, NY",07/10/2026 13:53,453749
+3068,AAA,Adel Fouad,In Transit,"Kansas City, MO",07/10/2026 14:21,775177
+4004,AMG,AHMAD BAWI,In Transit,"El Paso, TX",07/10/2026 15:41,504452
+1154,AMG,Samuel Mattei,In Transit,"Chicago, IL",07/10/2026 15:51,381898
+3059,AAA,  Amir Tamimi ,In Transit,"41mi WSW of Bloomington, IL",07/10/2026 16:12,644223
+4010,AMG,Rodney Marimon,In Transit,"29mi S of St. Louis, MO",07/10/2026 16:52,363377
+4001,AMG,Marcus Bramley,In Transit,"Dallas, TX",07/10/2026 17:18,527608
+3028,AAA,Mateo Alonzo,In Transit,"31mi SSW of Louisville, KY",07/10/2026 18:57,871832
+4002,AMG,Antonio Jimenez,In Transit,"Richmond, VA",07/10/2026 18:58,539548
+4016,AMG,Hadi Jasem,In Transit,"El Paso, TX",07/10/2026 19:50,364239
+1152,AMG,Milan Khoury,In Transit,"Atlanta, GA",07/10/2026 19:52,491267
+4007,AMG,Ilyas Wardah,In Transit,"80mi SE of Atlanta, GA",07/10/2026 22:43,397007
+4012,AAA,Bashar Odisho,In Transit,"Amarillo, TX",07/11/2026 05:31,654803
+4018,AMG,Haydar Khatib,In Transit,"Romeoville, IL",07/11/2026 05:54,238111
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/11/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/11/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/11/2026 06:00,
+1140,AMG,Dwayne Carlisle,In Transit,"Atlanta, GA",07/11/2026 06:19,506628
+4007,AMG,Ilyas Wardah,In Transit,"Orlando, FL",07/11/2026 06:48,397393
+3068,AAA,Adel Fouad,In Transit,"Kansas City, MO",07/11/2026 08:23,775177
+4017,AMG,Fadi Yacoub,In Transit,"El Paso, TX",07/11/2026 09:20,234279
+3069,AAA,Ayouba Yerima,Off Duty,"Harrisburg, PA",07/11/2026 09:40,640581
+4019,AMG,Abdullah Gburi,In Transit,"22mi SE of Effingham, IL",07/11/2026 09:40,257103
+3059,AAA,Amir Tamimi,In Transit,"Detroit, MI",07/11/2026 10:00,644664
+4004,AMG,  Ahmad Bawi ,In Transit,"El Paso, TX",07/11/2026 10:31,504452
+3028,AAA,Mateo Alonzo,At Yard,"Chicago, IL",07/11/2026 10:35,872179
+4005,AMG,Yoan  Castellanos,In Transit,"Salt Lake City, UT",07/11/2026 10:45,385059
+4013,AAA,Oscar Fontaine,In Transit,"120mi ENE of Lubbock, TX",07/11/2026 11:16,639917
+1155,AMG,Terrence Whitfield,Off Duty,"Louisville, KY",07/11/2026 11:43,432909
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/11/2026 11:44,470745
+4001,AMG,Marcus Bramley,In Transit,"35mi NE of Amarillo, TX",07/11/2026 12:13,528001
+4010,AMG,Rodney Marimon,In Transit,"Little Rock, AR",07/11/2026 13:34,363689
+4002,AMG,Antonio Jimenez,In Transit,"33mi NNW of Charlotte, NC",07/11/2026 13:47,539825
+4014,AMG,  Nawar Jammal ,In Transit,"43mi SE of Jackson, MS",07/11/2026 14:00,
+1141,AMG,Grigor Kavanagh,In Transit,"Houston, TX",07/11/2026 14:18,715569
+1154,AMG,Samuel Mattei,At Yard,"Romeoville, IL",07/11/2026 14:53,381898
+4006,AMG,Daniel Moss,In Transit,"54mi WSW of Memphis, TN",07/11/2026 17:20,363204
+1150,AMG,Sarkis Yousef,In Transit,"Little Rock, AR",07/11/2026 20:41,714825
+4015,AMG,Bahaa Zain,In Transit,"Buffalo, NY",07/11/2026 21:28,453749
+4016,AMG,Hadi Jasem,Off Duty,"El Paso, TX",07/11/2026 21:44,364239
+1152,AMG,Milan Khoury,In Transit,"Jacksonville, FL",07/11/2026 22:04,491603
+3068,AAA,Adel Fouad,In Transit,"Omaha, NE",07/12/2026 06:06,775372
+1152,AMG,Milan Khoury,In Transit,"173mi SE of Jackson, MS",07/12/2026 06:46,492088
+4014,AMG,Nawar Jammal,In Transit,"41mi E of Houston, TX",07/12/2026 06:47,483675
+1150,AMG,Sarkis Yousef,In Transit,"94mi NW of Chipley, FL",07/12/2026 07:25,715280
+4012,AAA,BASHAR ODISHO,In Transit,"57mi S of Tulsa, OK",07/12/2026 09:06,655195
+1140,AMG,Dwayne Carlisle,In Transit,"Atlanta, GA",07/12/2026 09:57,506628
+4013,AAA,  Oscar Fontaine ,In Transit,"52mi SSE of Springfield, MO",07/12/2026 12:03,640410
+4005,AMG,Yoan Castellanos,At Yard,"Romeoville, IL",07/12/2026 12:29,385059
+3028,AAA,Mateo Alonzo,In Transit,"Columbus, OH",07/12/2026 13:02,872504
+4019,AMG,Abdullah Gburi,In Transit,"83mi NNW of Little Rock, AR",07/12/2026 13:06,257477
+4016,AMG,Hadi Jasem,Off Duty,"El Paso, TX",07/12/2026 14:32,364239
+4007,AMG,Ilyas Wardah,In Transit,"66mi SW of Chipley, FL",07/12/2026 14:51,397771
+1154,AMG,Samuel Mattei,In Transit,"67mi N of Kansas City, MO",07/12/2026 15:25,382318
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/12/2026 16:41,471114
+1155,AMG,Terrence Whitfield,Off Duty,"Louisville, KY",07/12/2026 16:52,432909
+1141,AMG,Grigor Kavanagh,In Transit,"57mi SE of Little Rock, AR",07/12/2026 17:06,716004
+4002,AMG,Antonio Jimenez,In Transit,"Atlanta, GA",07/12/2026 17:21,540102
+4018,AMG,Haydar Khatib,In Transit,"Romeoville, IL",07/12/2026 17:41,238111
+4017,AMG,Fadi Yacoub,In Transit,"152mi SE of Lubbock, TX",07/12/2026 18:22,234712
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/12/2026 18:55,363689
+3069,AAA,Ayouba Yerima,Off Duty,,07/12/2026 19:28,640581
+4006,AMG,Daniel Moss,In Transit,"Atlanta, GA",07/12/2026 20:09,363650
+4015,AMG,Bahaa Zain,In Transit,"36mi N of Chicago, IL",07/12/2026 20:41,454268
+4004,AMG,Ahmad Bawi,In Shop,"Dallas, TX",07/12/2026 20:56,504452
+3059,AAA,Amir Tamimi,In Transit,"70mi E of Mount Vernon, IL",07/12/2026 21:33,645099
+4001,AMG,Marcus Bramley,In Transit,"127mi SW of Denver, CO",07/12/2026 22:31,528394
+4013,AAA,Oscar Fontaine,In Transit,,07/13/2026 02:05,640902
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Omaha, NE",07/13/2026 05:14,454788
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/13/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/13/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/13/2026 06:00,
+4010,AMG,Rodney Marimon,In Transit,"Louisville, KY",07/13/2026 06:05,364002
+4001,AMG,Marcus Bramley,In Transit,"Salt Lake City, UT",07/13/2026 06:06,528787
+1150,AMG,Sarkis Yousef,In Transit,"Orlando, FL",07/13/2026 07:29,715735
+4002,AMG,ANTONIO JIMENEZ,In Transit,"70mi SW of Mount Vernon, IL",07/13/2026 08:33,540584
+1141,AMG,Grigor Kavanagh,In Transit,"70mi E of Mount Vernon, IL",07/13/2026 09:23,716439
+4012,AAA,Bashar  Odisho,In Transit,"Memphis, TN",07/13/2026 10:14,655587
+4007,AMG,Ilyas Wardah,In Transit,"93mi WSW of Jackson, MS",07/13/2026 10:52,
+4019,AMG,Abdullah Gburi,In Transit,"Dallas, TX",07/13/2026 11:02,257852
+4018,AMG,Haydar Khatib,Off Duty,"Romeoville, IL",07/13/2026 11:37,238111
+4016,AMG,Hadi Jasem,Off Duty,"El Paso, TX",07/13/2026 11:41,364239
+3068,AAA,,In Transit,"Omaha, NE",07/13/2026 11:53,775372
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/13/2026 12:46,471484
+4005,AMG,Yoan Castellanos,At Yard,"Romeoville, IL",07/13/2026 13:53,385059
+1155,AMG,Terrence Whitfield,Off Duty,"Louisville, KY",07/13/2026 14:46,432909
+1140,AMG,Dwayne Carlisle,In Transit,"43mi SSW of Louisville, KY",07/13/2026 15:11,506971
+4004,AMG,Ahmad  Bawi,Off Duty,"Dallas, TX",07/13/2026 16:02,504452
+1154,AMG,Samuel Mattei,In Transit,"189mi W of Wichita, KS",07/13/2026 17:44,382739
+4017,AMG,Fadi Yacoub,In Transit,"62mi SSW of Shreveport, LA",07/13/2026 17:51,235146
+3069,AAA,Ayouba Yerima,Off Duty,"Harrisburg, PA",07/13/2026 18:24,640581
+4013,AAA,Oscar Fontaine,In Transit,"Louisville, KY",07/13/2026 18:39,640902
+3059,AAA,,In Transit,"57mi SE of Little Rock, AR",07/13/2026 18:54,645534
+4014,AMG,Nawar Jammal,In Transit,"Laredo, TX",07/13/2026 20:45,484067
+3028,AAA,Mateo Alonzo,In Transit,"Columbus, OH",07/13/2026 20:50,872504
+4006,AMG,Daniel Moss,In Transit,"Columbus, OH",07/13/2026 21:08,364164
+1152,AMG,Milan Khoury,In Transit,,07/13/2026 22:30,492572
+3068,AAA,Adel Fouad,In Transit,,07/14/2026 02:05,775685
+4017,AMG,Fadi Yacoub,In Transit,"135mi W of Chipley, FL",07/14/2026 05:03,235580
+4018,AMG,Haydar Khatib,Off Duty,"Romeoville, IL",07/14/2026 05:51,238111
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/14/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/14/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/14/2026 06:00,
+4001,AMG,Marcus Bramley,In Transit,"31mi SSW of Denver, CO",07/14/2026 06:02,529220
+3068,AAA,Adel Fouad,In Transit,"75mi NNE of Springfield, MO",07/14/2026 07:32,775685
+1150,AMG,Sarkis Yousef,In Transit,"Orlando, FL",07/14/2026 09:49,715735
+3028,AAA,Mateo Alonzo,In Transit,"Chicago, IL",07/14/2026 09:49,872830
+4002,AMG,ANTONIO JIMENEZ,In Transit,"Omaha, NE",07/14/2026 09:56,541066
+1154,AMG,Samuel Mattei,In Transit,"59mi N of Albuquerque, NM",07/14/2026 10:14,383159
+4004,AMG,Ahmad Bawi,Off Duty,"Dallas, TX",07/14/2026 10:21,
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/14/2026 11:27,471484
+1152,AMG,Milan Khoury,In Transit,"Houston, TX",07/14/2026 11:55,492572
+3059,AAA,Amir Tamimi,In Transit,"Houston, TX",07/14/2026 13:23,645969
+1140,AMG,Dwayne Carlisle,In Transit,"Romeoville, IL",07/14/2026 13:27,507315
+4010,AMG,Rodney Marimon,In Transit,"96mi ESE of Columbus, OH",07/14/2026 14:03,364293
+4006,AMG,Daniel Moss,In Transit,"Romeoville, IL",07/14/2026 14:08,364507
+4013,AAA,Oscar Fontaine,In Transit,"23mi NNE of Memphis, TN",07/14/2026 14:29,641256
+3069,AAA,Ayouba Yerima,In Transit,"40mi ENE of Greensboro, NC",07/14/2026 16:45,640943
+4005,AMG,Yoan Castellanos,In Transit,"Kansas City, MO",07/14/2026 17:05,385512
+4015,AMG,Bahaa Zainulabedeen,In Transit,"49mi SSE of Tulsa, OK",07/14/2026 17:05,455257
+4012,AAA,Bashar Odisho,In Transit,"112mi SSW of Davenport, IA",07/14/2026 17:59,656000
+1141,AMG,Grigor Kavanagh,In Transit,"Detroit, MI",07/14/2026 18:05,716874
+4007,AMG,Ilyas Wardah,In Transit,"Dallas, TX",07/14/2026 18:31,398527
+4014,AMG,Nawar Jammal,In Transit,"Laredo, TX",07/14/2026 19:13,484067
+1155,AMG,Terrence Whitfield,In Transit,"96mi ESE of Columbus, OH",07/14/2026 20:04,433201
+4019,AMG,Abdullah Gburi,In Transit,"Little Rock, AR",07/14/2026 21:27,258197
+4016,AMG,Hadi Jasem,In Transit,"41mi W of Amarillo, TX",07/14/2026 22:31,364626
+3059,AAA,Amir Tamimi,At Yard,"Romeoville, IL",07/15/2026 05:48,645969
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/15/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/15/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/15/2026 06:00,
+3068,AAA,Adel Fouad,In Transit,"Memphis, TN",07/15/2026 06:15,775997
+4004,AMG,Ahmad Bawi,Off Duty,"Dallas, TX",07/15/2026 06:15,504452
+4005,AMG,Yoan Castellanos,In Transit,"82mi N of Memphis, TN",07/15/2026 06:15,385886
+4006,AMG,  Daniel Moss ,In Transit,"Romeoville, IL",07/15/2026 06:34,364507
+4016,AMG,Hadi Jasem,In Transit,"75mi NW of Wichita, KS",07/15/2026 07:04,365012
+4001,AMG,Marcus Bramley,In Transit,"83mi W of Wichita, KS",07/15/2026 07:11,529653
+4017,AMG,Fadi Yacoub,In Transit,"Jacksonville, FL",07/15/2026 10:24,236013
+4010,AMG,Rodney Marimon,In Transit,"Harrisburg, PA",07/15/2026 10:26,364585
+1155,AMG,Terrence Whitfield,In Transit,"Harrisburg, PA",07/15/2026 11:35,433492
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/15/2026 12:16,471854
+4012,AAA,Bashar Odisho,In Transit,"Minneapolis, MN",07/15/2026 13:31,656413
+1152,AMG,Milan Khoury,In Transit,"174mi NW of San Antonio, TX",07/15/2026 13:43,492969
+1140,AMG,Dwayne Carlisle,In Transit,"Grand Rapids, MI",07/15/2026 13:56,507496
+4019,AMG,Abdullah Gburi,In Transit,"Little Rock, AR",07/15/2026 14:03,258197
+1141,AMG,Grigor Kavanagh,In Transit,"Detroit, MI",07/15/2026 14:13,716874
+4018,AMG,  Haydar Khatib ,Off Duty,"Romeoville, IL",07/15/2026 16:02,238111
+4007,AMG,Ilyas Wardah,In Transit,"Dallas, TX",07/15/2026 16:32,398527
+4002,AMG,Antonio Jimenez,In Transit,"Romeoville, IL",07/15/2026 16:34,541546
+4013,AAA,Oscar Fontaine,In Transit,"Shreveport, LA",07/15/2026 16:40,641609
+4014,AMG,Nawar Jammal,In Transit,"53mi ESE of Dallas, TX",07/15/2026 17:15,484538
+3028,AAA,Mateo Alonzo,In Transit,"Chicago, IL",07/15/2026 17:19,872830
+1150,AMG,Sarkis Yousef,Off Duty,"Orlando, FL",07/15/2026 17:27,
+1154,AMG,Samuel Mattei,In Transit,"Phoenix, AZ",07/15/2026 18:33,383579
+3069,AAA,Ayouba Yerima,In Transit,"Savannah, GA",07/15/2026 22:06,641304
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Houston, TX",07/15/2026 22:29,455726
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/16/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/16/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/16/2026 06:00,
+4001,AMG,Marcus Bramley,In Transit,"53mi NNW of Little Rock, AR",07/16/2026 06:00,530086
+4005,AMG,Yoan Castellanos,In Transit,"67mi E of Birmingham, AL",07/16/2026 06:26,386259
+3059,AAA,Amir Tamimi,In Transit,"Kansas City, MO",07/16/2026 06:51,646422
+4006,AMG,Daniel Moss,In Transit,"Detroit, MI",07/16/2026 07:26,364818
+3028,AAA,Mateo Alonzo,In Transit,"23mi SSW of Avon Lake, OH",07/16/2026 08:46,873166
+1150,AMG,SARKIS YOUSEF,Off Duty,"Orlando, FL",07/16/2026 09:14,715735
+4002,AMG,Antonio Jimenez,In Transit,"Cleveland, OH",07/16/2026 11:05,541937
+4017,AMG,Fadi Yacoub,In Transit,"36mi SSE of Atlanta, GA",07/16/2026 11:11,236308
+4018,AMG,Haydar Khatib,Off Duty,"Romeoville, IL",07/16/2026 12:01,238111
+4015,AMG,Bahaa Zain,In Transit,"71mi SW of Jackson, MS",07/16/2026 13:07,456060
+4013,AAA,Oscar Fontaine,In Transit,"Shreveport, LA",07/16/2026 13:37,641609
+1152,AMG,Milan  Khoury,In Transit,"El Paso, TX",07/16/2026 13:58,493367
+3068,AAA,Adel Fouad,Off Duty,"Memphis, TN",07/16/2026 14:19,775997
+4004,AMG,Ahmad Bawi,In Transit,"33mi E of Springfield, MO",07/16/2026 14:25,504911
+1141,AMG,Grigor Kavanagh,In Transit,"113mi W of Roanoke, VA",07/16/2026 14:54,717296
+4019,AMG,Abdullah Gburi,In Transit,"Nashville, TN",07/16/2026 15:10,258580
+4014,AMG,Nawar Jammal,In Transit,"67mi E of Springfield, MO",07/16/2026 16:53,485009
+3069,AAA,AYOUBA YERIMA,In Transit,"Savannah, GA",07/16/2026 18:24,641304
+1140,AMG,Dwayne Carlisle,In Transit,,07/16/2026 18:33,507496
+1155,AMG,Terrence Whitfield,In Transit,"17mi NNE of Columbus, OH",07/16/2026 19:00,433863
+4007,AMG,Ilyas Wardah,In Transit,"116mi NW of Memphis, TN",07/16/2026 19:31,398998
+1154,AMG,Samuel Mattei,In Transit,"Phoenix, AZ",07/16/2026 21:09,383579
+4012,AAA,Bashar Odisho,In Transit,"Minneapolis, MN",07/16/2026 21:35,656413
+4016,AMG,  Hadi Jasem ,In Transit,"Des Moines, IA",07/16/2026 21:45,365398
+4010,AMG,Rodney Marimon,In Transit,"126mi SSE of Columbus, OH",07/16/2026 22:07,364943
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/16/2026 22:10,471854
+1155,AMG,Terrence Whitfield,In Transit,"48mi NNW of Effingham, IL",07/17/2026 05:26,434234
+4012,AAA,Bashar Odisho,In Transit,"36mi WSW of Kansas City, MO",07/17/2026 05:35,656923
+4010,AMG,Rodney Marimon,In Transit,"Nashville, TN",07/17/2026 06:56,365302
+4007,AMG,ILYAS WARDAH,In Transit,"40mi E of Indianapolis, IN",07/17/2026 07:12,399469
+4016,AMG,Hadi Jasem,In Transit,"Des Moines, IA",07/17/2026 07:15,365398
+1141,AMG,Grigor Kavanagh,In Transit,"Savannah, GA",07/17/2026 07:19,717719
+4017,AMG,Fadi Yacoub,In Transit,"Nashville, TN",07/17/2026 08:01,236603
+4006,AMG,Daniel Moss,At Yard,"Romeoville, IL",07/17/2026 09:24,364818
+1150,AMG,Sarkis Yousef,In Transit,"135mi WSW of Chipley, FL",07/17/2026 10:16,716181
+1152,AMG,Milan Khoury,In Transit,"152mi SE of Lubbock, TX",07/17/2026 10:57,493801
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/17/2026 11:13,472224
+4014,AMG,Nawar Jammal,In Transit,"Chicago, IL",07/17/2026 11:44,485481
+3068,AAA,  Adel Fouad ,Off Duty,"Memphis, TN",07/17/2026 13:47,775997
+4013,AAA,Oscar Fontaine,In Transit,"109mi SSW of St. Louis, MO",07/17/2026 14:14,642033
+3028,AAA,Mateo Alonzo,In Transit,"Harrisburg, PA",07/17/2026 15:44,873502
+3059,AAA,Amir Tamimi,In Transit,"Kansas City, MO",07/17/2026 17:53,646422
+4019,AMG,Abdullah Gburi,In Transit,"Nashville, TN",07/17/2026 18:07,258580
+4002,AMG,ANTONIO JIMENEZ,In Transit,"Cleveland, OH",07/17/2026 18:41,541937
+4018,AMG,Haydar Khatib,In Transit,"Detroit, MI",07/17/2026 18:43,238422
+1140,AMG,Dwayne Carlisle,In Transit,"67mi SW of Bloomington, IL",07/17/2026 19:12,507861
+4005,AMG,Yoan Castellanos,In Transit,"Jacksonville, FL",07/17/2026 20:26,386633
+1154,AMG,Samuel Mattei,In Transit,"61mi NNE of Albuquerque, NM",07/17/2026 21:34,384010
+3069,AAA,Ayouba Yerima,In Transit,"23mi ESE of Birmingham, AL",07/17/2026 21:39,641686
+4015,AMG,Bahaa  Zain,In Transit,"Birmingham, AL",07/17/2026 21:41,456394
+4001,AMG,Marcus Bramley,In Transit,"39mi SSW of Birmingham, AL",07/17/2026 22:19,530519
+4004,AMG,Ahmad Bawi,In Transit,"Romeoville, IL",07/17/2026 22:52,505369
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/18/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/18/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/18/2026 06:00,
+4013,AAA,Oscar Fontaine,In Transit,"Gary, IN",07/18/2026 06:11,642457
+4014,AMG,Nawar Jammal,In Transit,"Chicago, IL",07/18/2026 06:20,485481
+4012,AAA,Bashar Odisho,In Transit,"Dallas, TX",07/18/2026 07:37,657433
+4007,AMG,Ilyas Wardah,In Transit,"Buffalo, NY",07/18/2026 07:44,399940
+3059,AAA,Amir Tamimi,In Transit,"106mi ESE of Tulsa, OK",07/18/2026 07:51,646692
+4005,AMG,Yoan  Castellanos,Off Duty,"Jacksonville, FL",07/18/2026 08:27,386633
+1150,AMG,Sarkis Yousef,In Transit,"120mi NE of Houston, TX",07/18/2026 09:26,716627
+3068,AAA,Adel Fouad,Off Duty,"Memphis, TN",07/18/2026 09:42,775997
+1141,AMG,Grigor  Kavanagh,In Transit,"Savannah, GA",07/18/2026 09:48,717719
+1155,AMG,Terrence Whitfield,In Transit,"Kansas City, MO",07/18/2026 09:48,434605
+1140,AMG,Dwayne Carlisle,In Transit,"64mi S of Springfield, MO",07/18/2026 11:19,
+3028,AAA,Mateo Alonzo,In Transit,"31mi ENE of Lexington, KY",07/18/2026 13:43,873981
+4018,AMG,HAYDAR KHATIB,At Yard,"Romeoville, IL",07/18/2026 14:12,238422
+4019,AMG,Abdullah Gburi,In Transit,"Little Rock, AR",07/18/2026 15:25,
+4016,AMG,Hadi Jasem,In Transit,"Omaha, NE",07/18/2026 15:51,365542
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Birmingham, AL",07/18/2026 16:32,456394
+4002,AMG,Antonio Jimenez,In Transit,"19mi WNW of Louisville, KY",07/18/2026 16:34,
+1152,AMG,Milan Khoury,In Transit,"62mi SSW of Shreveport, LA",07/18/2026 16:49,494234
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/18/2026 17:54,472224
+4010,AMG,Rodney Marimon,In Transit,"Nashville, TN",07/18/2026 18:05,365302
+4017,AMG,Fadi Yacoub,In Transit,"Nashville, TN",07/18/2026 19:02,236603
+3069,AAA,Ayouba Yerima,In Transit,"25mi ESE of Little Rock, AR",07/18/2026 19:43,642068
+4004,AMG,Ahmad Bawi,In Transit,"43mi SSW of Louisville, KY",07/18/2026 19:53,505712
+4006,AMG,Daniel  Moss,In Transit,"90mi ESE of Kansas City, MO",07/18/2026 20:46,365209
+1154,AMG,Samuel Mattei,In Transit,"170mi WNW of Wichita, KS",07/18/2026 21:37,384441
+4001,AMG,Marcus Bramley,In Transit,"Jacksonville, FL",07/18/2026 22:38,530952
+4017,AMG,Fadi Yacoub,In Transit,"Gary, IN",07/19/2026 05:57,237047
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/19/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/19/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/19/2026 06:00,
+1150,AMG,Sarkis Yousef,In Transit,"159mi WNW of Austin, TX",07/19/2026 07:00,717074
+3068,AAA,Adel  Fouad,At Yard,"Romeoville, IL",07/19/2026 07:31,775997
+4014,AMG,Nawar Jammal,In Transit,"Detroit, MI",07/19/2026 07:54,485760
+4016,AMG,Hadi Jasem,In Transit,"Milwaukee, WI",07/19/2026 08:30,366048
+4007,AMG,Ilyas Wardah,In Transit,"Buffalo, NY",07/19/2026 08:55,399940
+3069,AAA,Ayouba Yerima,In Transit,"Oklahoma City, OK",07/19/2026 09:09,642449
+4019,AMG,Abdullah Gburi,In Transit,"Little Rock, AR",07/19/2026 09:41,258964
+4018,AMG,Haydar Khatib,At Yard,"Romeoville, IL",07/19/2026 10:35,238422
+1154,AMG,Samuel Mattei,In Transit,"73mi NNE of Kansas City, MO",07/19/2026 10:36,384872
+1155,AMG,Terrence Whitfield,In Transit,"26mi N of Bloomington, IL",07/19/2026 10:56,434984
+3028,AAA,Mateo Alonzo,In Transit,"45mi NW of Memphis, TN",07/19/2026 11:20,874460
+4012,AAA,Bashar Odisho,At Yard,"Romeoville, IL",07/19/2026 14:00,657433
+1140,AMG,Dwayne Carlisle,In Transit,"Dallas, TX",07/19/2026 14:41,508591
+4001,AMG,Marcus Bramley,In Transit,"82mi W of Charlotte, NC",07/19/2026 14:44,531347
+3059,AAA,Amir Tamimi,In Transit,"Shreveport, LA",07/19/2026 15:45,646961
+1152,AMG,Milan Khoury,In Transit,"135mi W of Chipley, FL",07/19/2026 16:41,494668
+4013,AAA,Oscar Fontaine,In Transit,"52mi E of Springfield, MO",07/19/2026 17:02,642929
+4005,AMG,Yoan  Castellanos,Off Duty,"Jacksonville, FL",07/19/2026 18:37,386633
+1141,AMG,Grigor Kavanagh,In Transit,"33mi SSE of Lexington, KY",07/19/2026 18:39,718216
+4002,AMG,Antonio Jimenez,In Transit,"Memphis, TN",07/19/2026 18:51,542680
+4004,AMG,Ahmad Bawi,In Transit,"Atlanta, GA",07/19/2026 19:23,506056
+4010,AMG,Rodney Marimon,In Shop,"Nashville, TN",07/19/2026 19:52,365302
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/19/2026 20:08,472594
+4006,AMG,Daniel Moss,In Transit,"Oklahoma City, OK",07/19/2026 21:32,365601
+4015,AMG,  Bahaa Zainulabedeen ,In Transit,"81mi NW of Live Oak, FL",07/19/2026 21:46,456672
+4013,AAA,  Oscar Fontaine ,In Transit,"Dallas, TX",07/20/2026 05:04,643401
+4015,AMG,Bahaa Zainulabedeen,In Transit,"Orlando, FL",07/20/2026 05:49,456950
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/20/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/20/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/20/2026 06:00,
+1154,AMG,Samuel Mattei,In Transit,"Gary, IN",07/20/2026 06:44,385303
+3068,AAA,Adel Fouad,At Yard,"Romeoville, IL",07/20/2026 06:55,775997
+1141,AMG,Grigor Kavanagh,In Transit,"Milwaukee, WI",07/20/2026 09:37,718714
+4016,AMG,Hadi Jasem,In Transit,"Milwaukee, WI",07/20/2026 09:42,366048
+3059,AAA,Amir Tamimi,Off Duty,"Shreveport, LA",07/20/2026 10:44,646961
+4010,AMG,Rodney Marimon,In Transit,"55mi SSW of Memphis, TN",07/20/2026 11:00,365579
+4007,AMG,Ilyas Wardah,In Transit,"23mi N of Fort Wayne, IN",07/20/2026 11:19,400334
+1150,AMG,Sarkis Yousef,In Transit,"El Paso, TX",07/20/2026 11:33,717520
+4004,AMG,AHMAD BAWI,In Transit,"Atlanta, GA",07/20/2026 12:30,506056
+3069,AAA,Ayouba Yerima,In Transit,"82mi N of Little Rock, AR",07/20/2026 13:07,642805
+4005,AMG,  Yoan Castellanos ,Off Duty,"Jacksonville, FL",07/20/2026 13:23,386633
+4002,AMG,Antonio Jimenez,In Transit,"Memphis, TN",07/20/2026 14:43,542680
+4006,AMG,Daniel Moss,In Transit,"Oklahoma City, OK",07/20/2026 14:58,365601
+1153,AMG,Samir Polat,At Yard,"Romeoville, IL",07/20/2026 15:33,472594
+4014,AMG,Nawar Jammal,In Transit,"Detroit, MI",07/20/2026 15:47,485760
+4018,AMG,  Haydar Khatib ,In Transit,"Columbus, OH",07/20/2026 15:54,238765
+4017,AMG,Fadi Yacoub,In Transit,"Gary, IN",07/20/2026 16:02,237047
+1152,AMG,Milan Khoury,In Transit,"Jacksonville, FL",07/20/2026 16:07,495101
+4019,AMG,Abdullah Gburi,ON-DUTY,"38mi SE of Oklahoma City, OK",07/20/2026 17:38,259283
+4012,AAA,Bashar  Odisho,In Transit,"25mi W of Detroit, MI",07/20/2026 17:41,657715
+4001,AMG,Marcus Bramley,In Transit,"Columbus, OH",07/20/2026 19:05,531742
+3028,AAA,Mateo Alonzo,In Transit,"Dallas, TX",07/20/2026 19:50,874938
+1140,AMG,Dwayne Carlisle,In Transit,"Dallas, TX",07/20/2026 22:00,508591
+1155,AMG,Terrence Whitfield,In Transit,"Detroit, MI",07/20/2026 22:50,435364
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/21/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/21/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/21/2026 06:00,
+4004,AMG,Ahmad Bawi,In Transit,"88mi SSE of Little Rock, AR",07/21/2026 06:01,506563
+3068,AAA,Adel Fouad,In Transit,"35mi SW of Avon Lake, OH",07/21/2026 06:13,776346
+4001,AMG,Marcus Bramley,In Transit,"Atlanta, GA",07/21/2026 06:44,532256
+4002,AMG,ANTONIO JIMENEZ,In Transit,"97mi SE of Nashville, TN",07/21/2026 07:01,542987
+4012,AAA,Bashar Odisho,In Transit,"Buffalo, NY",07/21/2026 07:33,657997
+4015,AMG,Bahaa  Zainulabedeen,In Transit,"67mi ESE of Atlanta, GA",07/21/2026 07:51,457369
+1152,AMG,Milan Khoury,In Transit,"Jacksonville, FL",07/21/2026 08:01,495101
+4005,AMG,Yoan Castellanos,Off Duty,"Jacksonville, FL",07/21/2026 10:06,386633
+4013,AAA,  Oscar Fontaine ,In Transit,"Dallas, TX",07/21/2026 10:07,643401
+4006,AMG,Daniel Moss,In Transit,"16mi WNW of Lubbock, TX",07/21/2026 10:51,365941
+1141,AMG,Grigor Kavanagh,In Transit,"Milwaukee, WI",07/21/2026 12:34,718714
+4019,AMG,  Abdullah Gburi ,In Transit,"Amarillo, TX",07/21/2026 12:38,259602
+1153,AMG,Samir Polat,At Yard,"Romeoville, IL",07/21/2026 12:42,472594
+3059,AAA,AMIR TAMIMI,Off Duty,"Shreveport, LA",07/21/2026 13:40,646961
+1155,AMG,Terrence Whitfield,In Transit,"Detroit, MI",07/21/2026 14:39,435364
+4016,AMG,Hadi Jasem,In Transit,"49mi SW of Davenport, IA",07/21/2026 15:06,366309
+4017,AMG,Fadi Yacoub,In Transit,"Milwaukee, WI",07/21/2026 15:51,237170
+3069,AAA,Ayouba Yerima,In Transit,"Nashville, TN",07/21/2026 16:38,643161
+1140,AMG,Dwayne Carlisle,In Transit,"77mi NE of Little Rock, AR",07/21/2026 17:01,509019
+1150,AMG,Sarkis Yousef,In Transit,"El Paso, TX",07/21/2026 17:51,717520
+3028,AAA,Mateo Alonzo,In Transit,"Dallas, TX",07/21/2026 19:19,874938
+4014,AMG,Nawar Jammal,In Transit,"31mi ENE of Effingham, IL",07/21/2026 19:24,486153
+4018,AMG,Haydar Khatib,In Transit,"Columbus, OH",07/21/2026 19:55,238765
+4007,AMG,Ilyas Wardah,In Transit,"81mi NNW of St. Louis, MO",07/21/2026 20:26,400728
+4010,AMG,Rodney Marimon,In Transit,"Shreveport, LA",07/21/2026 21:20,365856
+1154,AMG,Samuel Mattei,In Transit,"Grand Rapids, MI",07/21/2026 21:55,385454
+1152,AMG,Milan Khoury,In Transit,"74mi WNW of Chipley, FL",07/22/2026 05:19,495458
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/22/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/22/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/22/2026 06:00,
+4017,AMG,Fadi Yacoub,In Transit,"Milwaukee, WI",07/22/2026 07:02,237170
+4014,AMG,Nawar Jammal,In Transit,"84mi SSE of Springfield, MO",07/22/2026 07:29,486546
+4013,AAA,Oscar Fontaine,In Transit,"118mi WSW of Jackson, MS",07/22/2026 07:59,643762
+4002,AMG,  Antonio Jimenez ,In Transit,"Charlotte, NC",07/22/2026 08:12,543293
+3059,AAA,Amir Tamimi,Off Duty,"Shreveport, LA",07/22/2026 09:47,
+1154,AMG,Samuel Mattei,In Transit,"Grand Rapids, MI",07/22/2026 09:50,385454
+1140,AMG,Dwayne Carlisle,In Transit,"Louisville, KY",07/22/2026 10:35,509448
+1150,AMG,Sarkis Yousef,Off Duty,"El Paso, TX",07/22/2026 10:53,717520
+1155,AMG,Terrence  Whitfield,Off Duty,"Detroit, MI",07/22/2026 11:26,435364
+3068,AAA,Adel Fouad,In Transit,"Harrisburg, PA",07/22/2026 11:49,776695
+4015,AMG,Bahaa Zainulabedeen,In Transit,"17mi E of Louisville, KY",07/22/2026 12:17,457788
+1141,AMG,Grigor Kavanagh,In Transit,"64mi NNE of Springfield, MO",07/22/2026 12:29,719220
+4012,AAA,Bashar Odisho,Off Duty,"Buffalo, NY",07/22/2026 13:18,657997
+4004,AMG,Ahmad Bawi,In Transit,"142mi W of Dallas, TX",07/22/2026 14:05,507069
+4018,AMG,Haydar Khatib,In Transit,"65mi SW of Louisville, KY",07/22/2026 14:39,239065
+3028,AAA,Mateo Alonzo,In Transit,"36mi WSW of Kansas City, MO",07/22/2026 14:49,875448
+1153,AMG,Samir Polat,Off Duty,"Romeoville, IL",07/22/2026 15:08,472594
+3069,AAA,Ayouba Yerima,In Transit,"Nashville, TN",07/22/2026 16:57,643161
+4007,AMG,Ilyas Wardah,In Transit,"43mi ESE of Wichita, KS",07/22/2026 17:06,401122
+4016,AMG,Hadi Jasem,In Transit,"Kansas City, MO",07/22/2026 17:06,366569
+4010,AMG,Rodney Marimon,In Transit,"23mi NNE of Memphis, TN",07/22/2026 18:42,366210
+4006,AMG,Daniel Moss,In Transit,"El Paso, TX",07/22/2026 19:36,366280
+4001,AMG,Marcus Bramley,At Yard,"Romeoville, IL",07/22/2026 20:05,532256
+4019,AMG,ABDULLAH GBURI,In Transit,"79mi S of Tulsa, OK",07/22/2026 21:07,259994
+4005,AMG,Yoan Castellanos,At Yard,"Romeoville, IL",07/22/2026 22:44,386633
+4017,AMG,Fadi Yacoub,At Yard,"Romeoville, IL",07/23/2026 05:37,237170
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/23/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/23/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/23/2026 06:00,
+1152,AMG,Milan Khoury,In Transit,"87mi W of Jackson, MS",07/23/2026 06:52,495815
+4002,AMG,ANTONIO JIMENEZ,In Transit,"Charlotte, NC",07/23/2026 07:17,543293
+4015,AMG,Bahaa Zainulabedeen,At Yard,"Milwaukee, WI",07/23/2026 07:37,458207
+3069,AAA,Ayouba Yerima,In Shop,"Nashville, TN",07/23/2026 08:54,643161
+4012,AAA,Bashar Odisho,Off Duty,"Buffalo, NY",07/23/2026 09:18,657997
+4014,AMG,Nawar Jammal,In Transit,"Dallas, TX",07/23/2026 10:08,486940
+4018,AMG,Haydar Khatib,In Transit,"Memphis, TN",07/23/2026 10:40,239366
+1141,AMG,  Grigor Kavanagh ,In Transit,"Dallas, TX",07/23/2026 11:22,719726
+4004,AMG,Ahmad Bawi,In Transit,"El Paso, TX",07/23/2026 11:51,507576
+1153,AMG,Samir Polat,Off Duty,"Romeoville, IL",07/23/2026 12:41,472594
+4001,AMG,MARCUS BRAMLEY,At Yard,"Romeoville, IL",07/23/2026 14:16,532256
+1140,AMG,  Dwayne Carlisle ,In Transit,"Louisville, KY",07/23/2026 14:33,509448
+4005,AMG,Yoan Castellanos,At Yard,"Romeoville, IL",07/23/2026 14:33,386633
+1155,AMG,Terrence Whitfield,Off Duty,,07/23/2026 15:01,435364
+3028,AAA,Mateo Alonzo,In Transit,"Minneapolis, MN",07/23/2026 15:01,875958
+4013,AAA,Oscar Fontaine,In Transit,"117mi SW of Chipley, FL",07/23/2026 15:18,644122
+4010,AMG,Rodney Marimon,In Transit,"Louisville, KY",07/23/2026 16:12,366563
+4006,AMG,Daniel Moss,In Transit,"98mi N of Amarillo, TX",07/23/2026 17:27,366798
+3059,AAA,Amir Tamimi,In Transit,"50mi NW of Birmingham, AL",07/23/2026 18:04,647411
+1154,AMG,Samuel Mattei,In Transit,"Louisville, KY",07/23/2026 19:29,385838
+4007,AMG,ILYAS WARDAH,In Transit,"Amarillo, TX",07/23/2026 22:27,401515
+1150,AMG,Sarkis Yousef,Off Duty,"El Paso, TX",07/23/2026 22:28,717520
+4016,AMG,Hadi Jasem,In Transit,"Kansas City, MO",07/23/2026 22:31,366569
+4019,AMG,Abdullah Gburi,In Transit,"44mi S of Memphis, TN",07/23/2026 22:34,260387
+3068,AAA,Adel Fouad,In Transit,"Harrisburg, PA",07/23/2026 22:41,776695
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/24/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/24/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/24/2026 06:00,
+1152,AMG,Milan Khoury,In Transit,"Dallas, TX",07/24/2026 07:58,496171
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/24/2026 08:18,472963
+4004,AMG,Ahmad Bawi,In Transit,"El Paso, TX",07/24/2026 08:53,507576
+4001,AMG,  Marcus Bramley ,At Yard,"Romeoville, IL",07/24/2026 09:34,532256
+4017,AMG,Fadi Yacoub,At Yard,"Romeoville, IL",07/24/2026 11:28,237170
+4012,AAA,Bashar Odisho,In Transit,"126mi NW of Roanoke, VA",07/24/2026 12:59,658409
+4019,AMG,ABDULLAH GBURI,In Transit,"Atlanta, GA",07/24/2026 13:04,260779
+1140,AMG,Dwayne Carlisle,At Yard,"Romeoville, IL",07/24/2026 13:48,509448
+4013,AAA,Oscar Fontaine,In Transit,"Tampa, FL",07/24/2026 13:49,644483
+3059,AAA,AMIR TAMIMI,In Transit,"Charlotte, NC",07/24/2026 14:20,647861
+4005,AMG,Yoan Castellanos,In Transit,"Milwaukee, WI",07/24/2026 15:11,386747
+3028,AAA,Mateo Alonzo,In Transit,"Minneapolis, MN",07/24/2026 15:40,875958
+4010,AMG,Rodney Marimon,In Transit,"Gary, IN",07/24/2026 15:42,366853
+4007,AMG,Ilyas Wardah,In Transit,,07/24/2026 16:00,401515
+1141,AMG,Grigor Kavanagh,At Yard,"Romeoville, IL",07/24/2026 17:21,719726
+3068,AAA,Adel Fouad,Off Duty,"Harrisburg, PA",07/24/2026 17:21,776695
+4014,AMG,NAWAR JAMMAL,In Transit,"Dallas, TX",07/24/2026 17:33,486940
+4016,AMG,Hadi Jasem,At Yard,"Romeoville, IL",07/24/2026 17:59,366569
+1154,AMG,Samuel Mattei,In Transit,"Louisville, KY",07/24/2026 18:13,385838
+4006,AMG,Daniel Moss,In Transit,"Omaha, NE",07/24/2026 19:35,367317
+4015,AMG,  Bahaa Zain ,In Transit,"Romeoville, IL",07/24/2026 20:12,458321
+4002,AMG,Antonio Jimenez,In Transit,"33mi NNE of Lexington, KY",07/24/2026 21:24,543642
+1150,AMG,Sarkis Yousef,In Transit,"256mi ESE of El Paso, TX",07/24/2026 21:44,717822
+4018,AMG,HAYDAR KHATIB,In Transit,"Memphis, TN",07/24/2026 22:03,239366
+3069,AAA,Ayouba Yerima,In Shop,"Nashville, TN",07/24/2026 22:40,
+1155,AMG,Terrence Whitfield,In Transit,"57mi WSW of Madison, WI",07/24/2026 22:57,435803
+1155,AMG,  Terrence Whitfield ,In Transit,,07/25/2026 02:05,436242
+1152,AMG,Milan Khoury,In Transit,"46mi ENE of Springfield, MO",07/25/2026 05:27,496646
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/25/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/25/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/25/2026 06:00,
+3059,AAA,Amir Tamimi,In Transit,"48mi SW of Savannah, GA",07/25/2026 06:56,648163
+4013,AAA,Oscar Fontaine,In Transit,"97mi E of Atlanta, GA",07/25/2026 07:05,644973
+1150,AMG,Sarkis Yousef,In Transit,"Laredo, TX",07/25/2026 08:17,718124
+4017,AMG,Fadi Yacoub,In Transit,"67mi N of Kansas City, MO",07/25/2026 08:30,237590
+4005,AMG,Yoan Castellanos,In Transit,"Milwaukee, WI",07/25/2026 09:27,386747
+4010,AMG,Rodney Marimon,In Transit,"Grand Rapids, MI",07/25/2026 09:39,367004
+1155,AMG,  Terrence Whitfield ,In Transit,"88mi SSW of Sioux Falls, SD",07/25/2026 09:52,436242
+4006,AMG,Daniel Moss,In Transit,"Omaha, NE",07/25/2026 10:29,367317
+4019,AMG,Abdullah Gburi,In Transit,"Atlanta, GA",07/25/2026 10:55,260779
+4001,AMG,Marcus Bramley,In Transit,"Madison, WI",07/25/2026 11:45,532397
+3028,AAA,Mateo Alonzo,In Transit,"36mi WSW of Kansas City, MO",07/25/2026 12:10,876468
+4016,AMG,HADI JASEM,At Yard,"Romeoville, IL",07/25/2026 12:13,366569
+4018,AMG,Haydar Khatib,In Transit,"13mi WNW of Mount Vernon, IL",07/25/2026 14:38,239638
+4002,AMG,Antonio  Jimenez,In Transit,"Romeoville, IL",07/25/2026 15:11,543991
+4004,AMG,Ahmad Bawi,In Transit,"51mi SE of Amarillo, TX",07/25/2026 15:45,508000
+4015,AMG,Bahaa Zain,In Transit,"Romeoville, IL",07/25/2026 18:24,458321
+1140,AMG,Dwayne Carlisle,In Transit,"90mi ESE of Kansas City, MO",07/25/2026 18:31,509839
+1141,AMG,Grigor Kavanagh,Off Duty,"Romeoville, IL",07/25/2026 19:35,719726
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/25/2026 19:52,472963
+3068,AAA,Adel Fouad,Off Duty,"Harrisburg, PA",07/25/2026 21:22,776695
+4007,AMG,Ilyas Wardah,In Transit,"79mi NW of Shreveport, LA",07/25/2026 21:24,402020
+4012,AAA,  Bashar Odisho ,In Transit,"Atlanta, GA",07/25/2026 21:34,658821
+3069,AAA,Ayouba Yerima,In Transit,"44mi WNW of Bloomington, IL",07/25/2026 21:56,643572
+1154,AMG,Samuel Mattei,In Transit,"Little Rock, AR",07/25/2026 22:34,386352
+4014,AMG,Nawar Jammal,In Transit,"43mi NNW of Little Rock, AR",07/25/2026 22:51,487298
+1152,AMG,Milan Khoury,In Transit,"Chicago, IL",07/26/2026 05:20,497121
+1140,AMG,Dwayne Carlisle,In Transit,"Oklahoma City, OK",07/26/2026 05:57,510231
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/26/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/26/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/26/2026 06:00,
+4013,AAA,Oscar Fontaine,In Transit,"Columbus, OH",07/26/2026 08:46,645463
+4007,AMG,ILYAS WARDAH,In Transit,,07/26/2026 09:31,402524
+4015,AMG,Bahaa Zain,In Transit,"65mi S of Louisville, KY",07/26/2026 09:48,458707
+3068,AAA,Adel Fouad,At Yard,"Romeoville, IL",07/26/2026 10:22,776695
+4002,AMG,Antonio Jimenez,In Transit,"Romeoville, IL",07/26/2026 10:31,543991
+4006,AMG,Daniel Moss,In Transit,"64mi NNW of Tulsa, OK",07/26/2026 10:58,367663
+4018,AMG,Haydar Khatib,In Transit,"Romeoville, IL",07/26/2026 11:24,
+4014,AMG,,In Transit,"60mi NE of Paducah, KY",07/26/2026 12:15,487657
+3069,AAA,Ayouba Yerima,In Transit,"Minneapolis, MN",07/26/2026 13:23,643984
+1141,AMG,Grigor Kavanagh,Off Duty,"Romeoville, IL",07/26/2026 14:08,719726
+4017,AMG,Fadi Yacoub,In Transit,"189mi W of Wichita, KS",07/26/2026 15:07,238010
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/26/2026 15:40,473333
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/26/2026 16:15,367004
+1155,AMG,Terrence Whitfield,In Transit,"145mi N of Denver, CO",07/26/2026 16:38,436681
+4012,AAA,  Bashar Odisho ,In Shop,"Atlanta, GA",07/26/2026 17:17,658821
+4004,AMG,Ahmad Bawi,In Transit,"78mi N of Tulsa, OK",07/26/2026 18:25,508424
+4005,AMG,Yoan Castellanos,In Transit,"17mi E of Louisville, KY",07/26/2026 19:09,387166
+3059,AAA,  Amir Tamimi ,In Transit,"Tampa, FL",07/26/2026 19:11,648465
+4019,AMG,Abdullah Gburi,In Transit,"Louisville, KY",07/26/2026 19:35,261157
+4001,AMG,Marcus Bramley,In Transit,"Madison, WI",07/26/2026 19:39,532397
+1150,AMG,Sarkis Yousef,At Yard,"Romeoville, IL",07/26/2026 20:04,718124
+3028,AAA,Mateo Alonzo,In Transit,"Dallas, TX",07/26/2026 20:17,876977
+4016,AMG,HADI JASEM,At Yard,"Romeoville, IL",07/26/2026 20:35,366569
+1154,AMG,Samuel Mattei,In Transit,"Little Rock, AR",07/26/2026 22:28,386352
+4017,AMG,Fadi Yacoub,In Transit,"59mi N of Albuquerque, NM",07/27/2026 05:30,238431
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/27/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/27/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/27/2026 06:00,
+3059,AAA,Amir Tamimi,In Transit,"Tampa, FL",07/27/2026 06:59,648465
+1152,AMG,Milan Khoury,In Transit,"Chicago, IL",07/27/2026 08:00,497121
+4012,AAA,Bashar Odisho,Off Duty,"Atlanta, GA",07/27/2026 08:06,658821
+4004,AMG,AHMAD BAWI,In Transit,"71mi NNE of St. Louis, MO",07/27/2026 09:22,508848
+3069,AAA,Ayouba Yerima,In Transit,"Minneapolis, MN",07/27/2026 09:26,643984
+1141,AMG,  Grigor Kavanagh ,Off Duty,"Romeoville, IL",07/27/2026 09:38,719726
+3068,AAA,Adel Fouad,At Yard,"Romeoville, IL",07/27/2026 09:48,776695
+1140,AMG,  Dwayne Carlisle ,In Transit,"Oklahoma City, OK",07/27/2026 09:57,510231
+4005,AMG,YOAN CASTELLANOS,In Transit,"67mi ESE of Atlanta, GA",07/27/2026 10:01,387585
+4014,AMG,Nawar Jammal,In Transit,"Columbus, OH",07/27/2026 12:52,488016
+4001,AMG,Marcus Bramley,At Yard,"30mi ENE of Toledo, OH",07/27/2026 13:18,532794
+4006,AMG,Daniel Moss,In Transit,"Dallas, TX",07/27/2026 15:03,368010
+4013,AAA,Oscar Fontaine,In Transit,"Columbus, OH",07/27/2026 15:08,645463
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/27/2026 16:13,367004
+4018,AMG,Haydar Khatib,In Transit,"Milwaukee, WI",07/27/2026 17:22,240024
+4016,AMG,Hadi Jasem,Off Duty,"Romeoville, IL",07/27/2026 17:46,366569
+4019,AMG,ABDULLAH GBURI,In Transit,"Louisville, KY",07/27/2026 17:51,261157
+4007,AMG,Ilyas Wardah,In Transit,"Orlando, FL",07/27/2026 17:57,403029
+1154,AMG,Samuel Mattei,In Transit,"Nashville, TN",07/27/2026 18:36,386736
+1150,AMG,Sarkis Yousef,In Transit,"43mi SSW of Louisville, KY",07/27/2026 20:26,718467
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/27/2026 20:38,473703
+3028,AAA,Mateo Alonzo,In Transit,"Dallas, TX",07/27/2026 21:16,876977
+4015,AMG,Bahaa Zain,In Transit,"80mi SE of Atlanta, GA",07/27/2026 21:43,459093
+4002,AMG,Antonio Jimenez,In Transit,"35mi SW of Avon Lake, OH",07/27/2026 21:57,544340
+1155,AMG,Terrence Whitfield,In Transit,"Salt Lake City, UT",07/27/2026 22:03,437120
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/28/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/28/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/28/2026 06:00,
+4015,AMG,Bahaa  Zain,In Transit,"Orlando, FL",07/28/2026 06:04,459479
+1141,AMG,Grigor Kavanagh,In Shop,"Romeoville, IL",07/28/2026 07:00,719726
+3069,AAA,AYOUBA YERIMA,In Shop,"Romeoville, IL",07/28/2026 07:14,643984
+4002,AMG,  Antonio Jimenez ,In Transit,"Harrisburg, PA",07/28/2026 08:06,544690
+4007,AMG,Ilyas Wardah,Off Duty,"Orlando, FL",07/28/2026 08:29,403029
+4013,AAA,Oscar Fontaine,In Transit,"41mi NNW of Effingham, IL",07/28/2026 08:33,645828
+4005,AMG,Yoan Castellanos,In Transit,"Orlando, FL",07/28/2026 09:03,388004
+4014,AMG,  Nawar Jammal ,In Transit,"53mi SSE of Davenport, IA",07/28/2026 09:58,488463
+4012,AAA,Bashar Odisho,Off Duty,"Atlanta, GA",07/28/2026 10:57,658821
+4006,AMG,Daniel Moss,In Transit,"Dallas, TX",07/28/2026 11:00,368010
+3059,AAA,Amir Tamimi,In Transit,"Atlanta, GA",07/28/2026 11:12,648957
+1152,AMG,Milan Khoury,In Transit,"31mi SSW of Louisville, KY",07/28/2026 11:29,497468
+1154,AMG,  Samuel Mattei ,In Transit,"Nashville, TN",07/28/2026 12:23,386736
+4018,AMG,Haydar Khatib,In Transit,"Milwaukee, WI",07/28/2026 12:47,240024
+4016,AMG,Hadi Jasem,Off Duty,"Romeoville, IL",07/28/2026 13:52,366569
+4019,AMG,Abdullah Gburi,At Yard,"Nashville, TN",07/28/2026 14:18,261340
+1155,AMG,Terrence Whitfield,In Transit,"Salt Lake City, UT",07/28/2026 15:17,437120
+4010,AMG,Rodney Marimon,At Yard,"Romeoville, IL",07/28/2026 16:10,367004
+3028,AAA,Mateo Alonzo,In Transit,"81mi NNE of Tulsa, OK",07/28/2026 17:08,877351
+3068,AAA,Adel Fouad,In Transit,"33mi E of Springfield, MO",07/28/2026 19:39,777153
+1150,AMG,Sarkis Yousef,In Transit,"Atlanta, GA",07/28/2026 19:48,718810
+1140,AMG,Dwayne Carlisle,In Transit,"Memphis, TN",07/28/2026 20:24,510728
+4004,AMG,Ahmad Bawi,In Transit,"Toledo, OH",07/28/2026 20:24,509272
+4001,AMG,MARCUS BRAMLEY,In Transit,"Harrisburg, PA",07/28/2026 21:13,533192
+4017,AMG,Fadi Yacoub,In Transit,"Phoenix, AZ",07/28/2026 21:23,238851
+1153,AMG,Samir Polat,In Transit,"Avon Lake, OH",07/28/2026 22:49,473703
+3069,AAA,Ayouba Yerima,In Shop,"Romeoville, IL",07/29/2026 05:16,643984
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/29/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/29/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/29/2026 06:00,
+4013,AAA,Oscar Fontaine,In Transit,"Kansas City, MO",07/29/2026 06:37,646194
+4017,AMG,Fadi Yacoub,In Transit,"Phoenix, AZ",07/29/2026 06:53,238851
+1140,AMG,Dwayne Carlisle,In Transit,"Memphis, TN",07/29/2026 06:58,510728
+3068,AAA,Adel Fouad,In Transit,"Dallas, TX",07/29/2026 08:08,777612
+4002,AMG,  Antonio Jimenez ,In Transit,"Harrisburg, PA",07/29/2026 08:10,544690
+4007,AMG,Ilyas Wardah,Off Duty,"Orlando, FL",07/29/2026 08:14,403029
+4012,AAA,,Off Duty,"Atlanta, GA",07/29/2026 08:27,658821
+4018,AMG,Haydar Khatib,In Transit,"18mi NW of Louisville, KY",07/29/2026 10:52,240419
+3028,AAA,Mateo Alonzo,In Transit,"Des Moines, IA",07/29/2026 12:03,877724
+1154,AMG,Samuel Mattei,In Transit,"Charlotte, NC",07/29/2026 12:33,387136
+4006,AMG,Daniel Moss,At Yard,"Romeoville, IL",07/29/2026 12:44,368010
+4015,AMG,Bahaa Zain,In Transit,"63mi SW of Atlanta, GA",07/29/2026 13:42,459925
+3059,AAA,Amir Tamimi,In Transit,"41mi E of Lexington, KY",07/29/2026 14:00,649309
+1153,AMG,Samir Polat,In Transit,"Romeoville, IL",07/29/2026 14:28,474073
+1155,AMG,TERRENCE WHITFIELD,At Yard,"42mi S of Denver, CO",07/29/2026 15:36,437570
+4004,AMG,Ahmad Bawi,In Transit,"Toledo, OH",07/29/2026 16:53,509272
+4005,AMG,Yoan Castellanos,In Transit,"Orlando, FL",07/29/2026 17:52,388004
+1150,AMG,Sarkis Yousef,In Transit,"Columbus, OH",07/29/2026 18:39,719325
+1152,AMG,Milan Khoury,In Transit,"Atlanta, GA",07/29/2026 20:56,497815
+4010,AMG,Rodney Marimon,In Transit,"Minneapolis, MN",07/29/2026 20:56,367413
+4016,AMG,Hadi Jasem,At Yard,"Romeoville, IL",07/29/2026 22:15,366569
+1141,AMG,Grigor Kavanagh,In Transit,"35mi SW of Avon Lake, OH",07/29/2026 22:46,720075
+4014,AMG,Nawar Jammal,In Transit,"74mi W of Omaha, NE",07/29/2026 22:54,
+4019,AMG,Abdullah Gburi,In Transit,"Savannah, GA",07/29/2026 22:57,261848
+4001,AMG,Marcus  Bramley,In Transit,"Harrisburg, PA",07/29/2026 22:59,533192
+4018,AMG,Haydar Khatib,In Transit,"Atlanta, GA",07/30/2026 05:01,240814
+1153,AMG,Samir  Polat,In Transit,"Romeoville, IL",07/30/2026 05:12,474073
+1150,AMG,Sarkis Yousef,In Transit,"Columbus, OH",07/30/2026 07:07,719325
+3068,AAA,  Adel Fouad ,In Transit,"Oklahoma City, OK",07/30/2026 07:09,777837
+4004,AMG,Ahmad Bawi,In Transit,"Romeoville, IL",07/30/2026 07:18,509549
+1152,AMG,Milan Khoury,In Transit,"Atlanta, GA",07/30/2026 07:37,497815
+4005,AMG,YOAN CASTELLANOS,In Transit,"99mi N of Chipley, FL",07/30/2026 08:20,388417
+1155,AMG,Terrence Whitfield,ON-DUTY,"74mi WSW of Wichita, KS",07/30/2026 08:21,438021
+1141,AMG,Grigor Kavanagh,In Transit,"Harrisburg, PA",07/30/2026 09:30,720424
+4013,AAA,Oscar Fontaine,In Transit,"Minneapolis, MN",07/30/2026 09:40,646679
+4015,AMG,Bahaa Zain,In Transit,"34mi NW of Paducah, KY",07/30/2026 10:08,460371
+3028,AAA,Mateo Alonzo,In Transit,"11mi N of Fort Wayne, IN",07/30/2026 10:13,878242
+4019,AMG,Abdullah Gburi,In Transit,"75mi SSE of Birmingham, AL",07/30/2026 10:29,262208
+4001,AMG,Marcus Bramley,In Transit,"56mi SSE of Greensboro, NC",07/30/2026 10:48,533627
+4014,AMG,Nawar Jammal,In Transit,"106mi N of Denver, CO",07/30/2026 10:48,489357
+4010,AMG,Rodney Marimon,In Transit,"Minneapolis, MN",07/30/2026 11:17,367413
+4012,AAA,Bashar Odisho,Off Duty,"Atlanta, GA",07/30/2026 11:57,658821
+4006,AMG,Daniel  Moss,At Yard,"Romeoville, IL",07/30/2026 12:57,368010
+4017,AMG,Fadi Yacoub,In Transit,"61mi NNE of Albuquerque, NM",07/30/2026 14:17,239282
+3069,AAA,Ayouba Yerima,In Transit,"Columbus, OH",07/30/2026 15:53,644326
+3059,AAA,Amir Tamimi,In Transit,"Detroit, MI",07/30/2026 16:55,649662
+4007,AMG,Ilyas Wardah,Off Duty,"Orlando, FL",07/30/2026 19:00,403029
+1140,AMG,Dwayne Carlisle,In Transit,"59mi SE of Terre Haute, IN",07/30/2026 19:15,511096
+4002,AMG,Antonio Jimenez,At Yard,"Romeoville, IL",07/30/2026 21:06,544690
+4016,AMG,Hadi Jasem,At Yard,"Romeoville, IL",07/30/2026 21:35,366569
+1154,AMG,Samuel Mattei,In Transit,"Charlotte, NC",07/30/2026 21:51,387136
+1146,AMG,,Off Duty,"13mi NNE of Chicago, IL",07/31/2026 06:00,
+1148,AMG,,Off Duty,"6mi ENE of Joliet, IL",07/31/2026 06:00,
+3032,AMG,,Off Duty,"34mi WNW of Romeoville, IL",07/31/2026 06:00,
+4004,AMG,Ahmad Bawi,In Transit,"Romeoville, IL",07/31/2026 07:12,509549
+4015,AMG,Bahaa Zain,In Transit,"Des Moines, IA",07/31/2026 07:16,460817
+4019,AMG,Abdullah Gburi,In Transit,"85mi WNW of Jackson, MS",07/31/2026 07:46,262569
+3069,AAA,Ayouba Yerima,In Transit,"Columbus, OH",07/31/2026 08:24,644326
+1153,AMG,Samir Polat,Off Duty,"Romeoville, IL",07/31/2026 09:30,474073
+3068,AAA,Adel Fouad,In Transit,"Oklahoma City, OK",07/31/2026 09:52,777837
+4005,AMG,Yoan Castellanos,In Transit,"43mi NNE of Memphis, TN",07/31/2026 10:35,388830
+4017,AMG,Fadi Yacoub,In Transit,"170mi WNW of Wichita, KS",07/31/2026 10:47,239713
+4018,AMG,Haydar Khatib,In Transit,"Atlanta, GA",07/31/2026 11:30,240814
+3028,AAA,Mateo Alonzo,In Transit,"Harrisburg, PA",07/31/2026 13:04,878759
+4012,AAA,Bashar Odisho,Off Duty,"Atlanta, GA",07/31/2026 14:19,
+4010,AMG,Rodney Marimon,In Transit,"Madison, WI",07/31/2026 14:35,367688
+4006,AMG,Daniel Moss,In Transit,"29mi S of St. Louis, MO",07/31/2026 15:10,368322
+1140,AMG,Dwayne Carlisle,In Transit,"Detroit, MI",07/31/2026 16:46,511463
+4016,AMG,HADI JASEM,Off Duty,"Romeoville, IL",07/31/2026 17:26,366569
+1150,AMG,Sarkis Yousef,In Transit,"71mi W of Bloomington, IL",07/31/2026 17:40,719783
+1152,AMG,Milan Khoury,In Transit,"44mi S of Memphis, TN",07/31/2026 18:41,498208
+3059,AAA,Amir Tamimi,In Transit,"59mi SE of Terre Haute, IN",07/31/2026 18:46,650029
+1141,AMG,Grigor Kavanagh,In Transit,"Harrisburg, PA",07/31/2026 19:13,720424
+4014,AMG,Nawar Jammal,In Transit,"Salt Lake City, UT",07/31/2026 19:17,489804
+4001,AMG,Marcus Bramley,In Transit,"Jacksonville, FL",07/31/2026 20:00,534062
+4002,AMG,Antonio Jimenez,In Transit,"69mi SSW of St. Louis, MO",07/31/2026 20:52,545050
+4013,AAA,Oscar Fontaine,In Transit,"38mi NE of Milwaukee, WI",07/31/2026 21:18,647051
+4007,AMG,Ilyas Wardah,Off Duty,"Orlando, FL",07/31/2026 21:32,403029
+1155,AMG,Terrence Whitfield,In Transit,"Little Rock, AR",07/31/2026 21:45,438472
+1154,AMG,Samuel Mattei,In Transit,"Nashville, TN",07/31/2026 22:28,387537

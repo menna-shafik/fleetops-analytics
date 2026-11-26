@@ -1,0 +1,17 @@
+check,entity,severity,description,checked,failed,pass_rate
+C01,truck_day,error,every rostered tractor has a record on every day it was on the roster,9396,0,1.0
+C02,trailer_day,error,every active trailer has a record on every day of the period,8760,0,1.0
+C03,truck_day,error,one record per tractor per day,9396,0,1.0
+C04,trailer_day,error,one record per trailer per day,8760,0,1.0
+C05,truck_day,error,tractor status is one of Maintenance/OTR/Off/Yard,9396,0,1.0
+C06,trailer_day,error,trailer status is a known value or explicitly untracked,8760,0,1.0
+C07,truck_day,error,a tractor at Yard status is within 12mi of Romeoville,526,0,1.0
+C08,truck_day,error,coordinates fall inside the continental US,9318,0,1.0
+C09,trailer_day,error,coordinates fall inside the continental US,8264,0,1.0
+C10,truck_day,error,tractor odometer never decreases,8982,0,1.0
+C11,truck_day,warning,a tractor does not gain more than 900 miles in one day,8982,0,1.0
+C12,invoice,error,invoice total equals the sum of its line items,451,0,1.0
+C13,invoice,error,every invoice with a unit number names a fleet asset,442,0,1.0
+C14,invoice,error,invoice is dated inside the period and carries a positive amount,451,0,1.0
+C15,assignment,error,every pairing references a live tractor and a live trailer,7556,0,1.0
+C16,assignment,error,a trailer is never assigned to two tractors on one day,7556,0,1.0

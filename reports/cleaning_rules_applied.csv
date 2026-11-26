@@ -1,0 +1,18 @@
+rule,description,affected
+R1,"ELD rows for off-roster tractors removed (3032, 1146, 1148)",897
+R1,ELD rows with an unmapped status defaulted to OTR,23
+R2,"tractors reported 'At Yard' more than 12mi from Romeoville, reclassified OTR",84
+R4,tractor-days with no usable position,126
+R5,duplicate tractor-day rows collapsed,48
+R1,blank driver names filled from the same tractor's other days,64
+R1,tracker rows for decommissioned trailers removed (6 units),634
+R1,tracker rows for unknown trailer numbers removed,0
+R3,ORB motion states resolved to an operating status using position,2023
+R2,"trailers reported at the yard from elsewhere, reclassified",27
+R4,readings older than 14 days marked untrusted (frozen trackers),90
+R5,duplicate trailer-day rows collapsed,365
+R6,"trailer-days absent from both trackers, carried with a null position",496
+R7,"invoices with no unit number -- kept, flagged, and excluded from per-asset cost",9
+R7,"duplicate invoice entries removed, recovering $2,891.06 of overstated spend",7
+R7,invoices whose payer contradicts the unit's operating authority -- flagged for review,14
+R7,invoices where line items do not sum to the register total,0
