@@ -5,7 +5,7 @@
 | `model/*.csv` | The star schema exported from the warehouse — 5 dimensions, 5 facts, 1 reference table, and the repeat-repair fact computed in SQL |
 | `DAX_measures.md` | Every measure, grouped by question, with the reasoning behind the non-obvious ones |
 | `BUILD_GUIDE.md` | Load, relate, measure, theme, and lay out the four report pages — 30–45 minutes |
-| `theme.json` | Power BI theme using the colour-vision-validated palette from the rest of the project |
+| `theme.json` | Power BI theme carrying the colour-vision-validated categorical palette used everywhere else in the project. Deliberately limited to the root properties Power BI documents (`name`, `dataColors`, `background`, `foreground`, `tableAccent`): a theme file is rejected whole if any single property is unrecognised, and the series colours are what matter. |
 
 Refresh the CSVs after changing anything upstream:
 
