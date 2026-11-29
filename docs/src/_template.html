@@ -210,10 +210,15 @@ function table(rows, cols){
 
 /* Horizontal bars. Data-end rounded, baseline square, 2px surface gap. */
 function hbar(mount, rows, o){
+  // A reference line needs its label in clear space above the bars, or it
+  // lands on the longest one -- which is exactly where it would otherwise go.
+  const head = o.ref!==undefined ? 16 : 0;
   const n=rows.length, rowH=o.rowH||26, gap=6, padL=o.padL||130,
-        padR=o.padR||62, padT=10, padB=26,
+        padR=o.padR||62, padT=10+head, padB=26,
         W=720, H=padT+padB+n*rowH;
-  const max=Math.max(...rows.map(o.v))*1.02;
+  // A percentage axis stops at 100: padding it past that invents headroom
+  // the scale does not have.
+  const max=o.axisMax ?? Math.max(...rows.map(o.v))*1.02;
   const w=W-padL-padR;
   const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});
   const x=v=>padL+(v/max)*w;
@@ -239,7 +244,7 @@ function hbar(mount, rows, o){
     const rx=x(o.ref);
     svg.append(svgEl('line',{x1:rx,x2:rx,y1:padT,y2:H-padB,
       stroke:css('--ink2'),'stroke-width':1.2,'stroke-dasharray':'4 3'}));
-    const t=svgEl('text',{x:rx+6,y:padT+11,class:'tk'});
+    const t=svgEl('text',{x:rx+6,y:padT-5,class:'tk'});
     t.textContent=o.refLabel; svg.append(t);
   }
   mount.append(svg);

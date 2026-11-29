@@ -216,7 +216,7 @@ function drawAll(){
   hbar(c.plot, acc, {
     v:r=>r.v, label:r=>r.k, valueLabel:r=>pct(r.v),
     colour:r=>r.e?css('--s1'):css('--deemph'),
-    axisFmt:x=>pct(x,0), padL:188, rowH:28,
+    axisFmt:x=>pct(x,0), axisMax:100, padL:188, padR:74, rowH:28,
     tip:r=>`<b>${r.k}</b>${pct(r.v)} of ${num(m.pairings)} tractor-days correct`});
   c.tv.append(table(D.matcher_accuracy,[
     {h:'Method',f:r=>r.method},{h:'Scope',f:r=>r.scope},
