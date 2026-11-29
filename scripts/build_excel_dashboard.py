@@ -24,6 +24,8 @@ from pathlib import Path
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, LineChart, Reference
+from openpyxl.chart.shapes import GraphicalProperties
+from openpyxl.drawing.line import LineProperties
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
@@ -50,6 +52,12 @@ BODY = Font(name=FONT, size=10, color=INK)
 SMALL = Font(name=FONT, size=9, color=MUTED)
 HEAD = Font(name=FONT, size=10, bold=True, color="FFFFFFFF")
 HEAD_FILL = PatternFill("solid", fgColor=ACCENT)
+
+# Same categorical slots as every other surface in the project, so a reader
+# moving between the workbook, the published dashboard and the README sees one
+# colour system rather than three.
+SERIES_1 = "257DE0"
+SERIES_2 = "F47230"
 
 MONEY = '$#,##0;($#,##0);-'
 MONEY2 = '$#,##0.00;($#,##0.00);-'
@@ -94,6 +102,25 @@ def write_table(ws, df: pd.DataFrame, start_row: int = 1,
         ws.column_dimensions[get_column_letter(j)].width = min(width, 38)
     ws.freeze_panes = ws.cell(row=start_row + 1, column=1)
     return start_row + 1, last
+
+
+def style_bars(chart, colours: list[str]) -> None:
+    """Paint each bar series explicitly; the default palette is the viewer's."""
+    for ser, colour in zip(chart.series, colours):
+        ser.graphicalProperties = GraphicalProperties(solidFill=colour)
+
+
+def style_line(chart, colour: str) -> None:
+    """
+    Paint the line and switch smoothing off.
+
+    A smoothed line draws values between the measured months that were never
+    measured; for a utilisation series that is a plausible-looking invention.
+    """
+    for ser in chart.series:
+        ser.smooth = False
+        ser.graphicalProperties = GraphicalProperties()
+        ser.graphicalProperties.line = LineProperties(solidFill=colour, w=22000)
 
 
 def kpi(ws, row: int, col: int, label: str, formula: str, fmt: str,
@@ -358,6 +385,7 @@ def main() -> None:
             obj.overlay = False
     ch.x_axis.delete = False
     ch.y_axis.delete = False
+    style_bars(ch, [SERIES_1, SERIES_2])
     ws.add_chart(ch, "A13")
 
     ch2 = LineChart()
@@ -376,6 +404,8 @@ def main() -> None:
             obj.overlay = False
     ch2.x_axis.delete = False
     ch2.y_axis.delete = False
+    style_line(ch2, SERIES_1)
+    ch2.legend = None
     ws.add_chart(ch2, "A31")
 
     ch3 = BarChart()
@@ -392,6 +422,8 @@ def main() -> None:
             obj.overlay = False
     ch3.x_axis.delete = False
     ch3.y_axis.delete = False
+    style_bars(ch3, [SERIES_1])
+    ch3.legend = None
     ws.add_chart(ch3, "J13")
 
     ch4 = BarChart()
@@ -408,7 +440,19 @@ def main() -> None:
             obj.overlay = False
     ch4.x_axis.delete = False
     ch4.y_axis.delete = False
+    style_bars(ch4, [SERIES_1])
+    ch4.legend = None
     ws.add_chart(ch4, "J31")
+
+    # Print and export as a single landscape page, so the dashboard reads as
+    # one view rather than four fragments split down column boundaries.
+    ws.print_area = "A1:V58"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 1
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_margins.left = ws.page_margins.right = 0.3
+    ws.page_margins.top = ws.page_margins.bottom = 0.3
 
     # =====================================================================
     # README sheet

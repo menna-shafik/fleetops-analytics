@@ -44,6 +44,9 @@ def build_readme(I: dict) -> str:
 Four source systems that disagree with each other, reconciled into one warehouse,
 then asked what the fleet was actually costing.
 
+[![pipeline](https://github.com/{REPO}/actions/workflows/ci.yml/badge.svg)](https://github.com/{REPO}/actions/workflows/ci.yml)
+&nbsp;[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 <a href="{PAGES}"><b>→ Live dashboard</b></a>
 &nbsp;·&nbsp; [Findings](#what-came-out-of-it) &nbsp;·&nbsp; [How it works](#how-it-works)
 &nbsp;·&nbsp; [The hard part](#the-hard-part-nothing-says-which-trailer-a-tractor-is-pulling)
@@ -114,6 +117,17 @@ the fleet.
 
 Separately, **{ic['empty_otr_days']} running tractor-days** had no company trailer
 attached — power-only tractors excluded, since they are meant to run that way.
+
+### A handful of tractors carry the cost
+
+{pic("05-cost-per-mile", "Maintenance cost per mile by tractor, five units highlighted")}
+
+Maintenance cost per mile varies **{ca['spread_multiple']}×** across the tractor
+fleet, against an average of ${ca['fleet_cost_per_mile']:.3f} per tractor-mile. Five
+units — {', '.join(ca['top5_units'])} — carry {ca['top5_share_pct']:.0f}% of tractor
+maintenance spend between them, and age alone does not explain it: the oldest
+tractors are not the dearest ones. Those five are where a replacement
+conversation starts.
 
 ### Where the findings land
 
@@ -251,6 +265,18 @@ that overturns the naive reading.
 
 ---
 
+## The same analysis, three ways
+
+The pipeline is the product; the surfaces are how different people read it.
+Operations wants a page to glance at, finance wants a workbook to poke at, and
+a reviewer wants the SQL.
+
+![The Excel dashboard: eight KPI tiles and four charts, every one a live formula](docs/assets/excel-dashboard.png)
+
+Every tile and chart in the workbook is a formula over the data sheets —
+SUMIFS and COUNTIFS, never a pasted value — so changing an assumption
+recalculates the whole thing. 367 formulas, verified with zero errors.
+
 ## What else is in here
 
 | | |
@@ -285,7 +311,11 @@ python -m pytest tests -q                     # 24 tests
 
 Everything is seeded, so a clean clone reproduces every figure in this README
 exactly — including the figures in this sentence, which are substituted from
-`reports/insights.json` by the last command rather than typed.
+`reports/insights.json` by the second-to-last command rather than typed.
+
+CI runs that whole chain on every push and **fails the build if the rebuild
+lands on different numbers** than the committed `insights.json`, which is what
+makes the reproducibility claim checkable rather than asserted.
 
 ---
 

@@ -1,0 +1,54 @@
+name: pipeline
+
+# The point of this workflow is not that the tests pass: it is that the whole
+# project rebuilds from its seed and lands on exactly the figures quoted in the
+# README. A portfolio repository whose numbers cannot be reproduced by the
+# person reading it is a screenshot with extra steps.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  rebuild-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Regenerate the four source feeds from the seed
+        run: |
+          python scripts/generate_raw_sources.py
+          python scripts/generate_sample_invoice_pdfs.py
+
+      - name: Run the pipeline — ingest, clean, match, validate, warehouse
+        run: python -m src.fleetops.pipeline
+
+      - name: Recompute every headline figure
+        run: python -m src.fleetops.insights
+
+      - name: Assert the rebuild reproduces the committed figures
+        # Every number in the README, the dashboard and the Excel workbook
+        # comes from reports/insights.json. If a rebuild from the seed does not
+        # land on the committed file, something in the pipeline is not
+        # deterministic and the published figures cannot be trusted.
+        run: |
+          git diff --exit-code --stat -- reports/insights.json \
+            || { echo "::error::rebuild produced different figures from the committed insights.json"; \
+                 git diff -- reports/insights.json; exit 1; }
+
+      - name: Rebuild the published dashboard
+        run: python scripts/build_dashboard.py
+
+      - name: Run the test suite
+        run: python -m pytest tests -q
