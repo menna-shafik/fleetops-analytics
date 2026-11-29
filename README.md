@@ -255,13 +255,11 @@ Every tile and chart in the workbook is a formula over the data sheets —
 SUMIFS and COUNTIFS, never a pasted value — so changing an assumption
 recalculates the whole thing. 367 formulas, verified with zero errors.
 
-![The Power BI report: KPI cards, spend by category and vendor, the like-for-like price matrix, and utilisation over time](docs/assets/powerbi-report.png)
-
-The Power BI report reads the same star schema
-([`powerbi/FleetOps_Report.pbix`](powerbi/FleetOps_Report.pbix)). The matrix at
-the bottom left is the one that changes the conclusion: it holds average
-invoice by shop *and* work category, which is where the primary vendor stops
-looking like the cheap option.
+The Power BI report reads the same star schema — open
+[`powerbi/FleetOps_Report.pbix`](powerbi/FleetOps_Report.pbix) to see it live.
+Its matrix of average invoice by shop *and* work category is the visual that
+changes the conclusion: it is where the primary vendor stops looking like the
+cheap option.
 
 ## What else is in here
 
