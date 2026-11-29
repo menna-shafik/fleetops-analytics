@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import math
 import sqlite3
 import sys
 from pathlib import Path
@@ -15,6 +16,36 @@ sys.path.insert(0, str(ROOT))
 DB = ROOT / "data" / "warehouse" / "fleetops.db"
 SQL = ROOT / "sql" / "analysis"
 OUT = ROOT / "docs" / "dashboard-data.json"
+
+
+def jsonable(obj):
+    """
+    Make a structure strictly JSON-serialisable.
+
+    Python's json module emits bare `NaN` for a float nan, which is valid
+    Python and invalid JSON: `JSON.parse` rejects it outright, so a single
+    null in a query result is enough to stop the whole page rendering with
+    no visible error. SQL NULLs arrive here as NaN via pandas, so they are
+    converted to None before the dump, and the dump itself runs with
+    allow_nan=False so that anything missed fails the build instead of the
+    page.
+    """
+    if isinstance(obj, dict):
+        return {k: jsonable(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [jsonable(v) for v in obj]
+    if obj is None or isinstance(obj, (str, bool, int)):
+        return obj
+    if isinstance(obj, float):
+        return None if math.isnan(obj) or math.isinf(obj) else obj
+    if obj is pd.NaT or (obj is not None and obj is pd.NA):
+        return None
+    try:
+        if pd.isna(obj):
+            return None
+    except (TypeError, ValueError):
+        pass
+    return str(obj)
 
 
 def q(prefix: str) -> pd.DataFrame:
@@ -60,7 +91,9 @@ def main() -> None:
         matcher_accuracy=acc.to_dict("records"),
     )
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, separators=(",", ":"), default=str))
+    text = json.dumps(jsonable(payload), separators=(",", ":"), allow_nan=False)
+    json.loads(text)                      # strict parse: fail here, not in the page
+    OUT.write_text(text)
     print(f"{OUT.relative_to(ROOT)}  {OUT.stat().st_size/1024:,.0f} KB")
 
 

@@ -30,6 +30,17 @@ def main() -> None:
     html = html.replace('<script src="dashboard.js"></script>',
                         "<script>\n" + js + "\n</script>")
     html = html.replace("__DATA__", data).replace("__REPO__", REPO)
+
+    # Guard: read the payload back out of the assembled page exactly as a
+    # browser's tokeniser would (first "</script", case-insensitive) and parse
+    # it strictly. A payload that only parses loosely renders a blank page.
+    import json
+    import re
+    marker = '<script id="payload" type="application/json">'
+    body = html[html.index(marker) + len(marker):]
+    body = body[:re.search(r"</script", body, re.I).start()]
+    json.loads(body)
+
     OUT.write_text(html)
     print(f"{OUT.relative_to(ROOT)}  {OUT.stat().st_size/1024:,.0f} KB  "
           f"(self-contained, no external requests)")
