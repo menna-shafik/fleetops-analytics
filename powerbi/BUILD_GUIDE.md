@@ -142,6 +142,10 @@ reader needing Power BI installed.
 - [ ] `Utilisation %` reads **81.5%**.
 - [ ] `Top Vendor Share %` reads **52.8%**.
 - [ ] `Pairings` reads **9,396** — one row per tractor per day on the roster.
+- [ ] `Cost per Mile (tractor)` reads **$0.072** with nothing selected, and the
+      per-tractor bar chart spans roughly $0.02 to $0.13. Values in the single
+      digits mean `Tractor Spend` is not responding to the tractor slicer — use
+      the `TREATAS` form in `DAX_measures.md` §5, not an `asset_type` filter.
 - [ ] Every `%` measure is formatted as a percentage, not a decimal.
 - [ ] Slicing by month changes the cards (if not, a relationship to `dim_date`
       is missing or inactive).

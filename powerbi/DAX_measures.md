@@ -153,9 +153,28 @@ CALCULATE ( DIVIDE ( [Miles], [OTR Days] ), REMOVEFILTERS () )
 Two denominators, both correct, measuring different things — keep the names
 apart on the report page or the two will be read as the same number.
 
+`fact_invoice[unit_no]` is deliberately unrelated to `dim_truck` (§2 of the
+build guide explains why), so a plain `asset_type = "truck"` filter is blind to
+a tractor slicer: every row of a per-tractor visual would receive the whole
+fleet's spend, divided by that one tractor's miles. On the shortest-serving
+tractor that reads as $8.50 a mile instead of $0.10, and nothing on screen says
+it is wrong.
+
+`TREATAS` pushes the current tractor selection onto `fact_invoice[unit_no]`
+without a physical relationship, which keeps the invoice table free of the
+ambiguity the missing relationship was avoiding:
+
 ```dax
-Tractor Spend = CALCULATE ( [Total Spend], fact_invoice[asset_type] = "truck" )
+Tractor Spend =
+CALCULATE (
+    [Total Spend],
+    TREATAS ( VALUES ( dim_truck[truck_unit] ), fact_invoice[unit_no] )
+)
 ```
+
+With no tractor selected this resolves to every invoice whose unit number is a
+tractor — $161,901 — so `Cost per Mile (tractor)` reads **$0.072** at the fleet
+level and per-tractor values land between $0.02 and $0.13.
 
 ```dax
 Cost per Mile (tractor) = DIVIDE ( [Tractor Spend], [Miles] )
