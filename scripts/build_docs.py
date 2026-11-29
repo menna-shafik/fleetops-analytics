@@ -277,13 +277,21 @@ Every tile and chart in the workbook is a formula over the data sheets —
 SUMIFS and COUNTIFS, never a pasted value — so changing an assumption
 recalculates the whole thing. 367 formulas, verified with zero errors.
 
+![The Power BI report: KPI cards, spend by category and vendor, the like-for-like price matrix, and utilisation over time](docs/assets/powerbi-report.png)
+
+The Power BI report reads the same star schema
+([`powerbi/FleetOps_Report.pbix`](powerbi/FleetOps_Report.pbix)). The matrix at
+the bottom left is the one that changes the conclusion: it holds average
+invoice by shop *and* work category, which is where the primary vendor stops
+looking like the cheap option.
+
 ## What else is in here
 
 | | |
 |---|---|
 | **[Live dashboard]({PAGES})** | Self-contained page, no external requests. Hand-built SVG charts with hover detail, a table view behind every chart, light and dark themes. |
 | **[`excel/FleetOps_Dashboard.xlsx`](excel/FleetOps_Dashboard.xlsx)** | 367 live formulas — SUMIFS/COUNTIFS over the data sheets, never pasted values. Edit an assumption and every figure recalculates. Verified with zero formula errors. |
-| **[`powerbi/`](powerbi/)** | Star-schema model as CSVs, every DAX measure with the reasoning behind it, a 30-minute build guide, and a theme using the same validated palette. |
+| **[`powerbi/`](powerbi/)** | The report itself (`FleetOps_Report.pbix`), the star-schema model as CSVs, every DAX measure with the reasoning behind it, a build guide, and a matching theme. |
 | **[`notebooks/`](notebooks/01_exploratory_analysis.ipynb)** | The exploratory pass the queries and charts came out of — [runnable in Colab](https://colab.research.google.com/github/{REPO}/blob/main/notebooks/01_exploratory_analysis.ipynb) with no local setup, since the warehouse is committed. |
 | **[`tests/`](tests/)** | 24 tests on the places that fail *silently*: unit-number coercion, the distance maths, the yard rule, and the matcher's behaviour in an ambiguous cluster. |
 | **[`reports/`](reports/)** | `insights.json` — every headline figure, computed once. The README, the Excel workbook and the dashboard all read from it, so no metric reads 52% in one place and 53% in another. |
