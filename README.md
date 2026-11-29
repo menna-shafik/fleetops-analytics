@@ -262,7 +262,7 @@ recalculates the whole thing. 367 formulas, verified with zero errors.
 | **[Live dashboard](https://menna-shafik.github.io/fleetops-analytics/)** | Self-contained page, no external requests. Hand-built SVG charts with hover detail, a table view behind every chart, light and dark themes. |
 | **[`excel/FleetOps_Dashboard.xlsx`](excel/FleetOps_Dashboard.xlsx)** | 367 live formulas — SUMIFS/COUNTIFS over the data sheets, never pasted values. Edit an assumption and every figure recalculates. Verified with zero formula errors. |
 | **[`powerbi/`](powerbi/)** | Star-schema model as CSVs, every DAX measure with the reasoning behind it, a 30-minute build guide, and a theme using the same validated palette. |
-| **[`notebooks/`](notebooks/)** | The exploratory pass the queries and charts came out of. |
+| **[`notebooks/`](notebooks/01_exploratory_analysis.ipynb)** | The exploratory pass the queries and charts came out of — [runnable in Colab](https://colab.research.google.com/github/menna-shafik/fleetops-analytics/blob/main/notebooks/01_exploratory_analysis.ipynb) with no local setup, since the warehouse is committed. |
 | **[`tests/`](tests/)** | 24 tests on the places that fail *silently*: unit-number coercion, the distance maths, the yard rule, and the matcher's behaviour in an ambiguous cluster. |
 | **[`reports/`](reports/)** | `insights.json` — every headline figure, computed once. The README, the Excel workbook and the dashboard all read from it, so no metric reads 52% in one place and 53% in another. |
 
